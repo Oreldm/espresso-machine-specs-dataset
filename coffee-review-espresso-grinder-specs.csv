@@ -1,0 +1,639 @@
+id,name,brand,kind,profile_url,spec_score_status,spec_score_overall,spec_score_low,spec_score_high,spec_coverage_pct,machine_class,heating,temperature_control,pump,portafilter,water_tank,water_supply,power,dimensions_wdh,weight,burr_type,burr_diameter,adjustment,dosing,source_url
+a-series-grind-on-demand,A Series Grind On Demand,A Series,grinder,,,,,,,,,,,,,,,,,,,,,
+a-series-manual,A series Manual,A Series,grinder,,,,,,,,,,,,,,,,,Flat,64 mm,Stepless,,
+a-series-mini-ed-cafe-grinder,A Series Mini ED Cafe Grinder,A Series,grinder,,,,,,,,,,,,,,,,,,,,,
+a-series-retail,A series Retail Coffee Grinder,A Series,grinder,,,,,,,,,,,,,,,,,,,,,
+anora-model-0-on-demand-64mm-burrs,ANORA Model 0 ” On Demand ” 64mm Burrs,Anora,grinder,,,,,,,,,,,,,,,,,,64 mm,,,https://espressolane.uk/product/olivia-wag/
+anora-one,ANORA one,Anora,machine,,,,,,,,,PID,,,,,,,,,,,,https://espressolane.uk/product/anora-one/
+arkel-coast,Arkel Coast,Arkel,machine,,,,,,,Semi-automatic / prosumer,Dual Boiler,,Vibration,58mm,2.5L,Reservoir,,14.9 in × 15.9 in × 16 in,,,,,,https://www.wholelattelove.com/products/arkel-coast-espresso-machine
+arkel-tide,Arkel Tide,Arkel,machine,,,,,,,Semi-automatic / prosumer,Dual Boiler,,Gear,58mm,2L,Reservoir,,13.4 in × 14.6 in × 16.1 in,,,,,,https://www.wholelattelove.com/products/arkel-tide-espresso-machine
+ascaso-steel-duo-plus-new-model-2026-inox-230v-uk-wiring,Ascaso Steel Duo Plus “NEW MODEL 2026” Inox 230v UK Wiring,Ascaso,machine,,,,,,,,Thermoblock,PID,Vibration,58 mm,2 L,,,,,,,,,https://espressolane.uk/product/ascaso-steel-duo-plus-new-model-2026-inox-230v-uk-wiring/
+astoria-ab200,Astoria AB200,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/astoria-ab200-1-group-coffee-machine-black
+astoria-ab200-single-group,Astoria AB200 – Single Group,Astoria,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/ab200/
+astoria-barista-attitude-sae,Astoria Barista Attitude SAE,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/astoria-barista-attitude-sae-2-group-black-espresso-machine
+astoria-barista-attitude-tempesta,Astoria Barista Attitude Tempesta,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/astoria-barista-attitude-tempesta-2-group-black-espresso-machine
+astoria-core-200,Astoria Core 200,Astoria,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/astoria-core-200/
+astoria-core-600-ts-tall-cup,Astoria Core 600 TS 2 Group Tall Cup,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/astoria-core-600-ts-2-group-tall-cup/
+astoria-gloria-sae-automatic,Astoria Gloria SAE 1 Group Automatic,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/astoria-gloria-sae-1-group-automatic/
+astoria-greta,Astoria Greta,Astoria,machine,,,,,,,,,,,,,,2600 W,,,,,,,https://coffeemachinewarehouse.com.au/products/astoria-greta-1-group-new
+astoria-hollywood,Astoria Hollywood,Astoria,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/astoria-hollywood/
+astoria-loft,Astoria Loft,Astoria,machine,,,,,,,,,,,,,,1350 W,27.5 cm × 42.5 cm × 36 cm,,,,,,https://coffeemachinewarehouse.com.au/products/astoria-loft-1-group-coffee-machine-new-parent
+astoria-perla-sae-automatic,Astoria Perla SAE 2 Group Automatic,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/astoria-perla-sae-2-group-automatic/
+astoria-plus-4-you-advantage,Astoria Plus 4 You Advantage,Astoria,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/astoria-plus-4-you-advantage-2/
+astoria-pratic-avant,Astoria Pratic Avant,Astoria,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/astoria-pratic-avant/
+astoria-rapallo-sae-leva,Astoria Rapallo SAE Leva,Astoria,machine,,,,,,,,,,,,,,,,,,,,,
+astoria-sabrina,Astoria Sabrina,Astoria,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/astoria-sabrina/
+astoria-storm,Astoria Storm,Astoria,machine,,,,,,,,,,,,,,,1035 mm × 620 mm × 500 mm,,,,,,https://coffeemachinewarehouse.com.au/products/astoria-storm-2-group-new
+astoria-tanya,Astoria Tanya 1 Group,Astoria,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/astoria-tanya-1-group-tall-cup/
+baratza-encore,Baratza Encore,Baratza,grinder,,,,,,,,,,,,,,,,,Conical,40 mm,40 settings,,
+baratza-encore-esp,Baratza Encore ESP,Baratza,grinder,https://coffee-review.com/gear/baratza-encore-esp/,,,,,,,,,,,,,70 W,12.0 cm × 16.0 cm × 35.0 cm (4.7 × 6.3 × 13.8 in),,Conical steel,40 mm,40 numbered settings,"Manual, with dosing cup",https://www.baratza.com/en-us/product/zcg495
+baratza-sette-270wi,Baratza Sette 270Wi,Baratza,grinder,https://coffee-review.com/gear/baratza-sette-270wi/,,,,,,,,,,,,,240 W (120 V),13.0 cm × 24.0 cm × 38.0 cm (5.1 × 9.4 × 15.0 in),7.0 lb (3.2 kg),Hardened steel conical (Etzinger S1),40 mm,30 macro steps with stepless micro ring (270 settings),"Grind-by-weight (integrated Acaia scale, 0.1 g accuracy, 3 presets)",https://www.baratza.com/en-us/product/sette-270wi-zcg1270
+barista-attitude-pilot,Barista Attitude Pilot 2 Group Espresso Machine,Barista Attitude,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/barista-attitude-pilot-espresso-machine/
+barista-attitude-storm-frc,Barista Attitude Storm FRC,Barista Attitude,machine,,,,,,,,Multi-boiler,,,,,,,,,,,,,
+bellezza-bellona,Bellezza Bellona,Bellezza,machine,,,,,,,,Dual boiler,,Vibration,58 mm,1.8 L,,2000 W,28.5 cm × 35 cm × 35.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/bellezza-bellona-1-group-coffee-machine-new-parent
+bellezza-francesca,Bellezza Francesca,Bellezza,machine,,,,,,,,Dual boiler,,Vibration,58 mm,1.8 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/bellezza-francesca-1-group-stainless-new
+bellezza-gulia-lever,Bellezza Gulia Lever,Bellezza,machine,,,,,,,,Heat exchanger,,Vibration,,2 L,,2000 W,28.5 cm × 35 cm × 35 cm,,,,,,https://coffeemachinewarehouse.com.au/products/bellezza-gulia-lever-1-group-stainless-espresso-machine
+bellezza-inizio-r,Bellezza Inizio R,Bellezza,machine,,,,,,,,Heat exchanger,,Rotary,,2.4 L,,2000 W,29.7 cm × 39.7 cm × 48.7 cm,,,,,,https://coffeemachinewarehouse.com.au/products/bellezza-inizio-r-1-group-new-rotary-pump
+bezzera-aria-pid,Bezzera Aria PID,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Rotary,58mm,,Reservoir and Plumbed,,9.5 in × 16.85 in × 16.18 in,,,,,,https://www.wholelattelove.com/products/bezzera-aria-pid-fast-heating-espresso-machine
+bezzera-aria-standard-rotary-pump,Bezzera Aria Standard Rotary Pump,Bezzera,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,3 L,,1500 W,25 cm × 42.5 cm × 41.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-aria-standard-rotary-pump-1-group-stainless-new
+bezzera-aria-v,Bezzera Aria V,Bezzera,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-aria-base-1-group-stainless-new
+bezzera-bz10,Bezzera BZ10,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat-Exchanger,,Vibration,58 mm,100 fl-oz,Built-In Reservoir,,9.8 in × 16.75 in × 14.9 in,,,,,,https://www.wholelattelove.com/products/bezzera-bz10-espresso-machine
+bezzera-bz13-de,Bezzera BZ13 DE,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,,101 oz,Built-In Reservoir,,9.75 in × 17.75 in × 14.75 in,,,,,,https://www.wholelattelove.com/products/bezzera-bz13-de
+bezzera-bz13-pm,Bezzera BZ13 PM,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,101 oz,,,,,,,,,https://www.wholelattelove.com/products/bezzera-bz13-pm
+bezzera-bz16-r,Bezzera BZ16 R,Bezzera,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Water line,1450 W,320 mm × 450 mm × 400 mm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-bz16-1-group-stainless-new
+bezzera-duo-de,Bezzera DUO DE,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58 mm,135 fl-oz,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/bezzera-duo-de-dual-boiler-espresso-machine
+bezzera-duo-mn,Bezzera DUO MN,Bezzera,machine,,,,,,,,,,Rotary,,4 L,,1200 W,31 cm × 47 cm × 42 cm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-duo-mn-1-group-espresso-coffee-machine-stainless-steel
+bezzera-luce-s-pid,Bezzera LUCE S PID,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,,4 L,,,,,,,,,https://www.wholelattelove.com/products/bezzera-luce-s-pid-fast-heating-espresso-machine
+bezzera-magica-pid,Bezzera Magica PID,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,,4 L,,,,,,,,,https://www.wholelattelove.com/products/bezzera-magica-pid-espresso-machine
+bezzera-matrix-de,Bezzera Matrix DE,Bezzera,machine,,,,,,,,,,Rotary,,4 L,,1300 W,31 cm × 47 cm × 42 cm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-matrix
+bezzera-matrix-mn,Bezzera Matrix MN,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58 mm,135 fl-oz,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/bezzera-matrix-mn-dual-boiler-espresso-machine
+bezzera-mitica-top-pid,Bezzera Mitica Top PID,Bezzera,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,4 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-mitica-top-pid
+bezzera-new-hobby,Bezzera New Hobby,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,101 fl-oz,,,,,,,,,https://www.wholelattelove.com/products/bezzera-hobby-espresso-machine
+bezzera-nini-de-pid,Bezzera NINI DE PID,Bezzera,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,,250 mm × 447.5 mm × 365 mm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-nini-pid-de-1-group-new
+bezzera-nini-pm-pid,Bezzera NINI PM PID,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,101 oz,,,,,,,,,https://www.wholelattelove.com/products/bezzera-nini-pm-pid
+bezzera-sole,Bezzera SOLE,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,,4 L,,,,,,,,,https://www.wholelattelove.com/products/bezzera-sole-fast-heating-espresso-machine
+bezzera-sole-pid,Bezzera Sole PID,Bezzera,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,4 L,Water tank or water line,1500 W,305 mm × 455 mm × 415 mm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-sole1-group-new
+bezzera-sole-pid-fast,Bezzera Sole PID FAST,Bezzera,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,4 L,Water tank or water line,1750 W,305 mm × 455 mm × 415 mm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-sole-pid-fast-1-group-new
+bezzera-strega-lever,Bezzera Strega Lever,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,4 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/bezzera-strega-lever-espresso-machine
+bezzera-strega-tanked,Bezzera Strega Tanked,Bezzera,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,4 L,,1450 W,330 mm × 450 mm × 710 mm,,,,,,https://coffeemachinewarehouse.com.au/products/bezzera-strega-tanked
+bezzera-unica,Bezzera Unica,Bezzera,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,3 L,,,,,,,,,https://www.wholelattelove.com/products/bezzera-unica-pid-espresso-machine
+bfc-experta,BFC Experta,BFC,machine,,,,,,,,,,Vibration,,3 L,,1700 W,230 mm × 407 mm × 366 mm,,,,,,https://coffeemachinewarehouse.com.au/products/bfc-experta-1-group-coffee-machine-new-parent
+breville-bambino,Breville Bambino,Breville,machine,https://coffee-review.com/gear/breville-bambino/,,,,,,,ThermoJet,PID,15 bar Italian pump,54 mm,47 fl oz (1.4 L),,1560 W,19.5 cm × 32.0 cm × 31.0 cm (7.7 × 12.6 × 12.2 in),,,,,,https://www.breville.com/en-us/product/bes450?sku=BES450BSS1BUS1
+breville-bambino-plus,Breville Bambino Plus,Breville,machine,https://coffee-review.com/gear/breville-bambino-plus/,,,,,,,ThermoJet,PID,15 bar Italian pump,54 mm,64 fl oz (1.9 L),,1560 W,19.5 cm × 32.0 cm × 31.0 cm (7.7 × 12.6 × 12.2 in),,,,,,https://www.breville.com/en-us/product/bes500?sku=BES500BSS1BUS1
+breville-barista-express,Breville Barista Express,Breville,machine,https://coffee-review.com/gear/breville-barista-express/,,,,,,,Thermocoil with PID control,PID,15 bar Italian pump,54 mm,67 fl oz (2 L),,1600 W,33.0 cm × 31.8 cm × 40.6 cm (13.0 × 12.5 × 16.0 in),,,,,,https://www.breville.com/en-us/product/bes870?sku=BES870XL
+breville-barista-express-impress,Breville Barista Express Impress,Breville,machine,,,,,,,Semi-automatic / prosumer,"Single-Boiler, Dual-Use",,Vibration,,2 L,Built-In Reservoir,,12.5 in × 13.2 in × 15.8 in,,,,,,https://www.wholelattelove.com/products/breville-bes876bss1bna1-barista-express-impress
+breville-barista-pro,Breville Barista Pro,Breville,machine,https://coffee-review.com/gear/breville-barista-pro/,,,,,,,ThermoJet,PID,15 bar Italian vibration pump,54 mm,67 fl oz (2 L),,1680 W,35.4 cm × 40.6 cm × 40.6 cm (13.9 × 16.0 × 16.0 in),,,,,,https://www.breville.com/en-us/product/bes878?sku=BES878BSS1BUS1
+breville-barista-touch,Breville Barista Touch,Breville,machine,https://coffee-review.com/gear/breville-barista-touch/,,,,,,,ThermoJet,PID,15 bar Italian vibration pump,54 mm,67 fl oz (2 L),Built-in reservoir,1680 W (110–120 V),32.0 cm × 32.0 cm × 40.6 cm (12.6 × 12.6 × 16.0 in),,,,,,https://www.breville.com/en-us/product/bes880?sku=BES880BSS1BUS1
+breville-barista-touch-impress,Breville Barista Touch Impress,Breville,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,54 mm,67.6 oz,,,,,,,,,https://www.wholelattelove.com/products/breville-bes881-barista-touch-impress
+breville-creatista-plus,Breville Creatista Plus,Breville,machine,,,,,,,Single-serve espresso,,,,,1.5 L,,,,,,,,,https://www.wholelattelove.com/products/breville-creatista-plus
+breville-dual-boiler,Breville Dual Boiler,Breville,machine,https://coffee-review.com/gear/breville-dual-boiler/,,,,,,,Dual boiler (stainless steel) with actively heated group head,"PID (brew, steam and group head)",15 bar Italian vibration pump with OPV,58 mm,84 fl oz (2.5 L),,1700 W,37.3 cm × 40.5 cm × 37.3 cm (14.7 × 15.9 × 14.7 in),,,,,,https://www.breville.com/en-us/product/bes920?sku=BES920XL
+breville-oracle,Breville Oracle,Breville,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,,58 mm,,,,,,,,,,https://www.wholelattelove.com/products/breville-bes980xl-the-oracle
+breville-oracle-jet,Breville Oracle Jet,Breville,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,58 mm,77 oz,,,,,,,,,https://www.wholelattelove.com/products/breville-the-oracle-jet
+breville-oracle-touch,Breville Oracle Touch,Breville,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,,58 mm,,,,,,,,,,https://www.wholelattelove.com/products/breville-bes990bss-the-oracle-touch
+brugnetti-aurora,Brugnetti Aurora,Brugnetti,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-aurora-2-group-new
+brugnetti-giulia,Brugnetti Giulia,Brugnetti,machine,,,,,,,,,,,,,,6000 W,860 mm × 560 mm × 500 mm,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-giulia-3-group-new-black
+brugnetti-giulia-compact-tank,Brugnetti Giulia Compact Tank,Brugnetti,machine,,,,,,,,,,,,2.8 L,,2000 W,28.5 cm × 35 cm × 35.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-giulia-compact-tank-2-group-brand-new
+brugnetti-giulietta,Brugnetti Giulietta,Brugnetti,machine,,,,,,,,Heat exchanger,,Rotary,,2.5 L,,2000 W,37 cm × 42 cm × 43 cm,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-giulietta-1-group-black-stainless-new
+brugnetti-luna,Brugnetti Luna,Brugnetti,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-luna-2-group-black-new
+brugnetti-manufactum,Brugnetti Manufactum,Brugnetti,machine,,,,,,,,,,,,,,4000 W,630 mm × 560 mm × 500 mm,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-guilia-manufactum-2-group-black-new
+brugnetti-simona,Brugnetti Simona,Brugnetti,machine,,,,,,,,,,,,,,1500 W,260 mm × 450 mm × 430 mm,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-simona-1-group-new
+brugnetti-viola-compact-tank,Brugnetti Viola Compact Tank,Brugnetti,machine,,,,,,,,,,,,,,2400 W,,,,,,,https://coffeemachinewarehouse.com.au/products/brugnetti-giulia-compact-tank-2-group-new
+bugatti-diva,Bugatti Diva,Bugatti,machine,,,,,,,,,,Vibration,,0.8 L,,950 W,,,,,,,https://coffeemachinewarehouse.com.au/products/bugatti-diva-1-group-coffee-machine-new-parent
+cafelat-robot,Cafelat Robot,Cafelat,machine,https://coffee-review.com/gear/cafelat-robot/,,,,,,Manual lever,Non-electric (filled directly with hot water from kettle),Manual kettle water temperature,Manual dual-arm lever (0–9+ bar with Barista pressure gauge),"58 mm (deep stainless steel basket, 145 ml capacity)",145 ml basket chamber (filled from kettle),,None (non-electric),24.0 cm × 24.0 cm × 31.0 cm (9.4 × 9.4 × 12.2 in),7.5 lb (3.4 kg),,,,,https://www.cafelat.com/robot.html
+capresso-cafe-ts,Capresso Cafe TS,Capresso,machine,,,,,,,Semi-automatic / prosumer,,,,,50 oz,,,,,,,,,https://www.wholelattelove.com/products/capresso-cafe-ts-espresso-machine
+capresso-ec-select-120-05,Capresso EC Select 120.05,Capresso,machine,,,,,,,Semi-automatic / prosumer,Single,,Vibration,,40 oz,,,6.5 in × 12.5 in × 12 in,,,,,,https://www.wholelattelove.com/products/capresso-ec-select-120-05-espresso-machine
+capresso-ec100,Capresso EC100,Capresso,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,,,Built-In Reservoir,,,,,,,,https://www.wholelattelove.com/products/jura-capresso-ec100-pump-espresso-machine
+capresso-steam-pro-4-cup-espresso-cappuccino-machine,Capresso Steam Pro 4-Cup Espresso & Cappuccino Machine,Capresso,machine,,,,,,,Semi-automatic / prosumer,,,,,,,,,,,,,,https://www.wholelattelove.com/products/capresso-steam-pro-4-cup-espresso-cappuccino-machine
+carimali-bubble,Carimali Bubble,Carimali,machine,,,,,,,,,,,,,,3850 W,72.2 cm × 51.5 cm × 49.7 cm,,,,,,https://coffeemachinewarehouse.com.au/products/caramali-bubble-2-group-black-new
+carimali-ca1100,Carimali CA1100,Carimali,machine,,,,,,,Fully automatic,,,,,,,3150 W,,,,,,,https://coffeemachinewarehouse.com.au/products/carimali-ca1100-fully-automatic-w-c-dgt-fridge-new-black
+carimali-ca250,Carimali CA250,Carimali,machine,,,,,,,Fully automatic,,,,,1.8 L,,1400 W,,,,,,,https://coffeemachinewarehouse.com.au/products/carimali-ca250-fully-automatic-new-black
+carimali-nimble,Carimali Nimble,Carimali,machine,,,,,,,,,,,,,,3000 W,610 mm × 500 mm × 475 mm,,,,,,https://coffeemachinewarehouse.com.au/products/carimali-nimble-2-group-white-new
+casadio-nettuno-a1,Casadio Nettuno A1 (1 Group),Casadio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/casadio-undici-a1-commercial-espresso-machine/
+casadio-undici,Casadio Undici,Casadio,machine,,,,,,,,,,Rotary,,,,3300 W,,,,,,,https://coffeemachinewarehouse.com.au/products/casadio-undici-2-group-white-stainless-espresso-coffee-machine
+casadio-undici-compact,Casadio Undici Compact,Casadio,machine,,,,,,,,,,,,,,3300 W,,,,,,,https://coffeemachinewarehouse.com.au/products/casadio-undici-compact-2-group-black-and-stainless-new
+cime-eera,CIME Eera,CIME,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/cime-eera/
+cime-saturno-mb-60,CIME Saturno MB-60,CIME,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/cime-saturno-mb-60/
+crem-one-duo-v,Crem ONE DUO-V,Crem,machine,,,,,,,Semi-automatic / prosumer,Dual Boiler,,Vibration,,1.8 L,Water Line / Reservoir,,11.8 in × 18 in × 16.5 in,,,,,,https://www.wholelattelove.com/products/crem-one-duo-v
+crem-one-hx-pid,Crem ONE HX PID,Crem,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,58 mm,1.8 L,"Built-In Reservoir, Water Line",,11.8 in × 18 in × 17 in,,,,,,https://www.wholelattelove.com/products/crem-one-hx-espresso-machine
+crem-one-infuser,Crem ONE INFUSER,Crem,machine,,,,,,,Semi-automatic / prosumer,Dual Boiler,,Rotary,,1.8 L,Water Line / Reservoir,,11.8 in × 18 in × 16.5 in,,,,,,https://www.wholelattelove.com/products/crem-one-infuser-dual-boiler-espresso-machine
+crem-one-profiler,Crem ONE PROFILER,Crem,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58 mm,1.8 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/crem-one-profiler-dual-boiler-espresso-machine
+dalla-corte-evo2,Dalla Corte EVO2 2 Group Espresso Machine,Dalla Corte,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/dalla-corte-evo2-2-group-espresso-machine/
+dalla-corte-icon,Dalla Corte Icon 2 Group Espresso Machine,Dalla Corte,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/dalla-corte-icon-2-group-espresso-machine/
+dalla-corte-mina,Dalla Corte Mina 1 Group Espresso Machine,Dalla Corte,machine,,,,,,,Commercial,Multi-boiler,,Rotary Pump,54 mm,,External Water Line (Plumbable),,15.2 in × 15.2 in × 16.1 in,,,,,,https://www.wholelattelove.com/products/dalla-corte-mina-espresso-machine
+dalla-corte-studio,Dalla Corte Studio 1 Group Espresso Machine,Dalla Corte,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/dalla-corte-studio-1-group-espresso-machine/
+dalla-corte-studio-aqua,Dalla Corte Studio Aqua 1 Group Espresso Machine,Dalla Corte,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/dalla-corte-studio-aqua-1-group-espresso-machine/
+dalla-corte-zero-barista,Dalla Corte Zero Barista 2 Group Espresso Machine,Dalla Corte,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/dalla-corte-zero-barista-2-group-espresso-machine/
+delonghi-classic,DeLonghi Classic,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,,,Reservoir,,9 in × 11.25 in × 11.75 in,,,,,,https://www.wholelattelove.com/products/delonghi-classic-espresso-machine
+delonghi-com630bk-all-in-one-combination,DeLonghi COM630BK All-In-One Combination,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,51mm,,Reservoir,,12 in × 12 in × 15.2 in,,,,,,https://www.wholelattelove.com/products/delonghi-com630bk-all-in-one-combination-coffee-and-espresso-machine
+delonghi-ec885m-dedica-arte,DeLonghi Dedica Arte (EC885M),DeLonghi,machine,https://coffee-review.com/gear/delonghi-ec885m-dedica-arte/,,,,,,Semi-automatic,Thermoblock,Thermostat (no PID),15 bar vibration pump,51 mm,35 fl oz (1.1 L) removable,,1300 W,14.9 cm × 33.0 cm × 30.5 cm (5.9 × 13.0 × 12.0 in),,,,,,https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine
+delonghi-dedica-duo,DeLonghi Dedica Duo,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,,51mm,34.8 oz,Reservoir,,,,,,,,https://www.wholelattelove.com/products/delonghi-dedica-duo-espresso-machine
+delonghi-dedica-maestro,DeLonghi Dedica Maestro,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,,54 oz,Reservoir,,8.15 in × 13.6 in × 12.9 in,,,,,,https://www.wholelattelove.com/products/delonghi-dedica-maestro
+delonghi-dedica-maestro-plus,DeLonghi Dedica Maestro Plus,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,51 mm,54 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-dedica-maestro-plus
+delonghi-digital-all-in-one-combination,DeLonghi Digital All-in-One Combination,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,,32 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-digital-all-in-one-combination-coffee-espresso-machine
+delonghi-ec685-dedica-deluxe,DeLonghi EC685 Dedica Deluxe,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,,37 fl oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-dedica-ec685m-espresso-machine
+delonghi-ec885m-dedica-arte-59a0a06b57,DeLonghi EC885M Dedica Arte,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,,,,,,,,,,,,,,https://www.wholelattelove.com/products/delonghi-ec885m-dedica-arte-espresso-machine
+delonghi-ec9335-r-la-specialista,DeLonghi EC9335.R La Specialista,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,,67 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-la-specialista-red
+delonghi-ecp-3630,DeLonghi ECP 3630,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,,37 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-ecp-3630-pump-espresso-machine-in-stainless-steel
+delonghi-ecp3220,DeLonghi ECP3220,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,,,,,,,,,,,https://www.wholelattelove.com/products/delonghi-ecp3220r
+delonghi-eletta-explore,DeLonghi Eletta Explore,DeLonghi,machine,,,,,,,Superautomatic,Thermoblock,,,,60 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-eletta-explore-espresso-machine
+delonghi-la-specialista-arte-ec9155mb,DeLonghi La Specialista Arte EC9155MB,DeLonghi,machine,https://coffee-review.com/gear/delonghi-la-specialista-arte-ec9155mb/,,,,,,Semi-automatic,Thermoblock,Active electronic temperature control (3 profiles),15 bar vibration pump,51 mm,57.5 fl oz (1.7 L) removable,,1400 W (120 V),28.5 cm × 36.5 cm × 40.0 cm (11.2 × 14.4 × 15.8 in),21.6 lb (9.8 kg),,,,,https://www.wholelattelove.com/products/delonghi-la-specialista-arte-ec9155mb-espresso-machine
+delonghi-la-specialista-arte-evo,DeLonghi La Specialista Arte Evo,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,,51 mm,56 oz,,,,,,,,,https://www.wholelattelove.com/products/la-specialista-arte-evo-espresso-machine-with-cold-brew
+delonghi-la-specialista-maestro,DeLonghi La Specialista Maestro,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,,,,,,,,,,,,https://www.wholelattelove.com/products/delonghi-la-specialista-maestro
+delonghi-la-specialista-prestigio,DeLonghi La Specialista Prestigio,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,,,67 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-la-specialista-prestigio-espresso-machine
+delonghi-la-specialista-touch,DeLonghi La Specialista Touch,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,Thermoblock,,Vibration,51 mm,57 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-la-specialista-touch-espresso-machine
+delonghi-magnifica-evo-ecam29043sb,DeLonghi Magnifica Evo ECAM29043SB,DeLonghi,machine,,,,,,,Superautomatic,Thermoblock,,,,60 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-magnifica-evo-ecam29043sb
+delonghi-magnifica-evo-ecam29084sb,DeLonghi Magnifica Evo ECAM29084SB,DeLonghi,machine,,,,,,,Superautomatic,,,,,60 fl oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-magnifica-evo-ecam29084sb
+delonghi-magnifica-plus-ecam32070sb,DeLonghi Magnifica Plus ECAM32070SB,DeLonghi,machine,,,,,,,Superautomatic,,,,,60 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-magnifica-plus-automatic-espresso-machine-ecam32070sb
+delonghi-pump-ecp-3420,DeLonghi Pump ECP 3420,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,,37 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-pump-espresso-machine-ecp-3420-in-black
+delonghi-rivelia,DeLonghi Rivelia,DeLonghi,machine,,,,,,,Superautomatic,Thermoblock,,,,47 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-rivelia-super-automatic-espresso-machine
+delonghi-stilosa,DeLonghi Stilosa,DeLonghi,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,,33.8 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-stilosa-espresso-machine
+doge-fenix,Doge Fenix,Doge,machine,,,,,,,,,,Vibration,,3.5 L,,1800 W,,,,,,,https://coffeemachinewarehouse.com.au/products/doge-fenix-pid-1-group-espresso-coffee-machine-brand-new-sage
+dr-coffee-break-big,Dr Coffee Break Big,Dr Coffee,machine,,,,,,,Fully automatic,,,,,8 L,,1500 W,41 cm × 50 cm × 58 cm,,,,,,https://coffeemachinewarehouse.com.au/products/dr-coffee-break-big-espresso-coffee-machine
+dr-coffee-coffeezone,Dr Coffee CoffeeZone,Dr Coffee,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/dr-coffee-coffeezone/
+dr-coffee-f11,Dr Coffee F11,Dr Coffee,machine,,,,,,,Automatic,,,,,2 L,Internal reservoir,,,,,,,,https://kaapisolutions.com/product/dr-coffee-expert-f11/
+dr-coffee-m10,Dr coffee M10,Dr Coffee,machine,,,,,,,Automatic,Thermoblock,,,,2 L,Internal reservoir,,,,,,,,https://kaapisolutions.com/product/dr-coffee-m10/
+dr-coffee-minibar,Dr Coffee Minibar,Dr Coffee,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/minibar/
+dr-coffee-minibar-s,Dr Coffee Minibar S,Dr Coffee,machine,,,,,,,Fully automatic,,,,,4 L,,3100 W,62 cm × 34 cm × 54.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/dr-coffee-minibar-s-fully-automatic-coffee-machine-black-new
+dr-coffee-m12-big-automatic,Dr.Coffee – M12 Big – Automatic Coffee Machine,Dr Coffee,machine,,,,,,,Automatic,,,,,8 L,Internal reservoir,,,,,,,,https://kaapisolutions.com/product/dr-coffee-m12-big-automatic-coffee-machine/
+ecm-casa-v,ECM Casa V,ECM,machine,,,,,,,Semi-automatic / prosumer,Single-Boiler/Dual-Use,,Vibration,58 mm,101.4 fl-oz,Built-In Reservoir,,8.26 in × 14.56 in × 14.96 in,,,,,,https://www.wholelattelove.com/products/ecm-casav-semi-automatic-espresso-machine
+ecm-classika-pid,ECM Classika PID,ECM,machine,,,,,,,Semi-automatic / prosumer,Single-Boiler/Dual-Use,,Vibration,58 mm,101.4 fl-oz,Built-In Reservoir,,9.84 in × 17.75 in × 15.75 in,,,,,,https://www.wholelattelove.com/products/ecm-classika-pid
+ecm-elektronika-ii-profi-rotary,ECM Elektronika II Profi Rotary,ECM,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,3 L,,1500 W,32.5 cm × 47.5 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-elektronika-ii-profi-rotary-1-group-stainless-new
+ecm-elektronika-profi-due,ECM Elektronika Profi Due,ECM,machine,,,,,,,,,,Rotary,,3 L,,2500 W,58.5 cm × 47 cm × 42 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-elektronika-profi-due-2-group-stainless-steel-espresso-machine
+ecm-estetika,ECM Estetika,ECM,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58mm,2.8L,Reservoir and Plumbable,,13.2 in × 19.2 in × 16.1 in,,,,,,https://www.wholelattelove.com/products/ecm-estetika-espresso-machine
+ecm-mechanika-max,ECM Mechanika Max,ECM,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,3 L,,1600 W,27.5 cm × 44.5 cm × 40.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-mechanika-max-1-group-coffee-machine-stainless-steel
+ecm-mechanika-max-ii,ECM Mechanika Max II,ECM,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Rotary,58 mm,3 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/ecm-mechanika-max-ii
+ecm-mechanika-slim-pid,ECM Mechanika Slim PID,ECM,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,2.8 L,,,,,,,,,https://www.wholelattelove.com/products/ecm-mechanika-vi-slim-pid-espresso-machine
+ecm-mechanika-vi-slim,ECM Mechanika VI Slim,ECM,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2.8 L,,1400 W,25 cm × 45.5 cm × 39.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-mechanika-vi-slim-1-group-coffee-machine-stainless-new
+ecm-mechanika-vi-slim-pid,ECM Mechanika VI Slim PID,ECM,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2.8 L,,1500 W,25 cm × 45.5 cm × 39.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-mechanika-slim-pid-1-group-stainless-new
+ecm-puristika,ECM Puristika,ECM,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,,,2 L,,,,,,,,,https://www.wholelattelove.com/products/ecm-puristika-single-boiler-espresso-machine
+ecm-synchronika,ECM Synchronika,ECM,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2.8 L,,1600 W,33.5 cm × 49 cm × 41 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-synchronika-1-group-anthracite-new-2
+ecm-synchronika-ii,ECM Synchronika II,ECM,machine,https://coffee-review.com/gear/ecm-synchronika-ii/,,,,,,,"Dual boiler (0.75 L stainless brew, 2.0 L stainless steam, heated E61 group)","Dual PID via OLED display (brew, steam, group)",Commercial rotary pump,58 mm (E61 cartridge-heated commercial group),95 fl oz (2.8 L) removable,Dual: internal reservoir or direct plumb-in,1600 W (115 V US),33.5 cm × 49.0 cm × 41.0 cm (13.2 × 19.3 × 16.1 in),66.1 lb (30.0 kg),,,,,https://www.wholelattelove.com/products/ecm-synchronika-ii
+ecm-technika-v-profi-pid,ECM Technika V Profi PID,ECM,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,,3 L,,,,,,,,,https://www.wholelattelove.com/products/ecm-technika-v-profi-pid
+ecm-technika-v-profi-rotary-pid,ECM Technika V Profi Rotary PID,ECM,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,3 L,Water tank or water line,1400 W,32.5 cm × 47.5 cm × 39 cm,,,,,,https://coffeemachinewarehouse.com.au/products/ecm-technika-v-profi-rotary-1-group-stainless-new
+ecm-technika-vi,ECM Technika VI,ECM,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58 mm,3 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/ecm-technika-vi-espresso-machine
+el-rocio-dignity-dual,El Rocio Dignity Dual,El Rocio,machine,,,,,,,,,,,,,,5000 W,755 mm × 618 mm × 492 mm,,,,,,https://coffeemachinewarehouse.com.au/products/el-rocio-dignity-dual-by-pesado-2-group-espresso-coffee-machine-black
+el-rocio-manus-s,El Rocio Manus S,El Rocio,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2.4 L,,1500 W,27 cm × 48.6 cm × 41.2 cm,,,,,,https://coffeemachinewarehouse.com.au/products/el-rocio-manus-s-by-pesado-1-group-new
+elektra-aletta,Elektra Aletta,Elektra,machine,,,,,,,,,,,,,,700 W,,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-aletta-2-group-new
+elektra-barlume,Elektra Barlume Espresso Machine,Elektra,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-barlume-2-group-blue-new
+elektra-belle-epoque,Elektra Belle Epoque,Elektra,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-belle-epoque-3-group-new-gold
+elektra-eklipto,Elektra Eklipto 2 Group Espresso Machine,Elektra,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/elektra-eklipto-2-group-espresso-machine/
+elektra-evok,Elektra Evok 2 Group Espresso Machine,Elektra,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/elektra-evok-2-group-espresso-machine/
+elektra-indie,Elektra Indie 2 Group Espresso Machine,Elektra,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/elektra-indie-2-group-espresso-machine/
+elektra-kup,Elektra KUP,Elektra,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-kup-2-group-new
+elektra-micro-casa-leva,Elektra Micro Casa Leva,Elektra,machine,,,,,,,,,,,49 mm,,,800 W,26 cm × 26 cm × 49 cm,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-micro-casa-leva-1-group-espresso-coffee-machine-new-chrome
+elektra-micro-casa-leva-s1,ELEKTRA Micro Casa Leva S1,Elektra,machine,,,,,,,Manual lever,,,,49 mm,,,,,,,,,,
+elektra-micro-casa-semi-automatica,Elektra Micro Casa Semi Automatica,Elektra,machine,,,,,,,,Heat exchanger,,,,,,900 W,25 cm × 25 cm × 54 cm,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-micro-casa-semi-automatica-1-group-gold-brass
+elektra-micro-casa-semiautomatica-sx,ELEKTRA Micro Casa Semiautomatica SX,Elektra,machine,,,,,,,,Heat exchanger,,,,,,,,,,,,,
+elektra-mini-vertical,Elektra Mini Vertical,Elektra,machine,,,,,,,,Heat exchanger,,,,,,900 W,25 cm × 25 cm × 54 cm,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-mini-vertical-1-group-new
+elektra-mini-verve,Elektra Mini Verve,Elektra,machine,,,,,,,,Dual boiler,,,,2 L,,1000 W,31 cm × 45 cm × 41 cm,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-mini-verve-1-group-black-new
+elektra-verve-1gr-mt210-1ph,Elektra Verve 1gr MT210-1PH,Elektra,machine,,,,,,,,,PID,Rotary,58 mm,5 L,Water tank or water line,,,,,,,,https://espressolane.uk/product/elektra-verve-1gr-mt210-1ph/
+elektra-verve-levetta,Elektra Verve Levetta,Elektra,machine,,,,,,,,Dual boiler,,Rotary,,5 L,,1600 W,38 cm × 44.9 cm × 42.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/elektra-verve-levetta-1-group-new-copy
+elenza-nina-v2,Elenza NINA V2,Elenza,machine,,,,,,,,,PID,Vibration,58 mm,,,,,,,,,,https://espressolane.uk/product/nina-pro-new-model-available-september-2026/
+elenza-spectre-on-demand,ELENZA SPECTRE on demand Coffee Grinder,Elenza,grinder,,,,,,,,,,,,,,,,,,,,,
+elenza-vittoria-multi-boiler-e61m,Elenza Vittoria Multi Boiler E61M,Elenza,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://espressolane.uk/product/elenza-vittoria-multi-boiler-e61m/
+essenza-modena,Essenza Modena,Essenza,machine,,,,,,,,Dual boiler,,Vibration,,,,1800 W,28.6 cm × 46.5 cm × 37.6 cm,,,,,,https://coffeemachinewarehouse.com.au/products/essenza-modena-1-group-coffee-machine-new-parent
+essenza-modena-e61m,Essenza Modena E61M,Essenza,machine,,,,,,,,,PID,Vibration,,,,,,,,,,,https://espressolane.uk/product/essenza-modena-e61m/
+essenza-nina,Essenza Nina,Essenza,machine,,,,,,,,,,Vibration,58 mm,,,1200 W,23.8 cm × 31.1 cm × 35.3 cm,,,,,,https://coffeemachinewarehouse.com.au/products/essenza-nina-1-group-coffee-machine-stainless
+eureka-atom-w65,Eureka Atom W65,Eureka,grinder,,,,,,,,,,,,,,,,,Flat,65 mm,Stepless,Grind by weight,
+eureka-costanza,Eureka Costanza – Red,Eureka,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2 L,,,,,,,,,
+eureka-drogheria-mcd4,Eureka Drogheria mcd4,Eureka,grinder,,,,,,,,,,,,,,,,,,,,,
+eureka-mignon-specialita,Eureka Mignon Specialita,Eureka,grinder,https://coffee-review.com/gear/eureka-mignon-specialita/,,,,,,,,,,,,,"310 W (1,350 RPM AC motor)",12.0 cm × 18.0 cm × 35.0 cm (4.7 × 7.1 × 13.8 in),12.3 lb (5.6 kg),Hardened steel flat,55 mm,Stepless micrometric (bottom-burr adjustment),Digital timed touchscreen (2 programmable doses + continuous),https://www.eureka.co.it/en/products/eureka+1920/mignon+grinders/silent+range/20.aspx
+eureka-mignon-zero,Eureka Mignon Zero,Eureka,grinder,https://coffee-review.com/gear/eureka-mignon-zero/,,,,,,,,,,,,,"310 W (1,350 RPM, Silent Technology)",12.0 cm × 21.5 cm × 36.3 cm (4.7 × 8.5 × 14.3 in),12.3 lb (5.6 kg),Flat hardened steel,55 mm,Stepless bottom-burr micrometric dial,"Single-dose manual dosing with 45 g hopper, bellows and 58 mm dosing cup",https://www.eureka.co.it/en/products/eureka+1920/prosumer+grinders/single+dose/77/
+eureka-pura-r,Eureka Pura R – Red,Eureka,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,2 L,,,,,,,,,
+eureka-pura,Eureka Pura – Stainless Steel,Eureka,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2 L,,,,,,,,,
+eversys-cameo-c2m,Eversys CAMEO C’2m,Eversys,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/eversys-cameo-c2m/
+eversys-enigma-e4s-classic,Eversys Enigma E’4s/Classic,Eversys,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/eversys-enigma-e4s-classic/
+eversys-ev-legacy,Eversys EV Legacy,Eversys,machine,,,,,,,,,,,,,,,,,,,,,
+eversys-shotmaster,Eversys ShotMaster,Eversys,machine,,,,,,,,,,,,,,,,,,,,,
+expobar-crem-one-dual-boiler,Expobar Crem One Dual Boiler,Expobar,machine,,,,,,,,,,Vibration,,,,2000 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-crem-one-dual-boiler-pid-1-group-stainless-new-google
+expobar-crem-one-single-boiler,Expobar Crem One Single Boiler,Expobar,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,1.8 L,Water tank or water line,1800 W,30 cm × 46 cm × 42 cm,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-crem-one-single-boiler-1b-vp-pid-1-group-stainless-new-2
+expobar-ex2,Expobar EX2,Expobar,machine,,,,,,,,Heat exchanger,,Rotary,,,Water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-ex2-1-group-coffee-machine-white
+expobar-ex3,Expobar EX3,Expobar,machine,,,,,,,,Heat exchanger,,Rotary,,,Water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-crem-ex3-full-size-2-group-black-new
+expobar-ex3-compact,Expobar EX3 Compact,Expobar,machine,,,,,,,,Heat exchanger,,Rotary,,,Water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-crem-ex3-compact-2-group-black-new
+expobar-megacrem,Expobar MegaCrem,Expobar,machine,,,,,,,,Heat exchanger,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-megacrem-1-group-high-cup-stainless-new-2
+expobar-megacrem-compact,Expobar MegaCrem Compact,Expobar,machine,,,,,,,,,,,,,,2500 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-megacrem-mini-control-2-group-new
+expobar-office,Expobar Office,Expobar,machine,,,,,,,,Heat exchanger,,Vibration,,2.75 L,,2000 W,25 cm × 42 cm × 41 cm,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-office-semi-automatic-1-group-stainless-new
+expobar-office-barista-minore-tank,Expobar Office Barista Minore Tank,Expobar,machine,,,,,,,,Dual boiler,,Vibration,,,Water tank or water line,2050 W,26 cm × 46 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-office-minore-1-group-stainless-new
+expobar-office-control-volumetric,Expobar Office Control Volumetric,Expobar,machine,,,,,,,,Heat exchanger,,,,2.75 L,,2000 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-office-control-volumetric-1-group-new
+expobar-office-leva-tank-version,Expobar Office Leva Tank Version,Expobar,machine,,,,,,,,Heat exchanger,,,,2.75 L,,2000 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-office-leva-1-group-new-2
+expobar-office-minore,Expobar Office Minore,Expobar,machine,,,,,,,,Dual boiler,,Vibration,,,,2050 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-office-minore-1-group-new
+expobar-office-ruggero-classic-leva-tank,Expobar Office Ruggero Classic Leva Tank,Expobar,machine,,,,,,,,Heat exchanger,,Rotary,,2.9 L,,2000 W,26 cm × 45 cm × 38 cm,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-office-ruggero-classic-leva-1-group-coffee-machine
+expobar-ruggero-classic,Expobar Ruggero Classic,Expobar,machine,,,,,,,,,,Rotary,,,,3050 W,72 cm × 53 cm × 60 cm,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-ruggero-classic-v2-2-group-red-new-copy
+expobar-ruggero-classic-v2,Expobar Ruggero Classic V2,Expobar,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-ruggero-classic-v2-0-3-group-coffee-machine-multiboiler-black
+expobar-ruggero-js80,Expobar Ruggero JS80,Expobar,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-ruggero-js80-2-group-coffee-machine-black
+expobar-ruggero-office-minore,Expobar Ruggero Office Minore,Expobar,machine,,,,,,,,Dual boiler,,,,,Water tank or water line,1800 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-ruggero-office-minore-1-group-new
+expobar-zircon,Expobar Zircon,Expobar,machine,,,,,,,,,,,,,,3050 W,69 cm × 59 cm × 53 cm,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-zircon-full-size-2-group-coffee-machine-stainless
+expobar-zircon-compact,Expobar Zircon Compact,Expobar,machine,,,,,,,,,,Rotary,,,,2800 W,,,,,,,https://coffeemachinewarehouse.com.au/products/expobar-zircon-high-cup-compact-2-group-stainless-new
+faema-e61-jubilee,Faema E61 Jubilee,Faema,machine,,,,,,,,,,,,,,4800 W,,,,,,,https://coffeemachinewarehouse.com.au/products/faema-e61-jubilee-volumetric-2-group-new-1
+faema-e61-legend,Faema E61 Legend,Faema,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/faema-e61-legend-1-group-new
+faema-e71-e,Faema E71 E,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-e91-ambassador-se,Faema E91 Ambassador SE,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-e98-up-a2,Faema E98 UP A2,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-emblema,Faema Emblema Espresso Machine,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-faemina,Faema Faemina,Faema,machine,,,,,,,,,,,,2.5 L,,2400 W,,,,,,,https://coffeemachinewarehouse.com.au/products/faemina-1-group-yellow-new
+faema-faemina-classy,Faema Faemina Classy,Faema,machine,,,,,,,,,,,,2.5 L,,2400 W,,,,,,,https://coffeemachinewarehouse.com.au/products/faemina-classy-1-group-satin-finish-copper-new
+faema-faemina-urban,Faema Faemina Urban 1 Group,Faema,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/faemina-urban-1-group/
+faema-president,Faema President,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-prestige-a2,Faema Prestige A2,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-s39-autosteam,Faema S39 Autosteam,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x-compact-2l,Faema X-Compact 2L,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x1-granditalia,Faema X1 Granditalia,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x15,Faema X15,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x20,Faema X20,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x30-turbosteam-s10,Faema X30 Turbosteam S10,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x54-granditalia-milkps,Faema X54 Granditalia MilkPS,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+faema-x60-cp10,Faema X60 CP10,Faema,machine,,,,,,,,,,,,,,,,,,,,,
+fellow-espresso-series-1,Fellow Espresso Series 1,Fellow,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,58mm,,Reservoir,,12.4 in × 17.24 in × 10.98 in,,,,,,https://www.wholelattelove.com/products/fellow-espresso-series-1
+fellow-espresso-series-1-machine,Fellow Espresso Series 1 Machine,Fellow,machine,,,,,,,,,,Vibration,58 mm,2 L,,,,,,,,,
+fellow-opus-2,Fellow Opus 2,Fellow,grinder,https://coffee-review.com/gear/fellow-opus-2/,,,,,,,,,,,,,,12.9 cm × 21.0 cm × 26.8 cm (5.1 × 8.3 × 10.6 in),,Stainless steel conical,48 mm,Stepless side dial,,https://fellowproducts.com/products/opus-2-conical-burr-grinder
+fiamma-astrolab-multiboiler,Fiamma Astrolab Multiboiler,Fiamma,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/fiamma-astrolab-multiboiler-2-group-black-white-espresso-machine
+fiamma-caravel,Fiamma Caravel,Fiamma,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/fiamma-caravel-1-group-black-espresso-machine-new
+fiamma-quadrant,Fiamma Quadrant,Fiamma,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/fiamma-quadrant-2-group-black-espresso-machine-new
+fiamma-quadrant-2-dsp,Fiamma Quadrant 2 DSP,Fiamma,machine,,,,,,,,,,Rotary,,,,3700 W,75 cm × 60 cm × 59.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/fiamma-quadrant-2-dsp-2-group-coffee-machine-white
+fiamma-vela,Fiamma Vela,Fiamma,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/fiamma-vela1-group-black-new
+flair-58-plus,Flair 58+,Flair,machine,https://coffee-review.com/gear/flair-58-plus/,,,,,,Manual lever,Electric 3-tier heated brew cylinder (external kettle for brew water),3 preset preheat tiers (low / medium / high),Manual direct lever (0–10+ bar with live pressure gauge),58 mm (commercial bottomless with walnut handle),90 ml brew cylinder (filled from kettle),,110–240 V (preheat controller),19.0 cm × 28.0 cm × 34.3 cm (7.5 × 11.0 × 13.5 in),12.0 lb (5.4 kg),,,,,https://flairespresso.com/products/flair-58-plus-2
+fracino-bambino,Fracino Bambino,Fracino,machine,,,,,,,,,,Rotary,,,,2800 W,580 mm × 500 mm × 535 mm,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-bambino-2-group-new
+fracino-bambino-luxury,Fracino Bambino Luxury,Fracino,machine,,,,,,,,,,Rotary,,,,2800 W,580 mm × 500 mm × 580 mm,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-bambino-luxury-2-group-stainless-espresso-machine-new
+fracino-contempo-lpg-dual-fuel,Fracino Contempo LPG Dual Fuel,Fracino,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-contempo-dual-fuel-2-group-new
+fracino-cybercino,Fracino Cybercino,Fracino,machine,,,,,,,Fully automatic,,,,,,,,700 mm × 580 mm × 670 mm,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-cybercino-2-group-new
+fracino-diablo-lpg-dual-fuel,Fracino Diablo LPG Dual Fuel,Fracino,machine,,,,,,,,,,Rotary,,,,,580 mm × 500 mm × 575 mm,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-diablo-2-group-dual-fuel-new-black
+fracino-retro-deluxe-lpg-dual-fuel,Fracino Retro Deluxe LPG Dual Fuel,Fracino,machine,,,,,,,,,,,,,,,580 mm × 500 mm × 830 mm,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-retro-deluxe-lpg-dual-fuel-2-group-new
+fracino-retro-lpg-dual-fuel,Fracino Retro LPG Dual Fuel,Fracino,machine,,,,,,,,,,,,,,,580 mm × 500 mm × 830 mm,,,,,,https://coffeemachinewarehouse.com.au/products/fracino-retro-dual-fuel-2-group-new
+franke-mytico-due-automatic,Franke Mytico Due Automatic,Franke,machine,,,,,,,,,,,,,,,925 mm × 644 mm × 610 mm,,,,,,https://coffeemachinewarehouse.com.au/products/franke-mytico-due-automatic-coffee-machine-new
+franke-mytico-vario-automatic,Franke Mytico Vario Automatic,Franke,machine,,,,,,,,,,,,,,,925 mm × 644 mm × 610 mm,,,,,,https://coffeemachinewarehouse.com.au/products/franke-mytico-vario-automatic-coffee-machine-new
+futurete-piccolina,Futurete Piccolina,Futurete,machine,,,,,,,,,,,,,Water line,,34 cm × 45 cm × 45 cm,,,,,,https://coffeemachinewarehouse.com.au/products/futurete-piccolina-1-group-brand-new-stainless-steel-espresso-coffee-machine
+futurmat-ottima-2-0,Futurmat Ottima 2.0,Futurmat,machine,,,,,,,,,,Rotary,,,,2800 W,71 cm × 51 cm × 42 cm,,,,,,https://coffeemachinewarehouse.com.au/products/futurmat-ottima-2-0-2-group-black-new
+gaggia-accademia,Gaggia Accademia,Gaggia,machine,,,,,,,Superautomatic,Single Thermoblock,,Vibration,,54 oz,Reservoir,,"11.10"" × 16.5"" × 15.15""",,,,,,https://www.wholelattelove.com/products/gaggia-accademia-espresso-machine
+gaggia-accademia-pre-2022,Gaggia Accademia (Pre 2022),Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.6L,Reservoir,,11 in × 16.8 in × 15.2 in,,,,,,https://www.wholelattelove.com/products/gaggia-accademia-pre-2022
+gaggia-anima,Gaggia Anima,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,Vibration,,60 fl-oz,Built-In Reservoir,,8.7 in × 16.93 in × 13.38 in,,,,,,https://www.wholelattelove.com/products/gaggia-anima-super-automatic-espresso-machine
+gaggia-anima-barista-plus,Gaggia Anima Barista Plus,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,60 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-anima-barista-plus-super-automatic-espresso-machine
+gaggia-anima-prestige,Gaggia Anima Prestige,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,60 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-anima-prestige-super-automatic-espresso-machine
+gaggia-besana,Gaggia Besana,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-besana-super-automatic-espresso-machine
+gaggia-brera,Gaggia Brera,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,40 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-brera-espresso-machine-in-black
+gaggia-brera-cappuccino,Gaggia Brera Cappuccino,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,40 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-brera-cappuccino-espresso-machine-in-black
+gaggia-cadorna-barista-plus,Gaggia Cadorna Barista Plus,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.5 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-cadorna-plus
+gaggia-cadorna-milk,Gaggia Cadorna Milk,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.5 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-cadorna-milk
+gaggia-cadorna-prestige,Gaggia Cadorna Prestige,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.5 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-cadorna-prestige
+gaggia-cadorna-style,Gaggia Cadorna Style,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.5 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-cadorna-style-automatic-espresso-machine
+gaggia-carezza-de-luxe,Gaggia Carezza De LUXE,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,53 mm,47 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-carezza-deluxe
+gaggia-classic-gt,Gaggia Classic GT,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Vibration,58 mm,67.6 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-classic-gt
+gaggia-classic-prestige,Gaggia Classic Prestige,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,,,,,,,,,,https://www.wholelattelove.com/products/gaggia-classic-prestige
+gaggia-classic-pro,Gaggia Classic Pro,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,72 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-classic-pro-espresso-machine-in-lobster-red
+gaggia-classic-pro-2019,Gaggia Classic Pro 2019,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,72 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-classic-pro-2019-with-tea-coated-brass-group
+gaggia-classic-pro-e24,Gaggia Classic Pro E24,Gaggia,machine,https://coffee-review.com/gear/gaggia-classic-pro-e24/,,,,,,,Single boiler (lead-free brass),Thermostat,15 bar vibration pump,58 mm,71 fl oz (2.1 L),,1350 W (120 V),23.0 cm × 24.0 cm × 38.0 cm (9.1 × 9.5 × 15.0 in),,,,,,https://www.gaggia.com/manual-machines/new-classic-e24/
+gaggia-classic-up,Gaggia Classic Up,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,2.1 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-classic-up-espresso-machine
+gaggia-espresso-evolution,Gaggia Espresso Evolution,Gaggia,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,53 mm,40 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-espresso-evolution
+gaggia-magenta-milk,Gaggia Magenta Milk,Gaggia,machine,,,,,,,Automatic,,,,,1.8 L,,,,,,,,,https://kaapisolutions.com/product/gaggia-magenta-milk-copy/
+gaggia-magenta-plus,Gaggia Magenta Plus,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.8 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-magenta-plus-super-automatic-espresso-machine
+gaggia-magenta-prestige,Gaggia Magenta Prestige,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.8 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-magenta-prestige-super-automatic-espresso-machine
+gaggia-naviglio-milk,Gaggia Naviglio Milk,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,1.5 L,,,,,,,,,https://www.wholelattelove.com/products/gaggia-naviglio-milk
+gaggia-velasca,Gaggia Velasca,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,54 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-velasca-automatic-coffee-and-espresso-machine
+gaggia-velasca-prestige,Gaggia Velasca Prestige,Gaggia,machine,,,,,,,Superautomatic,Thermoblock,,,,54 oz,,,,,,,,,https://www.wholelattelove.com/products/gaggia-velasca-prestige-one-touch-coffee-and-espresso-machine
+gemilai-crm3145,GEMILAI CRM3145 – Coffee Machine,Gemilai,machine,,,,,,,Semi-automatic,,,,,2.5 L,,,,,,,,,https://kaapisolutions.com/product/gemilai-coffee-machine/
+grimac-royal-falcon-la-valentina,Grimac Royal Falcon la Valentina,Grimac Royal Falcon,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,,,,,,,,,,,https://www.wholelattelove.com/products/la-valentina-automatic-espresso-machine
+illy-e-s-e-pod-coffee,Illy E.S.E. Pod Coffee,Illy,machine,,,,,,,Single-serve espresso,,,,,1 L,,,,,,,,,https://www.wholelattelove.com/products/illy-e-s-e-pod-coffee-machine-red
+illy-x1-anniversary-1935-espresso,Illy X1 Anniversary 1935 Espresso,Illy,machine,,,,,,,Single-serve espresso,Thermoblock,,No Pump,,,Built-In Reservoir,,10.6 in × 9.8 in × 13 in,,,,,,https://www.wholelattelove.com/products/francis-francis-x1-anniversary-1935-espresso-machine-in-black
+illy-x1-anniversary-e-s-e-pod-ground-coffee,Illy X1 Anniversary E.S.E. Pod & Ground Coffee,Illy,machine,,,,,,,Semi-automatic / prosumer,Single-Boiler Dual Use,,,,,Reservoir,,,,,,,,https://www.wholelattelove.com/products/x1-anniversary-e-s-e-pod-ground-coffee-machine-red
+illy-x1-iperespresso,Illy X1 iperEspresso,Illy,machine,,,,,,,Single-serve espresso,,,,,34 oz,,,,,,,,,https://www.wholelattelove.com/products/francis-francis-x1-for-iperespresso-in-black
+illy-x1-iperespresso-anniversary-1935,Illy X1 iperEspresso Anniversary 1935,Illy,machine,,,,,,,Single-serve espresso,Thermoblock,,,,1.0 L,,,,,,,,,https://www.wholelattelove.com/products/francis-francis-x1-anniversary-1935-espresso-machine-in-red
+illy-x7-1-iperespresso,Illy X7.1 iperEspresso,Illy,machine,,,,,,,Single-serve espresso,Thermoblock,,,,1.0 L,,,,,,,,,https://www.wholelattelove.com/products/francisfrancis-x7-1-iperespresso-black
+illy-y3-2-iperespresso-espresso-coffee,Illy Y3.2 iperEspresso Espresso & Coffee,Illy,machine,,,,,,,Single-serve espresso,,,,,,,,,,,,,,https://www.wholelattelove.com/products/francis-francis-y3-2-espresso-and-coffee-machine-in-red
+illy-y5-iperespresso-espresso-coffee,Illy Y5 iperEspresso Espresso & Coffee,Illy,machine,,,,,,,Single-serve espresso,,,,,0.9 L,,,,,,,,,https://www.wholelattelove.com/products/francisfrancis-y5-duo-espresso-coffee-machine-in-black-1
+illy-y5-iperespresso-milk-espresso-coffee,"Illy Y5 iperEspresso Milk, Espresso & Coffee",Illy,machine,,,,,,,Single-serve espresso,,,,,0.9 L,,,,,,,,,https://www.wholelattelove.com/products/francis-francis-y5-milk-espresso-and-coffee-machine-in-satin
+isomac-pro-6-1,Isomac Pro 6.1,Isomac,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,2.9 L,Water tank or water line,1800 W,330 mm × 430 mm × 425 mm,,,,,,https://coffeemachinewarehouse.com.au/products/isomac-pro-6-1-1-group-new
+isomac-pro-dual-boiler,Isomac Pro Dual Boiler,Isomac,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2.9 L,Water tank or water line,1800 W,330 mm × 430 mm × 425 mm,,,,,,https://coffeemachinewarehouse.com.au/products/isomac-pro-dual-boiler-1-group-new
+isomac-tea-due,Isomac Tea Due,Isomac,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,1400 W,27 cm × 43 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/isomac-tea-due-1-group-coffee-machine-new-parent
+isomac-zaffiro-due,Isomac Zaffiro Due,Isomac,machine,,,,,,,,Single boiler,,Vibration,58 mm,3 L,,1400 W,23 cm × 41 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/isomac-zaffiro-due-1-group-new
+izzo-alex-duetto-iv-plus,Izzo Alex Duetto IV Plus,Izzo,machine,,,,,,,,Dual boiler,,Rotary,,2.3 L,,1200 / 800 W,13.5 in. × 17.5 in. × 16.5 in.,,,,,,https://espressooutlet.com/products/izzo-alex-duetto-iv-plus-espresso-machine
+izzo-alex-leva,Izzo Alex Leva,Izzo,machine,,,,,,,,Heat exchanger,,,,,Water line,1750 W,37 cm × 44 cm × 80 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-alex-levafull-pull-lever-plumbed-no-pump-1-group-new
+izzo-alex-pid-plus,Izzo Alex PID Plus,Izzo,machine,,,,,,,,Heat exchanger,,Rotary,,3 L,,15701 W,37 cm × 43 cm × 43 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-alex-pid-plus-1-group-new
+izzo-valchiria-leva-pid,Izzo Valchiria Leva PID,Izzo,machine,,,,,,,,,,,,,,3400 W,82 cm × 56 cm × 83 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-valchiria-leva-pid-2-group-stainless-new
+izzo-valexia-spring-leva,Izzo Valexia Spring Leva,Izzo,machine,,,,,,,,Heat exchanger,,,,,Water line,1750 W,37 cm × 44 cm × 80 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-valexia-spring-leva-1-group-stainless-new
+izzo-vivi-duetto-dual-boiler,Izzo Vivi Duetto Dual Boiler,Izzo,machine,,,,,,,,,,Vibration,,,,,31 cm × 42 cm × 38 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-vivi-duetto-dual-boiler-1-group-coffee-machine-new-parent
+izzo-vivi-flat,Izzo Vivi Flat,Izzo,machine,,,,,,,,Heat exchanger,,Vibration,,2 L,,1570 W,31 cm × 43 cm × 39 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-vivi-flat-1-group-coffee-machine-new-parent
+izzo-vivi-pid,Izzo Vivi PID,Izzo,machine,,,,,,,,Heat exchanger,,Vibration,,3 L,,1400 W,29 cm × 41 cm × 35 cm,,,,,,https://coffeemachinewarehouse.com.au/products/izzo-vivi-pid-1-group-new
+jettino-jl30b,Jettino JL30B,Jettino,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/jettino-jl30b/
+jura-c3,JURA C3,JURA,machine,,,,,,,Superautomatic,Thermoblock,,Vibration,,54oz,Reservoir,,10.2 in × 17.2 in × 12.8 in,,,,,,https://www.wholelattelove.com/products/jura-c3-super-automatic-espresso-machine
+jura-c9,JURA C9,JURA,machine,,,,,,,Superautomatic,Thermoblock,,Vibration,,,Reservoir,,10.2 in × 17.2 in × 12.8 in,,,,,,https://www.wholelattelove.com/products/jura-c9-super-automatic-espresso-machine
+jura-e10,JURA E10,JURA,machine,,,,,,,Superautomatic,Thermoblock,,Vibration,,64 oz,Reservoir,,10.6 in × 17.6 in × 13.7 in,,,,,,https://www.wholelattelove.com/products/jura-e10-espresso-machine
+jura-e4,JURA E4,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,1.9 L,,,,,,,,,https://www.wholelattelove.com/products/jura-e4-super-automatic-espresso-machine
+jura-e6,JURA E6,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,1.8 L,,,,,,,,,https://www.wholelattelove.com/products/jura-e6-super-automatic-espresso-machine
+jura-e8,JURA E8,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,64 oz,Internal reservoir,,,,,,,,https://www.wholelattelove.com/products/jura-e8-espresso-machine
+jura-e8-gen-4,JURA E8 - Gen 4,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,64 oz,,,,,,,,,https://www.wholelattelove.com/products/jura-e8-espresso-machine-gen-4
+jura-ena-4,JURA ENA 4,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,37 oz,,,,,,,,,https://www.wholelattelove.com/products/jura-ena-4-super-automatic-espresso-machine
+jura-ena-8,JURA ENA 8,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,1.1 L,,,,,,,,,https://www.wholelattelove.com/products/jura-ena-8-super-automatic-espresso-machine
+jura-giga-10,JURA GIGA 10,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,,,,,,,,,,https://www.wholelattelove.com/products/jura-giga-10-espresso-machine
+jura-giga-w10-diamond,Jura Giga W10 – Diamond Silver,Jura,machine,,,,,,,,Thermoblock,,,,2.6 L,,,,,,,,,
+jura-giga-x3-gen-ii-pro-aluminium,Jura Giga X3 Gen II Pro – Aluminium,Jura,machine,,,,,,,,Thermoblock,,,,5 L,,,,,,,,,
+jura-giga-x8-professional,JURA GIGA X8 Professional,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,,,,,,,,,,https://www.wholelattelove.com/products/jura-giga-x8-professional-espresso-machine
+jura-giga-x8-speed,Jura GIGA X8 Speed,Jura,machine,,,,,,,Superautomatic,Thermoblock,,,,,,,,,,,,,
+jura-giga-x9-pro,Jura GIGA X9 Pro,Jura,machine,,,,,,,,Thermoblock,,,,,,,,,,,,,
+jura-j10-twin,JURA J10 Twin,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,64 oz,,,,,,,,,https://www.wholelattelove.com/products/jura-j10-twin-espresso-machine
+jura-j8-twin,JURA J8 Twin,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,64 oz,,,,,,,,,https://www.wholelattelove.com/products/jura-j8-twin-espresso-machine
+jura-jx6-dark-inox,Jura JX6 Dark Inox,Jura,machine,,,,,,,,Thermoblock,,,,5 L,,,,,,,,,
+jura-s8,JURA S8,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,63.6 fl oz,,,,,,,,,https://www.wholelattelove.com/products/jura-s8-super-automatic-espresso-machine
+jura-w4-dark-inox,Jura W4 Dark Inox,Jura,machine,,,,,,,Superautomatic,Thermoblock,,,,3 L,,,,,,,,,
+jura-w8-dark-inox,Jura W8 Dark Inox,Jura,machine,,,,,,,Superautomatic,Thermoblock,,,,3 L,,,,,,,,,
+jura-w8-professional,JURA W8 Professional,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,3 L,,,,,,,,,https://www.wholelattelove.com/products/jura-w8-professional-automatic-espresso-machine
+jura-we6,JURA WE6,Jura,machine,,,,,,,Superautomatic,Thermoblock,,,,3 L,,,,,,,,,
+jura-we8,Jura WE8,Jura,machine,,,,,,,Superautomatic,Thermoblock,,,,3 L,,,,,,,,,
+jura-x10,JURA X10,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,169 oz,,,,,,,,,https://www.wholelattelove.com/products/jura-x10-dark-inox-espresso-machine
+jura-x10-dark-inox,Jura X10 Dark Inox,Jura,machine,,,,,,,Superautomatic,Thermoblock,,,,5 L,,,,,,,,,
+jura-x4-dark-inox,Jura X4 Dark Inox,Jura,machine,,,,,,,,Thermoblock,,,,5 L,,,,,,,,,
+jura-xj9-executive,Jura XJ9 Executive,Jura,machine,,,,,,,Superautomatic,,,,,4 L,,,,,,,,,
+jura-z10-gen-1,JURA Z10 - Gen 1,JURA,machine,,,,,,,Superautomatic,Thermoblock,,,,2.4 L,,,,,,,,,https://www.wholelattelove.com/products/jura-z10-super-automatic-espresso-machine-gen-1
+jura-z10-gen-2,JURA Z10 Gen 2,JURA,machine,,,,,,,Superautomatic,,,,,,,,,,,,,,https://www.wholelattelove.com/products/jura-z10-super-automatic-espresso-machine
+kees-van-der-westen-mirage-duette,Kees Van Der Westen Mirage Duette,Kees Van Der Westen,machine,,,,,,,,,,,,,,3680 W,,,,,,,https://coffeemachinewarehouse.com.au/products/kees-van-der-westen-mirage-duette-2-group-espresso-coffee-machine
+la-marzocco-linea-micra,La Marzocco Linea Micra,La,machine,https://coffee-review.com/gear/la-marzocco-linea-micra/,,,,,,,"Dual boiler (0.25 L stainless brew + integrated group, 1.6 L stainless steam)",Dual PID via La Marzocco Home App and onboard controls,Commercial rotary pump,58 mm (convertible spouted / bottomless portafilter),67.6 fl oz (2.0 L) removable,Dual: internal 2.0 L reservoir or direct plumb-in (with kit),1620 W (115 V US),29.0 cm × 46.0 cm × 32.0 cm (11.4 × 18.1 × 12.6 in),46.0 lb (20.9 kg),,,,,https://home.lamarzoccousa.com/product/linea-micra/
+la-cimbali-elective,La Cimbali Elective Espresso Grinder,La Cimbali,grinder,,,,,,,,,,,,,,,,,Flat,64 mm,,,
+la-cimbali-g50-grinder-doser,La Cimbali G50 Grinder Doser,La Cimbali,grinder,,,,,,,,,,,,,,,,,,,,,
+la-cimbali-m100-attiva,La Cimbali M100 Attiva,La Cimbali,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/la-cimbali-m100-attiva/
+la-cimbali-m200,La Cimbali M200 Espresso Machine,La Cimbali,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/la-cimbali-m200-espresso-machine/
+la-cimbali-m200-gti,La Cimbali M200 GTI,La Cimbali,machine,,,,,,,,,,,,,,6200 W,88.7 cm × 64.9 cm × 51.6 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-cimbali-m200-gti-2-group-black-red-new-2
+la-cimbali-m26-be,La Cimbali M26 BE,La Cimbali,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/la-cimbali-m26-be/
+la-cimbali-m40-commercial,La Cimbali M40 Commercial Espresso Machine,La Cimbali,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/la-cimbali-m40-commercial-espresso-machine/
+la-cimbali-s-lite-cp13-super-automatic,La Cimbali S-Lite CP13 Super Automatic Espresso Machine,La Cimbali,machine,,,,,,,Bean-to-cup,,,,,,,,,,,,,,https://capitalcityroasters.com/product/la-cimbali-s-lite-cp13-super-automatic-espresso-machine/
+la-cimbali-s15,La Cimbali S15,La Cimbali,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/lacimbali-s15/
+la-cimbali-s20,La Cimbali S20,La Cimbali,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/lacimbali-s20-automatic-coffee-machine/
+la-cimbali-s30,La Cimbali S30,La Cimbali,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/lacimbali-s30/
+la-cimbali-s60,La Cimbali S60,La Cimbali,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/lacimbali-s60/
+la-marzocco-fb70-automatic,La Marzocco FB70 Automatic,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,
+la-marzocco-fb80-automatic,La Marzocco FB80 – Automatic,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,
+la-marzocco-gb5,La Marzocco GB5,La Marzocco,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://www.wholelattelove.com/products/la-marzocco-gb-5-2-group-auto-espresso-machine
+la-marzocco-gb5-av,La Marzocco GB5 AV,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,
+la-marzocco-gb5-s-abr,La Marzocco GB5 S ABR,La Marzocco,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-gb5-s-abr-2-group-coffee-machine-stainless
+la-marzocco-gb5-x,La Marzocco GB5 X,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-gb5-x-2-group-coffee-machine-stainless
+la-marzocco-gb5-x-abr,La Marzocco GB5 X ABR,La Marzocco,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-gb5-x-abr-2-group-coffee-machine-stainless-new
+la-marzocco-gs-3-automatic,La Marzocco GS/3 Automatic,La Marzocco,machine,,,,,,,,Dual boiler,,Rotary,58 mm,3.5 L,Water tank or water line,,,,,,,,
+la-marzocco-gs3,La Marzocco GS3,La Marzocco,machine,,,,,,,Semi-automatic / prosumer,,,,,118 fl-oz,Reservoir and Water Line,,16 in × 21 in × 14 in,,,,,,https://www.wholelattelove.com/products/la-marzocco-gs-3-1-group-auto-espresso-machine
+la-marzocco-gs3-av,La Marzocco GS3 AV,La Marzocco,machine,,,,,,,,Dual boiler,,Rotary,58 mm,3.5 L,Water tank or water line,2120 W,40 cm × 53 cm × 35.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-gs3-av-1-group-stainless-new
+la-marzocco-gs3-mp,La Marzocco GS3 MP,La Marzocco,machine,,,,,,,,Dual boiler,,Rotary,58 mm,3.5 L,Water tank or water line,2120 W,40 cm × 53 cm × 35.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-gs3-mp-1-group-stainless-new
+la-marzocco-kb90,La Marzocco KB90,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-kb90-3-group-red-new
+la-marzocco-kb90-abr,La Marzocco KB90 ABR,La Marzocco,machine,,,,,,,,,,,,,,5400 W,81 cm × 62 cm × 45 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-kb90-abr-2-group-coffee-machine
+la-marzocco-leva-s2,La Marzocco Leva S2,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,
+la-marzocco-leva-x,La Marzocco Leva X,La Marzocco,machine,,,,,,,,,,Rotary,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-leva-x-1-group-coffee-machine
+la-marzocco-leva-x2,La Marzocco Leva X2,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,
+la-marzocco-linea,La Marzocco Linea,La Marzocco,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://www.wholelattelove.com/products/la-marzocco-linea-1-group-auto-espresso-machine
+la-marzocco-linea-classic-s,La Marzocco Linea Classic S,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-linea-classic-s-2-group-stainless-new
+la-marzocco-linea-pb,La Marzocco Linea PB,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-linea-pb-2-group-coffee-machine-black
+la-marzocco-linea-pb-abr,La Marzocco Linea PB ABR,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-linea-pb-abr-2-group-coffee-machine-stainless
+la-marzocco-linea-pb-x,La Marzocco Linea PB X,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-linea-pb-x-2-group-espresso-coffee-machine-stainless-brand-new
+la-marzocco-linea-pb-x-abr,La Marzocco Linea PB X ABR,La Marzocco,machine,,,,,,,,,,,,,,5670 W,71 cm × 59 cm × 53 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-linea-pb-x-abr-2-group-coffee-machine-stainless-new
+la-marzocco-strada,La Marzocco Strada,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,
+la-marzocco-strada-s,La Marzocco Strada S,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-strada-s-2-group-coffee-machine-stainless
+la-marzocco-strada-s-abr,La Marzocco Strada S ABR,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-strada-s-abr-2-group-coffee-machine
+la-marzocco-strada-x,La Marzocco Strada X,La Marzocco,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-marzocco-strada-x-2-group-coffee-machine
+la-pavoni-botticelli-specialty-dual-boiler-pid,La Pavoni Botticelli Specialty Dual Boiler PID,La Pavoni,machine,,,,,,,,,,Rotary,,,,2400 W,33 cm × 42.5 cm × 42.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-botticelli-specialty-dual-boiler-pid-1-group-espresso-coffee-machine-new
+la-pavoni-cellini-classic,La Pavoni Cellini Classic,La Pavoni,machine,,,,,,,,Heat exchanger,,Vibration,,2.9 L,,1400 W,30 cm × 43 cm × 39.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-cellini-classic-1-group-black-new
+la-pavoni-cellini-evo,La Pavoni Cellini EVO,La Pavoni,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,1.7 L,,1520 W,29.5 cm × 43 cm × 37 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-cellini-evo-1-group-coffee-machine-stainless-steel
+la-pavoni-cellini-evo-pid,La Pavoni Cellini EVO PID,La Pavoni,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,1.7 L,Water tank or water line,1520 W,29.5 cm × 43 cm × 37 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-cellini-evo-pid-1-group-new
+la-pavoni-cellini-evo-v2,La Pavoni Cellini EVO V2,La Pavoni,machine,,,,,,,,Heat exchanger,,Rotary,,2.9 L,Water tank or water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-cellini-evo-v2-1-group-black-new-2
+la-pavoni-cellini-mini,La Pavoni Cellini Mini,La Pavoni,machine,,,,,,,,Single boiler,,Vibration,,2.9 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-cellini-mini-1-group-coffee-machine-new-parent
+la-pavoni-cellini-mini-x,La Pavoni Cellini Mini X,La Pavoni,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,1.7 L,,1350 W,24 cm × 43 cm × 36 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-cellini-mini-x-1-group-coffee-machine-new-parent
+la-pavoni-diamante-lever,La Pavoni Diamante Lever,La Pavoni,machine,,,,,,,,,,Rotary,,,,4000 W,77 cm × 54 cm × 55 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-diamante-lever-2-group-coffee-machine-blue-chrome-new-1
+la-pavoni-diamantina,La Pavoni Diamantina,La Pavoni,machine,,,,,,,,,,Rotary,,,,2380 W,51 cm × 50 cm × 54 cm,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-diamantina-1-group-stainless-gold-new
+la-pavoni-europiccola-epc-8,La Pavoni Europiccola EPC-8,La Pavoni,machine,,,,,,,Manual,,,,,,,,,,,,,,https://www.wholelattelove.com/products/la-pavoni-europiccola-epc-8-espresso-machine
+la-pavoni-europiccola-lusso,La Pavoni Europiccola Lusso,La Pavoni,machine,,,,,,,,Single boiler,,,52 mm,0.8 L,,950 W,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-europiccola-1-group-new-chrome
+la-pavoni-expo-2015,La Pavoni Expo 2015,La Pavoni,machine,,,,,,,,Single boiler,,,52 mm,1.6 L,,950 W,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-expo-2015-1-group-new
+la-pavoni-professional-esperto-abile,La Pavoni Professional Esperto Abile,La Pavoni,machine,,,,,,,,Single boiler,,,52 mm,1.6 L,,950 W,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-professional-esperto-abile-1-group-new
+la-pavoni-professional-lusso,La Pavoni Professional Lusso,La Pavoni,machine,,,,,,,,Single boiler,,,52 mm,1.6 L,,950 W,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-professional-pl-1-group-new
+la-pavoni-stradivari-profi-lusso-lever,La Pavoni Stradivari Profi Lusso Lever,La Pavoni,machine,,,,,,,,Single boiler,,,52 mm,,,1000 W,,,,,,,https://coffeemachinewarehouse.com.au/products/la-pavoni-stradivari-profi-lusso-lever-1-group-new
+la-spaziale-dream-direct-plumb,La Spaziale Dream Direct-Plumb,La Spaziale,machine,,,,,,,,Dual boiler,,,58 mm,,,,,,,,,,https://espressooutlet.com/products/la-spaziale-dream-espresso-machine
+la-spaziale-dream-t-reservoir,La Spaziale Dream T Reservoir,La Spaziale,machine,,,,,,,,Dual boiler,,Vibration,53 mm,,Front-access refillable reservoir,,,,,,,,https://espressooutlet.com/products/la-spaziale-dream-t
+la-spaziale-s1-mini-vivaldi-mk-ii,La Spaziale S1 Mini Vivaldi MK II,La Spaziale,machine,,,,,,,,Dual boiler,,Vibration,53 mm,3 L,,,,,,,,,
+la-spaziale-s10,La Spaziale S10 2 Group Coffee Machine,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s10-coffee-machine/
+la-spaziale-s11-brio,La Spaziale S11 Brio Espresso Machine,La Spaziale,machine,,,,,,,Commercial,Dual boiler,,,,,,,,,,,,,https://espressooutlet.com/products/la-spaziale-s11-brio-espresso-machine
+la-spaziale-s15,La Spaziale S15,La Spaziale,machine,,,,,,,Capsule,,,,,5.5 L,Water tank or water line,,,,,,,,
+la-spaziale-s2-ek,La Spaziale S2 EK,La Spaziale,machine,,,,,,,Commercial,Heat exchanger,,,,,,,,,,,,,https://espressooutlet.com/products/la-spaziale-s2-ek-espresso-machine
+la-spaziale-s2-spazio,La Spaziale S2 Spazio 2 Group,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s2-spazio-2-group/
+la-spaziale-s2-spazio-compact,La Spaziale S2 Spazio Compact,La Spaziale,machine,,,,,,,Commercial,Heat exchanger,,,53 mm,,,,,,,,,,https://espressooutlet.com/products/la-spaziale-s2-spazio-compact-espresso-machine
+la-spaziale-s2-spazio-tall-cup,La Spaziale S2 Spazio Tall Cup,La Spaziale,machine,,,,,,,Commercial,Heat exchanger,,,53 mm,,,"Approximately 2,300W to 3,800W depending configuration",,,,,,,https://espressooutlet.com/products/la-spaziale-s2-spazio-2g-ta-volumetric-espresso-machine
+la-spaziale-s21,La Spaziale S21 2 Group Espresso Machine,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s21-2-group-espresso-machine/
+la-spaziale-s25-2group,La Spaziale S25 2Group,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s25-2group/
+la-spaziale-s40-suprema,La Spaziale S40 Suprema 2 Group,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s40-suprema-2-group/
+la-spaziale-s5-ek-automatic,La Spaziale S5 EK 1 Group Automatic,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s5-ek-1-group-automatic/
+la-spaziale-s50-3-0,La Spaziale S50 3.0 2 Group,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s50-3-0-2-group/
+la-spaziale-s8-ek-compact,La Spaziale S8 EK 2 Group Compact,La Spaziale,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/la-spaziale-s8-ek-2-group-compact/
+la-spaziale-s9-dsp,La Spaziale S9 DSP,La Spaziale,machine,,,,,,,Commercial,Heat exchanger,,,58 mm,,,,,,,,,,https://espressooutlet.com/products/la-spaziale-s9-dsp-2g-volumetric-espresso-machine
+la-spaziale-s9-ek-compact,La Spaziale S9 EK 2 Group Compact,La Spaziale,machine,,,,,,,Commercial,Heat exchanger,,,53 mm,,,"Approximately 2,300W to 3,800W depending configuration",,,,,,,https://espressooutlet.com/products/la-spaziale-s9-ek-compact-espresso-machine
+la-spaziale-vivaldi-ii,La Spaziale Vivaldi II,La Spaziale,machine,,,,,,,,Dual boiler,,Rotary,53 mm,,Water line,,,,,,,,https://espressooutlet.com/products/la-spaziale-vivaldi-ii-espresso-machine
+lavazza-classy-mini,Lavazza Classy Mini,Lavazza,machine,,,,,,,Single-serve espresso,,,,,0.7 L,,,5.3 in. × 13.4 in. × 10.2 in.,,,,,,https://www.wholelattelove.com/products/lavazza-classy-mini-espresso-machine-black
+lelit-anita,Lelit Anita,Lelit,machine,,,,,,,Semi-automatic / prosumer,Single Boiler Dual-Use,,Vibration,57mm,2.7L,Reservoir,,12.4 in × 10.3 in × 14.6 in,,,,,,https://www.wholelattelove.com/products/lelit-anita-espresso-machine-with-built-in-grinder
+lelit-anna,Lelit Anna,Lelit,machine,,,,,,,Semi-automatic / prosumer,Single Boiler Dual-Use,,Vibration,57mm,2.7L,Reservoir,,9 in × 10.3 in × 13.4 in,,,,,,https://www.wholelattelove.com/products/lelit-anna-espresso-machine
+lelit-bianca-v3,Lelit Bianca V3,Lelit,machine,https://coffee-review.com/gear/lelit-bianca-v3/,,,,,,,"Dual boiler (0.8 L coffee, 1.5 L steam, AISI 316L stainless steel)",Dual PID via LCC OLED display,Rotary pump,58 mm (L58E group),"84.5 fl oz (2.5 L, movable to 3 sides)",Reservoir or direct water line,1400 W steam / 1000 W coffee (120 V),29.0 cm × 48.5 cm × 40.0 cm (11.4 × 19.1 × 15.7 in),,,,,,https://www.lelit.com/product/bianca-pl162t
+lelit-elizabeth,Lelit Elizabeth,Lelit,machine,https://coffee-review.com/gear/lelit-elizabeth/,,,,,,,"Dual boiler (0.3 L brass coffee, 0.6 L AISI 316L stainless steel steam)",Dual PID via LCC OLED graphic display,Vibration pump,58 mm (LELIT58 commercial group),84.5 fl oz (2.5 L) with Reserve mode,Built-in reservoir,1200 W (120 V),32.0 cm × 38.0 cm × 38.0 cm (12.6 × 15.0 × 15.0 in),33.7 lb (15.3 kg),,,,,https://www.lelit.com/product/elizabeth-pl92t/
+lelit-elizabeth-v3,Lelit Elizabeth V3,Lelit,machine,,,,,,,,,,Vibration,58 mm,2.5 L,,2200 W,31 cm × 27 cm × 38 cm,,,,,,https://coffeemachinewarehouse.com.au/products/lelit-elizabeth-v3-1-group-new
+lelit-mara-x,Lelit Mara X,Lelit,machine,https://coffee-review.com/gear/lelit-mara-x/,,,,,,,Heat exchanger (1.8 L AISI 316L stainless steel boiler),Dual-probe PID with 3 temp settings and Xmode Coffee / Steam,Silent vibration pump,58 mm (L58E group),84.5 fl oz (2.5 L),Built-in reservoir,1400 W (120 V),22.5 cm × 52.0 cm × 35.5 cm (8.9 × 20.5 × 14.0 in),,,,,,https://www.lelit.com/product/marax-pl62x/
+lelit-mara-x3,Lelit Mara X3,Lelit,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,2.5 L,,,,,,,,,https://www.wholelattelove.com/products/lelit-mara-x3-espresso-machine
+lelit-victoria,Lelit Victoria,Lelit,machine,https://coffee-review.com/gear/lelit-victoria/,,,,,,,Single boiler (0.3 L brass),PID via LCC OLED graphic display,15 bar vibration pump,58 mm (LELIT58 commercial group),84.5 fl oz (2.5 L) removable,Built-in reservoir,1200 W (120 V),22.5 cm × 38.0 cm × 38.0 cm (9.0 × 15.0 × 15.0 in),24.9 lb (11.3 kg),,,,,https://www.wholelattelove.com/products/lelit-victoria-espresso-machine
+lucca-m58,LUCCA M58,LUCCA,machine,,,,,,,,Dual boiler,,Rotary,58 mm,,Water tank or water line,,,,,,,,
+lucca-solo,LUCCA Solo,LUCCA,machine,,,,,,,,Single boiler,,Vibration,58 mm,3 L,,,,,,,,,https://espressooutlet.com/products/lucca-solo-espresso-machine
+macap-m2e-silent-programmable-on-demand-grinder-chrome-c83,MACAP M2E Silent Programmable On Demand Grinder Chrome C83,Macap,grinder,,,,,,,,,,,,,,,,,Flat,50 mm,Stepless,,
+macap-m2m-silent-manual-on-demand-grinder-ivory-co6,MACAP M2M Silent Manual On Demand Grinder Ivory CO6,Macap,grinder,,,,,,,,,,,,,,,,,Flat,50 mm,Stepless,,
+macap-mi40,Macap Mi40,Macap,grinder,,,,,,,,,,,,,,,,,Flat,65 mm,,,
+macap-mxd-xtreme,Macap MXD Xtreme,Macap,grinder,,,,,,,,,,,,,,,,,Flat,75 mm,Stepless,,
+macwild-pro,MacWild Pro,MacWild,machine,,,,,,,,,,,,,,2750 W,,,,,,,https://coffeemachinewarehouse.com.au/products/macwild-pro-1-group-black-grey-red-brand-new
+mazzer-kong-sg,Mazzer Kong Sg,Mazzer,grinder,,,,,,,,,,,,,,,,,Conical,63 mm,Stepless,,
+mazzer-philos,Mazzer Philos,Mazzer,grinder,https://coffee-review.com/gear/mazzer-philos/,,,,,,,,,,,,,"400 W (1,600 RPM at 60 Hz / 1,400 RPM at 50 Hz)",15.3 cm × 35.1 cm × 36.1 cm (6.0 × 13.8 × 14.2 in),27.5 lb (12.5 kg),Stainless steel flat (I189D or I200D),64 mm,Stepped (6-micron steps) or stepless micrometrical rear dial,Single-dose manual dosing into magnetic cup,https://www.mazzer.com/en/product/philos/
+mazzer-super-jolly-v-up,Mazzer Super Jolly V Up,Mazzer,grinder,,,,,,,,,,,,,,,,,Flat,64 mm,Stepless,,
+mazzer-zm,Mazzer ZM,Mazzer,grinder,,,,,,,,,,,,,,,,,Flat,83 mm,,,
+melitta-cafina-ct8,Melitta Cafina CT8,Melitta,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/melitta-cafina-ct8/
+melitta-cafina-xt4,Melitta Cafina XT4,Melitta,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/melitta-cafina-xt4/
+melitta-cafina-xt5,Melitta Cafina XT5,Melitta,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/melitta-cafina-xt5/
+melitta-cafina-xt6,Melitta Cafina XT6,Melitta,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/melitta-cafina-xt6/
+meraki-gen-2,Meraki Gen 2,Meraki,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2 L,,1600 W,37 cm × 37 cm × 41.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/meraki-gen-2-1-group-coffee-machine-new-parent
+modbar-espresso-system-av,Modbar Espresso System AV Chrome,Modbar,machine,,,,,,,,,,,,,,,,,,,,,
+my-espressino-jl36a,My Espressino JL36A,My Espressino,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/my-espressino-jl36a/
+my-espressino-professional-piccolo-double-group,My Espressino Professional Piccolo Double Group,My Espressino,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/my-espressino-professional-piccolo-double-group/
+necta-kalea,Necta Kalea,Necta,machine,,,,,,,Automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/necta-kalea/
+nespresso-citiz,Nespresso CitiZ,Nespresso,machine,,,,,,,Single-serve espresso,Thermoblock,,,,34 oz,Reservoir,,5 in × 14.5 in × 11 in,,,,,,https://www.wholelattelove.com/products/nespresso-citiz-espresso-machine-by-delonghi-black
+nespresso-citiz-milk,Nespresso CitiZ & Milk,Nespresso,machine,,,,,,,Single-serve espresso,,,Vibration Pump,,,,,,,,,,,https://www.wholelattelove.com/products/nespresso-citiz-milk-espresso-machine
+nespresso-essenza-mini,Nespresso Essenza Mini,Nespresso,machine,,,,,,,Single-serve espresso,Thermoblock,,Vibration Pump,,,Built-In Reservoir,,4.3 in × 12.8 in × 8.1 in,,,,,,https://www.wholelattelove.com/products/nespresso-essenza-mini-in-piano-black
+nespresso-essenza-plus,Nespresso Essenza Plus,Nespresso,machine,,,,,,,Single-serve espresso,,,,,33.8 oz,Reservoir,,4.75 in × 15.75 in × 10 in,,,,,,https://www.wholelattelove.com/products/nespresso-essenza-plus-espresso-machine-by-delonghi-red
+nespresso-gran-lattissima,Nespresso Gran Lattissima,Nespresso,machine,,,,,,,Single-serve espresso,,,,,,,,,,,,,,https://www.wholelattelove.com/products/nespresso-gran-lattissima-espresso-machine-by-delonghi-black
+nespresso-inissia,Nespresso Inissia,Nespresso,machine,,,,,,,Single-serve espresso,Thermoblock,,,,24 oz,,,,,,,,,https://www.wholelattelove.com/products/nespresso-inissia-c40-in-red
+nespresso-lattissima-one,Nespresso Lattissima One,Nespresso,machine,,,,,,,Single-serve espresso,,,,,,,,,,,,,,https://www.wholelattelove.com/products/delonghi-nespresso-lattissima-one-in-white
+nespresso-lattissima-pro-en750mb,Nespresso Lattissima Pro EN750MB,Nespresso,machine,,,,,,,Single-serve espresso,Thermoblock,,,,43 oz,,,,,,,,,https://www.wholelattelove.com/products/delonghi-nespresso-lattissima-pro-en750mb
+nespresso-lattissima-touch,Nespresso Lattissima Touch,Nespresso,machine,,,,,,,Single-serve espresso,Thermoblock,,,,,,,,,,,,,https://www.wholelattelove.com/products/delonghi-lattissima-touch-en-550-s
+nespresso-pixie,Nespresso Pixie,Nespresso,machine,,,,,,,Single-serve espresso,Thermoblock,,,,24 oz,,,,,,,,,https://www.wholelattelove.com/products/nespresso-pixie-espresso-machine-by-delonghi-dark-blue
+nespresso-vertuo,Nespresso Vertuo,Nespresso,machine,,,,,,,Single-serve espresso,,,,,,,,,,,,,,https://www.wholelattelove.com/products/nespresso-vertuo-espresso-machine-by-delonghi-silver
+nespresso-vertuo-next,Nespresso Vertuo Next,Nespresso,machine,,,,,,,Single-serve espresso,,,,,37 oz,,,,,,,,,https://www.wholelattelove.com/products/nespresso-vertuo-next-espresso-machine-by-delonghi-grey
+nespresso-vertuoplus,Nespresso VertuoPlus,Nespresso,machine,,,,,,,Single-serve espresso,,,,,,,,,,,,,,https://www.wholelattelove.com/products/nespresso-vertuoplus-espresso-machine-in-black-matte
+nespresso-vertuoplus-deluxe,Nespresso VertuoPlus Deluxe,Nespresso,machine,,,,,,,Single-serve espresso,,,,,,,,,,,,,,https://www.wholelattelove.com/products/nespresso-vertuoplus-deluxe-espresso-machine-in-black
+niche-zero,Niche Zero,Niche,grinder,https://coffee-review.com/gear/niche-zero/,,,,,,,,,,,,,110–120 V / 50–60 Hz (US); motor wattage unpublished by maker,12.2 cm × 21.1 cm × 31.1 cm (4.8 × 8.3 × 12.2 in),9.0 lb (4.1 kg),Hardened steel conical,63 mm,Stepless infinite dial,Single-dose manual dosing into 58 mm grind cup,https://www.nichecoffee.co.uk/products/niche-zero
+nuova-simonelli-appia-ii,Nuova Simonelli Appia II,Nuova Simonelli,machine,,,,,,,,,,,,,,,,,,,,,
+nuova-simonelli-appia-life,Nuova Simonelli Appia Life,Nuova Simonelli,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/nuova-simonelli-appia-life-1-group-commercial-black-new
+nuova-simonelli-appia-life-compact,Nuova Simonelli Appia Life Compact,Nuova Simonelli,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://espressooutlet.com/products/nuova-simonelli-appia-life-compact
+nuova-simonelli-appia-life-semiautomatic,Nuova Simonelli Appia Life SemiAutomatic,Nuova Simonelli,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://capitalcityroasters.com/product/nuova-simonelli-appia-life-semiautomatic/
+nuova-simonelli-appia-viva-compact,Nuova Simonelli Appia Viva Compact 1 Group,Nuova Simonelli,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/appia-viva-compact-1-group/
+nuova-simonelli-aurelia-wave,Nuova Simonelli Aurelia Wave 2 Group,Nuova Simonelli,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/nuova-simonelli-aurelia-wave-2-group/
+nuova-simonelli-aurelia-wave-digit,Nuova Simonelli Aurelia Wave Digit,Nuova Simonelli,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://espressooutlet.com/products/nuova-simonelli-aurelia-wave-digit
+nuova-simonelli-aurelia-xt,Nuova Simonelli Aurelia XT 2 Group,Nuova Simonelli,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/nuova-simonelli-aurelia-ii-t3/
+nuova-simonelli-musica,Nuova Simonelli Musica,Nuova Simonelli,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,1200 W,,,,,,,https://coffeemachinewarehouse.com.au/products/nuova-simonelli-musica-1-group-new
+nuova-simonelli-musica-direct-connect,Nuova Simonelli Musica Direct-Connect,Nuova Simonelli,machine,,,,,,,Commercial,,,,58 mm,,Direct cold-water connection; drain required,,,,,,,,https://espressooutlet.com/products/nuova-simonelli-musica-espresso-machine-direct-connect-version
+nuova-simonelli-musica-reservoir,Nuova Simonelli Musica Reservoir,Nuova Simonelli,machine,,,,,,,Commercial,Heat exchanger,,,58 mm,,Internal reservoir,,,,,,,,https://espressooutlet.com/products/nuova-simonelli-musica-espresso-machine-water-tank-version
+nuova-simonelli-nuova-aurelia-xt,Nuova Simonelli Nuova Aurelia XT,Nuova Simonelli,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://espressooutlet.com/products/nuova-simonelli-nuova-aurelia-xt
+nuova-simonelli-oscar-ii,Nuova Simonelli Oscar II,Nuova Simonelli,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,,,,,,,,
+nuova-simonelli-oscar-mood,Nuova Simonelli Oscar Mood,Nuova Simonelli,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2 L,,1200 W,300 mm × 408 mm × 400 mm,,,,,,https://coffeemachinewarehouse.com.au/products/nuova-simonelli-oscar-mood-1-group-black-new
+nuova-simonelli-prontobar-touch,Nuova Simonelli Prontobar Touch,Nuova Simonelli,machine,,,,,,,Commercial superautomatic,,,,,,,"2,800 watts",,,,,,,https://espressooutlet.com/products/nuova-simonelli-prontobar-touch
+nuova-simonelli-prontobar-touch-2-step,Nuova Simonelli Prontobar Touch (2 Step),Nuova Simonelli,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/simonelli-prontobar-touch-2-step/
+nurri-l-type-leva,Nurri L Type Leva,Nurri,machine,,,,,,,,,,Rotary,,,,2200 W,36 cm × 45 cm × 58 cm,,,,,,https://coffeemachinewarehouse.com.au/products/nurri-l-type-leva-1-group-espresso-machine-new
+orchestrale-nota,Orchestrale Nota,Orchestrale,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,2.8 L,Water tank or water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/orchestrale-nota-1-group-black-new-1
+orchestrale-nota-evo,Orchestrale Nota EVO,Orchestrale,machine,,,,,,,,,,Rotary,,2.2 L,Water tank or water line,1800 W,370 mm × 440 mm × 450 mm,,,,,,https://coffeemachinewarehouse.com.au/products/orchestrale-nota-evo-1-group-black-new
+pontevecchio-export-black-230v-uk-wiring,Pontevecchio Export Black 230v UK Wiring,Pontevecchio,machine,,,,,,,Manual lever,,,,,,,,,,,,,,https://espressolane.uk/product/export/
+pontevecchio-lusso-i-red-230v-uk-wiring,Pontevecchio Lusso I RED 230v UK Wiring,Pontevecchio,machine,,,,,,,Manual lever,,,,,,,,,,,,,,https://espressolane.uk/product/pontevecchio-lusso-i-red-230v-uk-wiring/
+profitec-drive,Profitec Drive,Profitec,machine,https://coffee-review.com/gear/profitec-drive/,,,,,,,"Dual boiler (0.75 L brew, 2.0 L steam, insulated stainless steel)","Dual PID with OLED display, shot timer and fast heat-up",Rotary pump,58 mm (E61 group with stainless steel mushroom),94.6 fl oz (2.8 L),Reservoir or direct water line,1600 W (115 V),34.0 cm × 47.5 cm × 42.0 cm (13.4 × 18.7 × 16.5 in),,,,,,https://www.profitec-espresso.com/en/products/drive
+profitec-go,Profitec GO,Profitec,machine,https://coffee-review.com/gear/profitec-go/,,,,,,,Single boiler (insulated brass) with ring brew group,PID with OLED display,Vibration pump with pressure gauge,58 mm,94.6 fl oz (2.8 L),,900 W (115 V),21.0 cm × 41.0 cm × 38.1 cm (8.3 × 16.1 × 15.0 in),,,,,,https://www.profitec-espresso.com/en/products/go-2-0
+profitec-go-2-0,Profitec GO 2.0,Profitec,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58mm,2.8L,,,8.25 in × 14.5 in × 14.9 in,,,,,,https://www.wholelattelove.com/products/profitec-go-2-0-espresso-machine
+profitec-go-pid,Profitec Go PID,Profitec,machine,,,,,,,,Single boiler,,Vibration,58 mm,2.8 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-go-pid-1-group-coffee-machine-new-parent
+profitec-jump,Profitec JUMP,Profitec,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2.8 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-jump-1-group-coffee-machine-new
+profitec-move,Profitec MOVE,Profitec,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Vibration,58 mm,2.8 L,,,,,,,,,https://www.wholelattelove.com/products/profitec-move-espresso-machine
+profitec-move-dual-boiler,Profitec Move Dual Boiler,Profitec,machine,,,,,,,,Dual boiler,,Vibration,58 mm,2.8 L,,2200 W,,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-move-1-group-matt-black-coffee-machine-new
+profitec-pro-300,Profitec Pro 300,Profitec,machine,,,,,,,,Dual boiler,,Vibration,58 mm,2.8 L,,,25.5 cm × 41.5 cm × 38.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-pro-300-1-group-new
+profitec-pro-400,Profitec Pro 400,Profitec,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,,2.8 L,,,,,,,,,https://www.wholelattelove.com/products/profitec-pro-400-espresso-machine
+profitec-pro-500-pid,Profitec Pro 500 PID,Profitec,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,101 fl oz,,,,,,,,,https://www.wholelattelove.com/products/profitec-pro-500-pid-espresso-machine
+profitec-pro-600,Profitec Pro 600,Profitec,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Vibration,58 mm,101.4 fl oz,,,,,,,,,https://www.wholelattelove.com/products/profitec-pro-600-dual-boiler-espresso-machine
+profitec-pro-600-qs,Profitec Pro 600 QS,Profitec,machine,,,,,,,,Dual boiler,,Vibration,58 mm,2.8 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-pro-600-qs-1-group-coffee-machine-new
+profitec-pro-800-leva-pid-v2,Profitec Pro 800 Leva PID V2,Profitec,machine,,,,,,,,Single boiler,,Vibration,58 mm,2.8 L,,1600 W,,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-pro-800-leva-pid-v2-1-group-stainless-timber-new
+profitec-pro-800-lever,Profitec Pro 800 Lever,Profitec,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,2.8 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/profitec-pro-800-lever-group-espresso-machine
+profitec-ride,Profitec RIDE,Profitec,machine,,,,,,,,Dual boiler,,Vibration,58 mm,2.8 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/profitec-ride-coffee-machine-new
+quick-mill-cassiopea-03004-twin-boiler-thermoblock-by-quick-mill,Cassiopea 03004 Twin Boiler Thermoblock by Quick Mill,Quick Mill,machine,,,,,,,,Thermoblock,,Vibration,,1.8 L,,,,,,,,,https://espressolane.uk/product/cassiopea-03004-twin-boiler-thermoblock-by-quick-mill/
+quick-mill-0820-stretta-arancia-cool-touch,Quick Mill 0820 Stretta ARANCIA COOL TOUCH,Quick Mill,machine,,,,,,,,Thermoblock,,Vibration,,1.8 L,,,,,,,,,
+quick-mill-2046-sunny-inox-2-boiler-hybrid-pid,Quick Mill 2046 SUNNY Inox 2 BOILER HYBRID PID,Quick Mill,machine,,,,,,,,,PID,Vibration,58 mm,1.8 L,,,,,,,,,https://espressolane.uk/product/quick-mill-2046-sunny-inox-2-boiler-hybrid-pid/
+quick-mill-andreja-premium,Quick Mill Andreja Premium,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Single-Boiler/Dual-Use,,Vibration,,,Built-In Reservoir,,11.5 in × 17.5 in × 15.75 in,,,,,,https://www.wholelattelove.com/products/quick-mill-andreja-premium
+quick-mill-anita,Quick Mill Anita,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,,,Built-In Reservoir,,10.75 in × 17.25 in × 15.75 in,,,,,,https://www.wholelattelove.com/products/quick-mill-anita
+quick-mill-aquila-plus-rotary,Quick Mill Aquila PLUS Rotary,Quick Mill,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,3 L,Water tank or water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-aquila-1-group-black-timber-new-google
+quick-mill-arnos,Quick Mill Arnos,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,,84 oz,Reservoir,,11.7 in × 19 in × 14.3 in,,,,,,https://www.wholelattelove.com/products/quick-mill-arnos-espresso-machine
+quick-mill-elevate-r-rotary-pump,Quick Mill Elevate R ( ROTARY PUMP ),Quick Mill,machine,,,,,,,,,PID,Rotary,,3 L,,,,,,,,,https://espressolane.uk/product/quick-mill-elevate-r-e61-2b/
+quick-mill-luna,Quick Mill Luna,Quick Mill,machine,,,,,,,,Two thermoblocks,,Vibration,58 mm,1.8 L,,,28 cm × 29 cm × 34 cm,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-luna-1-group-espresso-coffee-machine-brand-new-black
+quick-mill-luna-black-edition,QUICK MILL LUNA Black Edition,Quick Mill,machine,,,,,,,,Two thermoblocks,PID,Vibration,58 mm,1.8 L,,,,,,,,,https://espressolane.uk/product/quick-mill-luna-black-edition/
+quick-mill-pathfinder,Quick Mill Pathfinder,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,,58 mm,,,,,,,,,,https://www.wholelattelove.com/products/pathfinder-heat-exchanger-espresso-machine
+quick-mill-pippa,Quick Mill Pippa,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Single boiler,,Vibration,58 mm,1.8 L,,,,,,,,,https://www.wholelattelove.com/products/quick-mill-pippa-semi-automatic-espresso-machine
+quick-mill-pippa-white-450cc-saturated-boiler-with-canaletto-wood-trim,Quick Mill PIPPA White 450cc Saturated boiler Espresso Machine with Canaletto Wood Trim,Quick Mill,machine,,,,,,,,Single boiler,,Vibration,58 mm,1.8 L,,,,,,,,,https://espressolane.uk/product/quick-mill-pippa-white-450cc-saturated-boiler-espresso-machine-with-canaletto-wood-trim/
+quick-mill-pop-up,Quick Mill Pop Up,Quick Mill,machine,,,,,,,,Single boiler,,Vibration,58 mm,1.8 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-pop-up-1-group-coffee-machine-black
+quick-mill-pop-up-450cc-sat-boiler-black-edition,QUICK MILL Pop up 450CC sat Boiler Black Edition,Quick Mill,machine,,,,,,,,Single boiler,PID,Vibration,58 mm,1.8 L,,,,,,,,,https://espressolane.uk/product/quick-mill-pop-up-450cc-sat-boiler-black-edition-2/
+quick-mill-qm67,Quick Mill QM67,Quick Mill,machine,,,,,,,,Dual boiler,,,,3 L,,2350 W,28 cm × 48 cm × 42 cm,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-qm67-1-group-stainless-new
+quick-mill-rapida-lever,Quick Mill Rapida Lever,Quick Mill,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,1400 W,320 mm × 480 mm × 750 mm,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-rapida-lever-1-group-stainless-new
+quick-mill-rubino,Quick Mill Rubino,Quick Mill,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,1500 W,265 mm × 452 mm × 358 mm,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-rubino-1-group-stainless-new
+quick-mill-rubino-luxe,Quick Mill Rubino Luxe,Quick Mill,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,3 L,,1500 W,265 mm × 452 mm × 358 mm,,,,,,https://coffeemachinewarehouse.com.au/products/quick-mill-rubino-1-group-black-timber-new
+quick-mill-vetrano-2b-evo,Quick Mill Vetrano 2B Evo,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58 mm,3 L,,,,,,,,,https://www.wholelattelove.com/products/quick-mill-vetrano-2b-evo-dual-boiler-espresso-machine
+quick-mill-vetrano-design,Quick Mill Vetrano Design,Quick Mill,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,,58 mm,3 L,,,,,,,,,https://www.wholelattelove.com/products/quick-mill-vetrano-design-espresso-machine
+quick-mill-quickmill-orione-model-03000,Quickmill ORIONE MODEL 03000,Quick Mill,machine,,,,,,,,Thermoblock,,Vibration,58 mm,1.8 L,,,,,,,,,https://espressolane.uk/product/quickmill-orione-model-03000-2/
+rancilio-classe-5-st,Rancilio Classe 5 ST,Rancilio,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,,2L,Built-In Reservoir,,16.14 in × 21.18 in × 20.39 in,,,,,,https://www.wholelattelove.com/products/rancilio-classe-5-st-1-group-espresso-machine
+rancilio-classe-5-usb,Rancilio Classe 5 USB,Rancilio,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Direct water line,2050 W,41 cm × 53.9 cm × 51.9 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-classe-5-usb-tall-1-group-coffee-machine-stone-grey-new
+rancilio-classe-5-usb-crono,Rancilio Classe 5 USB Crono,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-classe-5-usb-crono-tall-2-group-compact-coffee-machine-ice-white-new
+rancilio-classe-5-usb-tall,Rancilio Classe 5 USB Tall,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-classe-5-usb-tall/
+rancilio-classe-7-isteam,Rancilio Classe 7 iSteam,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-classe-7-2-group-black-espresso-machine
+rancilio-classe-7-usb,Rancilio Classe 7 USB,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-classe-7-usb-tall-2-group-coffee-machine-ice-white-new
+rancilio-classe-7s,Rancilio Classe 7S (3 Group),Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-classe-7s-commercial-espresso-machine/
+rancilio-classe-8,Rancilio Classe 8,Rancilio,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Direct water line,2500 W,57 cm × 51 cm × 49 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-classe-8-1-group-stainless-espresso-coffee-machine-1
+rancilio-classe-9s,Rancilio CLASSE 9s,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-classe-9-s/
+rancilio-egro-mode-pro-milk,Rancilio Egro Mode Pro Milk,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-egro-mode-pro-milk/
+rancilio-egro-next-top-milk,Rancilio Egro Next Top Milk,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-egro-next-top-milk/
+rancilio-egro-one-top-milk,Rancilio Egro One Top Milk,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-egro-one-top-milk/
+rancilio-egro-one-top-milk-xp,Rancilio Egro One Top Milk XP,Rancilio,machine,,,,,,,Commercial,Dual boiler,,,,,,,,,,,,,https://www.wholelattelove.com/products/rancilio-egro-one-top-milk-xp-commercial-espresso-machine
+rancilio-egro-one-touch-pure,Rancilio Egro One Touch Pure,Rancilio,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://www.wholelattelove.com/products/rancilio-egro-one-touch-pure-commercial-coffee-machine
+rancilio-egro-one-touch-quick-milk,Rancilio Egro One Touch Quick Milk,Rancilio,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://www.wholelattelove.com/products/rancilio-egro-one-touch-quick-milk
+rancilio-invicta,Rancilio Invicta,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-invicta-2-group-coffee-machine-black-new
+rancilio-kryo-65-at-commercial,Rancilio KRYO 65 AT Commercial Espresso Grinder,Rancilio,grinder,,,,,,,,,,,,,,,,,Flat,64 mm,Continuous micrometric,,
+rancilio-rs1,Rancilio RS1,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-rs1-2-group-coffee-machine-black-new
+rancilio-silvia,Rancilio Silvia,Rancilio,machine,https://coffee-review.com/gear/rancilio-silvia/,,,,,,,Single boiler (insulated brass),Thermostat,Vibration pump,58 mm,67.6 fl oz (2 L),,1000 W (120 V),23.5 cm × 29.0 cm × 34.0 cm (9.3 × 11.4 × 13.4 in),,,,,,https://www.ranciliogroup.com/rancilio/silvia/silvia/
+rancilio-silvia-pro-x,Rancilio Silvia Pro X,Rancilio,machine,https://coffee-review.com/gear/rancilio-silvia-pro-x/,,,,,,,"Dual boiler (0.3 L insulated brass brew, 1.0 L insulated stainless steel steam)",Dual PID with digital display,Dual vibration pumps,58 mm,67.6 fl oz (2 L),Built-in reservoir,950–1000 W (120 V),25.0 cm × 42.0 cm × 39.0 cm (9.8 × 16.5 × 15.4 in),,,,,,https://www.ranciliogroup.com/rancilio/silvia-pro-x/silvia-pro-x/
+rancilio-specialty-invicta-commercial,Rancilio Specialty Invicta Commercial Espresso Machine,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-specialty-invicta/
+rancilio-specialty-rs1,Rancilio Specialty RS1,Rancilio,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/rancilio-specialty-rs1/
+rancilio-type-l6,Rancilio Type L6,Rancilio,machine,,,,,,,,Heat exchanger,,Rotary,,,,1900 W,34 cm × 45 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rancilio-type-l6-1-group-espresso-machine
+rocket-appartamento-serie-nera,Rocket Appartamento Serie Nera,Rocket,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2.5 L,,,,,,,,,
+rocket-bicocca,Rocket Bicocca,Rocket,machine,,,,,,,,Dual boiler,,Rotary,58 mm,1.8 L,Water tank or water line,1550 W,30 cm × 44 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rocket-bicocca-1-group-coffee-machine-black-brand-new
+rocket-boxer-machine,Rocket BOXER 1 Group Machine,Rocket,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/rocket-boxer-1-group-machine/
+rocket-cinquantotto-r58,Rocket Cinquantotto R58,Rocket,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2.5 L,Water tank or water line,,31 cm × 44 cm × 38.5 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rocket-cinquantotto-r58-1-group-coffee-machine-new-parent
+rocket-appartamento,Rocket Espresso Appartamento,Rocket,machine,https://coffee-review.com/gear/rocket-appartamento/,,,,,,,Heat exchanger (1.8 L copper boiler),Pressurestat,Vibration pump,58 mm (E61 group),84.5 fl oz (2.5 L),Built-in reservoir,1200 W (110–120 V),27.4 cm × 42.5 cm × 36.0 cm (10.8 × 16.7 × 14.2 in),,,,,,https://www.rocket-espresso.com/appartamento.html
+rocket-appartamento-6fa311ccba,Rocket Espresso Appartamento,Rocket,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,58 mm,84.53 fl-oz,Built-In Reservoir,,10.78 in × 16.73 in × 14.17 in,,,,,,https://www.wholelattelove.com/products/rocket-espresso-appartamento-with-white-panels
+rocket-appartamento-2-0,Rocket Espresso Appartamento 2.0,Rocket,machine,,,,,,,Semi-automatic / prosumer,Heat Exchanger,,Vibration,58 mm,84.53 fl-oz,Built-In Reservoir,,10.78 in × 17.3 in × 14.17 in,,,,,,https://www.wholelattelove.com/products/rocket-espresso-appartamento-2-0-chrome
+rocket-appartamento-tca,Rocket Espresso Appartamento TCA,Rocket,machine,,,,,,,,,,Vibration,,,,1350 W,27 cm × 44.8 cm × 35.8 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rocket-appartamento-tca-1-group-coffee-machine-black
+rocket-espresso-doppia,Rocket Espresso Doppia,Rocket,machine,,,,,,,Semi-automatic,,,,,,,,,,,,,,https://kaapisolutions.com/product/rocket-espresso-doppia-commercial-coffee-machine/
+rocket-espresso-giotto-evoluzione-type-r,Rocket Espresso Giotto Evoluzione Type R,Rocket,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Water tank or water line,,,,,,,,
+rocket-giotto-fast-r,Rocket Espresso Giotto FAST R,Rocket,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Rotary,58 mm,1.8 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/rocket-espresso-giotto-fast-r-espresso-machine
+rocket-giotto-fast-v,Rocket Espresso Giotto FAST V,Rocket,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,1.8 L,,,,,,,,,https://www.wholelattelove.com/products/rocket-espresso-giotto-fast-v-espresso-machine
+rocket-espresso-mozzafiato,Rocket Espresso Mozzafiato,Rocket,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Water tank or water line,,,,,,,,
+rocket-mozzafiato-fast-r,Rocket Espresso Mozzafiato FAST R,Rocket,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Rotary,58 mm,1.8 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/rocket-espresso-mozzafiato-fast-r-espresso-machine
+rocket-mozzafiato-fast-v,Rocket Espresso Mozzafiato FAST V,Rocket,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58 mm,1.8 L,,,,,,,,,https://www.wholelattelove.com/products/rocket-espresso-mozzafiato-fast-v-espresso-machine
+rocket-porta-via-portable,Rocket Espresso Porta Via Portable,Rocket,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Vibration,58 mm,,,,,,,,,,https://www.wholelattelove.com/products/rocket-espresso-porta-via-portable-espresso-machine
+rocket-r58-tune,Rocket Espresso R58 TUNE,Rocket,machine,,,,,,,Semi-automatic / prosumer,Dual boiler,,Rotary,58 mm,1.9 L,Water tank or water line,,,,,,,,https://www.wholelattelove.com/products/rocket-espresso-r58-tune-espresso-machine
+rocket-espresso-re-a,Rocket Espresso RE A 2 Group,Rocket,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/rocket-espresso-re-2-group/
+rocket-mozzafiato-cronometro-r,Rocket Mozzafiato Cronometro R,Rocket,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,2.9 L,,1350 W,28 cm × 42.5 cm × 40 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rocket-mozzafiato-cronometro-r-1-group-coffee-machine-new-parent
+rocket-mozzafiato-cronometro-v,Rocket Mozzafiato Cronometro V,Rocket,machine,,,,,,,,Heat exchanger,,Vibration,58 mm,2.5 L,,,,,,,,,https://coffeemachinewarehouse.com.au/products/rocket-mozzafiato-cronometro-v-1-group-coffee-machine-new-parent
+rocket-r-60v-pressure-profiling,Rocket R 60V (Pressure Profiling),Rocket,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2.5 L,Water tank or water line,,,,,,,,
+rocket-r-9v,Rocket R 9V Espresso Machine,Rocket,machine,,,,,,,,,,,,,,,,,,,,,
+rocket-r-cinquantotto,Rocket R Cinquantotto,Rocket,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2.5 L,Water tank or water line,,,,,,,,
+rocket-r-nine-one,Rocket R Nine One,Rocket,machine,,,,,,,,Dual boiler,,Rotary,58 mm,2.5 L,Water tank or water line,1600 W,42 cm × 50 cm × 43 cm,,,,,,https://coffeemachinewarehouse.com.au/products/rocket-r-nine-one-1-group-coffee-machine-stainless-steel
+rocket-r9-machine,Rocket R9 2 Group Machine,Rocket,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/rocket-r9-2-group-machine/
+saeco-spidem-cappuccino-instantly,Saeco Spidem Cappuccino Instantly,Saeco,machine,,,,,,,Superautomatic,,,No Pump,,,,,,,,,,,https://www.wholelattelove.com/products/saeco-spidem-cappuccino-instantly-cefde1a8-091d-4f94-bab4-05f7421f979a
+sanremo-cafe-racer,Sanremo Cafe Racer,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-cafe-racer-3-group-naked-white-new
+sanremo-capri,Sanremo Capri,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,
+sanremo-cube,Sanremo Cube,Sanremo,machine,,,,,,,,,,Rotary,,,,2500 W,32.3 cm × 46.5 cm × 36.9 cm,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-cube-1-group-new-red
+sanremo-d8-one,Sanremo D8 One,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,
+sanremo-f18,Sanremo F18,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-f18-2-group-black-new
+sanremo-f18-sb,Sanremo F18 SB,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-f18sb-2-group-espresso-coffee-machine-black-new
+sanremo-napoli-lever,Sanremo Napoli Lever 2 Group,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/sanremo-napoli-lever-2-group/
+sanremo-opera,Sanremo Opera,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-opera-2-group-black-new
+sanremo-opera-2-0,Sanremo Opera 2.0,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,
+sanremo-torino,Sanremo Torino,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,
+sanremo-verde-tcs,Sanremo Verde TCS,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,
+sanremo-verona-rs,Sanremo Verona RS,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,
+sanremo-you,Sanremo YOU,Sanremo,machine,,,,,,,,,,Rotary,,,,5400 W,89 cm × 59 cm × 51 cm,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-you-1-group-black-new
+sanremo-zoe,Sanremo Zoe,Sanremo,machine,,,,,,,,,,,,,,2500 W,53 cm × 52.8 cm × 54.3 cm,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-zoe-2-group-coffee-machine-compact-full-black
+sanremo-zoe-competition,Sanremo Zoe Competition,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/san-remo-zoe-competition-tall-2-group-white-new
+sanremo-zoe-new,Sanremo Zoe New 2 Group,Sanremo,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/sanremo-zoe-2-group-vision/
+schaerer-coffee-art-plus,Schaerer Coffee Art Plus,Schaerer,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://www.wholelattelove.com/products/schaerer-coffee-art-plus
+slayer-espresso,Slayer Espresso 1 Group,Slayer,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/slayer-espresso-1-group-pre-brew-timer/
+slayer-espresso-v3,Slayer Espresso V3,Slayer,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/slayer-espresso-v3-manual-paddle-1-group-black-new
+slayer-steam-ep,Slayer Steam EP,Slayer,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/slayer-steam-ep-2-group-stainless-new
+slayer-steam-lp,Slayer Steam LP,Slayer,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/slayer-steam-lp-2-group-stainless-new
+slayer-steam-single,Slayer Steam Single,Slayer,machine,,,,,,,,,,,,,,6000 W,45 cm × 64 cm × 43 cm,,,,,,https://coffeemachinewarehouse.com.au/products/slayer-steam-single-1-group-black-aluminium-new
+smeg-ecf02,SMEG ECF02,SMEG,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,51mm,37.2 fl oz,Reservoir,,5.9 in × 12.94 in × 13 in,,,,,,https://www.wholelattelove.com/products/smeg-ecf02-espresso-machine
+smeg-ecf03,SMEG ECF03,SMEG,machine,,,,,,,Semi-automatic / prosumer,,,Vibration,58mm,47.34fl oz,Reservoir,,8 in × 11.6 in × 14.3 in,,,,,,https://www.wholelattelove.com/products/smeg-ecf03-espresso-machine
+smeg-egf03,SMEG EGF03,SMEG,machine,,,,,,,Semi-automatic / prosumer,,,,,,,,,,,,,,https://www.wholelattelove.com/products/smeg-egf03-espresso-machine
+solis-barista-perfetta-plus,Solis Barista Perfetta Plus,Solis,machine,,,,,,,Semi-automatic / prosumer,Single-Boiler Dual Use,,Vibration,54mm,1.7L,Reservoir,,6.8 in × 14.6 in × 12.6 in,,,,,,https://www.wholelattelove.com/products/solis-barista-perfetta-plus
+solis-grind-infuse-perfetta,Solis Grind & Infuse Perfetta Espresso Machine (Silver),Solis,machine,,,,,,,,Thermoblock,,Vibration,54 mm,2.6 L,,,,,,,,,
+solis-grind-and-infuse-perfetta,Solis Grind and Infuse Perfetta,Solis,machine,,,,,,,Semi-automatic / prosumer,Single-Boiler Dual Use,,Vibration,54mm,2.6L,Reservoir,,11.8 in × 15 in × 15.7 in,,,,,,https://www.wholelattelove.com/products/solis-grind-and-infuse-perfetta
+stone-lite,Stone Lite,Stone,machine,,,,,,,Semi-automatic / prosumer,Heat exchanger,,Vibration,58mm,40.6 oz,Reservoir,,8.85 in × 17.32 in × 13.97 in,,,,,,https://www.wholelattelove.com/products/stone-lite-espresso-machine
+synesso-es1,Synesso ES1,Synesso,machine,,,,,,,,,,,,,,,,,,,,,
+synesso-mvp,Synesso MVP,Synesso,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/synesso-mvp-2-group-espresso-coffee-machine-stainless-new
+synesso-mvp-hydra,Synesso MVP Hydra,Synesso,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/synesso-mvp-hydra-1-group-stainless-new
+synesso-mvp1-hydra,Synesso MVP1 Hydra,Synesso,machine,,,,,,,,,,,,,,,,,,,,,
+synesso-s200,Synesso S200 2 Group,Synesso,machine,,,,,,,,,,Rotary,,,,5400 W,702 mm × 610 mm × 428 mm,,,,,,https://coffeemachinewarehouse.com.au/products/synesso-s200-2-group-black-new
+synesso-s300,Synesso S300,Synesso,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/synesso-s300-3-group-black-new
+timemore-electric-sculptor-78s,TIMEMORE Electric Coffee Grinder Sculptor 78s,Timemore,grinder,,,,,,,,,,,,,,,,,Flat,78 mm,Stepless,,
+timemore-sculptor-078s,Timemore Sculptor 078S,Timemore,grinder,https://coffee-review.com/gear/timemore-sculptor-078s/,,,,,,,,,,,,,"400 W brushless motor (variable 800–1,400 RPM PID)",11.8 cm × 26.1 cm × 29.4 cm (4.6 × 10.3 × 11.6 in),14.3 lb (6.5 kg),Flat stainless steel (espresso and hybrid geometry),78 mm,Stepless magnetic front dial (0–16 scale),Single-dose manual dosing into magnetic catch cup,https://eightouncecoffee.com/collections/timemore-grinders
+torre-pierino-e61-pid-profiling-750cc-saturated-boiler,Torre Pierino e61 PID Profiling 750cc Saturated Boiler,Torre,machine,,,,,,,,Single boiler,PID,Vibration,,,,,,,,,,,https://espressolane.uk/product/torre-pierino-e61-pid-profiling-750cc-saturated-boiler/
+turin-axis-lever,Turin Axis Lever,Turin,machine,,,,,,,,,,,58 mm,,,"120V, 180W",,,,,,,https://espressooutlet.com/products/turin-axis-lever-machine
+turin-df64-gen-2,Turin DF64 Gen 2,Turin,grinder,https://coffee-review.com/gear/turin-df64-gen-2/,,,,,,,,,,,,,"250 W (1,400 RPM)",13.0 cm × 22.5 cm × 30.0 cm (5.1 × 8.9 × 11.8 in),15.8 lb (7.2 kg),"Flat steel (stainless or DLC, SSP-compatible)",64 mm,Stepless top collar (0-90 numbered scale),Single-dose manual dosing with 58 mm dosing cup and bellows,https://www.turingrinders.com/products/turin-df64-gen-2-single-dose-coffee-grinder
+turin-legato-v2,Turin Legato V2,Turin,machine,,,,,,,,,,Vibration,58 mm,1.7 L,,"120V, 1500W",,,,,,,https://espressooutlet.com/products/turin-legato-espresso-machine
+unic-aura,UNIC Aura Espresso Machine,UNIC,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/unic-aura-espresso-machine/
+unic-classic-volumetric,UNIC Classic 1 Group Volumetric Espresso Machine,UNIC,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/unic-classic-1-group-volumetric-espresso-machine/
+unic-stella-epic-dosamat,Unic Stella Epic Dosamat 2 Group,UNIC,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/unic-stella-epic-dosamat-2-group/
+unic-tango-ace-superautomatic,UNIC Tango Ace Superautomatic Espresso Machine,UNIC,machine,,,,,,,Bean-to-cup,,,,,,,,,,,,,,https://capitalcityroasters.com/product/unic-tango-ace-superautomatic/
+unic-tango-duo-st,UNIC Tango Duo ST,UNIC,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/unic-tango-duo-st/
+unic-tango-solo-st,UNIC Tango Solo ST,UNIC,machine,,,,,,,,,,,,,,,,,,,,,https://capitalcityroasters.com/product/unic-tango-solo-st/
+vibiemme-black-moon,Vibiemme Black Moon 1 Group,Vibiemme,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Water line,,,,,,,,https://www.coffeeomega.co.uk/product/vibiemme-black-moon-1-group/
+vibiemme-domobar,Vibiemme Domobar,Vibiemme,machine,,,,,,,,Single boiler,,Vibration,58 mm,1.7 L,,,,,,,,,
+vibiemme-domobar-junior-2b,Vibiemme Domobar Junior 2B,Vibiemme,machine,,,,,,,,Dual boiler,,Vibration,,2.5 L,,,,,,,,,
+vibiemme-domobar-super-2b,Vibiemme Domobar Super 2B,Vibiemme,machine,,,,,,,,Dual boiler,,Rotary,,4 L,Water tank or water line,,,,,,,,
+vibiemme-lollo-automatic,Vibiemme Lollo 1 Group Automatic,Vibiemme,machine,,,,,,,,Heat exchanger,,Rotary,58 mm,,Water line,,,,,,,,https://www.coffeeomega.co.uk/product/vibiemme-lollo-1-group-automatic/
+vibiemme-replica-2b,Vibiemme Replica 2B 2 group,Vibiemme,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/vibiemme-replica-2b-2-group/
+vibiemme-tecnique,Vibiemme TECNIQUE 2 Group,Vibiemme,machine,,,,,,,,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/vibiemme-tecnique-2-group/
+victoria-arduino-adonis,Victoria Arduino Adonis,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-athena-leva,Victoria Arduino Athena Leva,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-athena-leva-commercial-lever,Victoria Arduino Athena Leva Commercial Lever,Victoria Arduino,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://espressooutlet.com/products/victoria-arduino-athena-leva
+victoria-arduino-black-eagle-maverick,Victoria Arduino Black Eagle Maverick,Victoria Arduino,machine,,,,,,,,,,Rotary,,,,6500 W,108 cm × 65 cm × 43 cm,,,,,,https://coffeemachinewarehouse.com.au/products/victoria-arduino-black-eagle-maverick-3-group-coffee-machine
+victoria-arduino-black-eagle-maverick-gravi-hg,Victoria Arduino Black Eagle Maverick Gravi HG,Victoria Arduino,machine,,,,,,,,,,Rotary,,,,6500 W,108 cm × 65 cm × 43 cm,,,,,,https://coffeemachinewarehouse.com.au/products/victoria-arduino-black-eagle-maverick-gravi-hg-3-group-coffee-machine
+victoria-arduino-e1-prima,Victoria Arduino E1 Prima,Victoria Arduino,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://espressooutlet.com/products/victoria-arduino-e1-prima
+victoria-arduino-eagle-one,Victoria Arduino Eagle One,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/victoria-arduino-eagle-one-2-group-coffee-machine-custom
+victoria-arduino-eagle-one-prima,Victoria Arduino Eagle One Prima,Victoria Arduino,machine,,,,,,,,,,,,,,1600 W,,,,,,,https://coffeemachinewarehouse.com.au/products/victoria-arduino-eagle-one-prima-1-group-coffee-machine-new-parent
+victoria-arduino-eagle-tempo,Victoria Arduino Eagle Tempo,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-eagle-tempo-digit,Victoria Arduino Eagle Tempo Digit,Victoria Arduino,machine,,,,,,,Commercial,,,,,,,,,,,,,,https://espressooutlet.com/products/victoria-arduino-eagle-tempo
+victoria-arduino-theresia,Victoria Arduino Theresia,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-va358-white-eagle-t3,Victoria Arduino VA358 White Eagle T3,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-va388-black-eagle-gravimetric,Victoria Arduino VA388 Black Eagle Gravimetric,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-venus-bar,Victoria Arduino Venus Bar,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+victoria-arduino-venus-family,Victoria Arduino Venus Family,Victoria Arduino,machine,,,,,,,,,,,,,,,,,,,,,
+wega-atlas-evd-compact,Wega Atlas EVD Compact,Wega,machine,,,,,,,,,,,,,,3000 W,53 cm × 52 cm × 54 cm,,,,,,https://coffeemachinewarehouse.com.au/products/wega-atlas-evd-compact-2-group-espresso-coffee-machine-black-new
+wega-mini-nova-classic,Wega Mini Nova Classic,Wega,machine,,,,,,,,Heat exchanger,,Vibration,,1.7 L,Water tank or water line,,,,,,,,https://coffeemachinewarehouse.com.au/products/wega-mini-nova-classic-1-group-new
+wega-novecento,Wega Novecento,Wega,machine,,,,,,,,,,Rotary,,,,1500 W,44 cm × 38 cm × 65 cm,,,,,,https://coffeemachinewarehouse.com.au/products/wega-novecento-1-group-new
+wega-pegaso,Wega Pegaso,Wega,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/wega-pegaso-evd-1-group-espresso-coffee-machine-black-new
+wega-polaris-tron,Wega Polaris Tron,Wega,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/wega-polaris-tron-2-group-white-new
+wega-rover-evd,Wega Rover EVD,Wega,machine,,,,,,,,,,Rotary,,,,3400 W,66 cm × 58 cm × 52 cm,,,,,,https://coffeemachinewarehouse.com.au/products/wega-rover-evd-2-group-black-espresso-machine
+wega-urban,Wega Urban,Wega,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/wega-urban-evd-3-group-coffee-machine-black
+wega-w-bar-pro,Wega W Bar Pro,Wega,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/wega-w-bar-pro-2-group-new
+wega-w-mini,Wega W Mini,Wega,machine,,,,,,,,Heat exchanger,,Vibration,,2.5 L,,1350 W,,,,,,,https://coffeemachinewarehouse.com.au/products/wega-w-mini-1-group-coffee-machine-new-chrome
+wmf-1200s,WMF 1200S Coffee Machine,WMF,machine,,,,,,,,,,,,,,,,,,,,,
+wmf-1300-s,WMF 1300 S Coffee Machine,WMF,machine,,,,,,,,,,,,,,,,,,,,,
+wmf-1500-s-plus,WMF 1500 S+ Coffee Machine,WMF,machine,,,,,,,,,,,,,,,,,,,,,
+wmf-5000-s-plus,WMF 5000 S+ Coffee Machine,WMF,machine,,,,,,,,,,,,,,,,,,,,,
+wmf-8000s,WMF 8000S Coffee Machine,WMF,machine,,,,,,,,,,,,,,,,,,,,,
+wmf-9000-s-plus,WMF 9000 S+,WMF,machine,,,,,,,,,,,,,,,,,,,,,
+wmf-950-s-bean-to-cup,WMF 950 S Bean to Cup,WMF,machine,,,,,,,Bean-to-cup,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/wmf-950-s-bean-to-cup/
+wmf-elevation-10-bean-to-cup,WMF Elevation 10 Bean to Cup,WMF,machine,,,,,,,Bean-to-cup,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/wmf-elevation-10-bean-to-cup/
+wmf-peak-50-bean-to-cup,WMF Peak 50 Bean to Cup,WMF,machine,,,,,,,Bean-to-cup,,,,,,,,,,,,,,https://www.coffeeomega.co.uk/product/wmf-peak-50-bean-to-cup/
+xlvi-steamhammer-electronica,XLVI Steamhammer Electronica,XLVI,machine,,,,,,,,,,,,,,,,,,,,,https://coffeemachinewarehouse.com.au/products/steamhammer-xlvi-1-group-stainless-steel-espresso-coffee-machine-new
+xlvi-steamhammer-x,XLVI Steamhammer X,XLVI,machine,,,,,,,,,,Rotary,,,,5000 W,93 cm × 57 cm × 57 cm,,,,,,https://coffeemachinewarehouse.com.au/products/xlvi-steamhammer-x-3-group-black-new
