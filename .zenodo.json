@@ -1,0 +1,44 @@
+{
+  "title": "Home & Commercial Espresso Machine and Coffee Grinder Specifications Dataset (647 Models, 2026)",
+  "upload_type": "dataset",
+  "description": "<p>Structured open specifications dataset of <strong>647 home and commercial espresso machines and coffee grinders</strong> (485 Spec Scored 0&ndash;100, 45 full flagship profiles) compiled from verified manufacturer specifications by <a href=\"https://coffee-review.com/\">Coffee-Review.com</a>.</p><p>Includes heating architecture (single boiler, heat exchanger, dual boiler, ThermoJet/thermoblock), PID temperature control, pump type (rotary vs. vibration), portafilter diameter (51 mm, 53 mm, 54 mm, 58 mm), steam capability, water tank / plumb-in capacity, power ratings, dimensions, and deterministic 0&ndash;100 Spec Scores.</p><ul><li>Interactive Model Database: <a href=\"https://coffee-review.com/gear/catalog/\">https://coffee-review.com/gear/catalog/</a></li><li>Spec Score Methodology: <a href=\"https://coffee-review.com/methodology/spec-score/\">https://coffee-review.com/methodology/spec-score/</a></li><li>647-Model Data Study: <a href=\"https://coffee-review.com/guides/espresso-machine-specs-data-study/\">https://coffee-review.com/guides/espresso-machine-specs-data-study/</a></li><li>Portafilter &amp; Accessory Sizing Chart: <a href=\"https://coffee-review.com/guides/portafilter-size-chart/\">https://coffee-review.com/guides/portafilter-size-chart/</a></li></ul>",
+  "creators": [
+    {
+      "name": "Coffee-Review.com Research Team",
+      "affiliation": "Coffee-Review.com"
+    }
+  ],
+  "keywords": [
+    "espresso machine specifications",
+    "coffee grinder dataset",
+    "portafilter size chart",
+    "home espresso",
+    "dual boiler",
+    "single boiler",
+    "heat exchanger",
+    "Coffee-Review.com"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://coffee-review.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coffee-review.com/gear/catalog/",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coffee-review.com/guides/espresso-machine-specs-data-study/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://coffee-review.com/guides/portafilter-size-chart/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
