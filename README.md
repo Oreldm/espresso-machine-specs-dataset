@@ -1,5 +1,7 @@
 # Espresso Machine & Coffee Grinder Specifications Dataset (645 Models)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25091282.svg)](https://doi.org/10.5281/zenodo.25091282)
+
 Open, structured specification dataset of **645 espresso machines and coffee grinders** (614 espresso machines and 31 coffee grinders, including **317 deterministically scored models**) compiled from published manufacturer specification sheets, manuals, and official product documentation by [Coffee-Review.com](https://coffee-review.com/).
 
 ## Live Interactive Tools & Data Studies
