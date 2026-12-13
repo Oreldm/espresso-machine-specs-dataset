@@ -15,7 +15,8 @@ Open, structured specification dataset of **645 espresso machines and coffee gri
 - **Kitchen Cabinet Clearance Calculator:** https://coffee-review.com/clearance/
 - **Interactive Equipment Finder:** https://coffee-review.com/finder/
 - **Spec Score Methodology:** https://coffee-review.com/methodology/spec-score/
-- **Kaggle Open Dataset (DR 92):** https://www.kaggle.com/datasets/oreldm/espresso-machine-and-grinder-specs-647-models
+- **Kaggle Open Dataset (DR 92, Usability 9.41/10):** https://www.kaggle.com/datasets/oreldm/espresso-machine-and-grinder-specs-647-models
+- **Kaggle Python EDA Notebook (647 Models & Charts):** https://www.kaggle.com/code/oreldm/espresso-machine-grinder-specs-eda-647-models
 - **Hugging Face Dataset (DR 90+):** https://huggingface.co/datasets/oreldm/espresso-machine-specs
 - **Zenodo / CERN Permanent DOI:** https://zenodo.org/records/25091282
 
