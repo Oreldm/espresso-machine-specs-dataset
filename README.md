@@ -10,11 +10,14 @@ Open, structured specification dataset of **645 espresso machines and coffee gri
 - **Espresso Portafilter Size Chart (51 mm, 53 mm, 54 mm, 58 mm):** https://coffee-review.com/guides/portafilter-size-chart/
 - **Espresso Grinder Comparison Chart (All Burr Sizes):** https://coffee-review.com/guides/espresso-grinder-comparison-chart/
 - **Full Equipment Catalog (645 models):** https://coffee-review.com/gear/catalog/
-- **Head-to-Head Comparisons (68 EN + 135 localized UK/DE/CA/FR/IT/ES/NL/PL/SE matchups):** https://coffee-review.com/compare/
+- **Head-to-Head Comparisons (113 EN + 208 localized UK/DE/CA/FR/IT/ES/NL/PL/SE/AU/JP/KR matchups):** https://coffee-review.com/compare/
+- **Espresso Accessory Compatibility Finder (650+ models):** https://coffee-review.com/accessories/
 - **Kitchen Cabinet Clearance Calculator:** https://coffee-review.com/clearance/
 - **Interactive Equipment Finder:** https://coffee-review.com/finder/
 - **Spec Score Methodology:** https://coffee-review.com/methodology/spec-score/
-- **Kaggle Dataset (Usability 10.00):** https://www.kaggle.com/datasets/oreldm/espresso-machine-and-grinder-specs-627-models
+- **Kaggle Open Dataset (DR 92):** https://www.kaggle.com/datasets/oreldm/espresso-machine-and-grinder-specs-647-models
+- **Hugging Face Dataset (DR 90+):** https://huggingface.co/datasets/oreldm/espresso-machine-specs
+- **Zenodo / CERN Permanent DOI:** https://zenodo.org/records/25091282
 
 ## What's Inside
 
