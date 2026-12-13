@@ -10,11 +10,12 @@ Open, structured specification dataset of **645 espresso machines and coffee gri
 - **Espresso Portafilter Size Chart (51 mm, 53 mm, 54 mm, 58 mm):** https://coffee-review.com/guides/portafilter-size-chart/
 - **Espresso Grinder Comparison Chart (All Burr Sizes):** https://coffee-review.com/guides/espresso-grinder-comparison-chart/
 - **Full Equipment Catalog (645 models):** https://coffee-review.com/gear/catalog/
-- **Head-to-Head Comparisons (193 EN + 208 localized UK/DE/CA/FR/IT/ES/NL/PL/SE/AU/JP/KR matchups):** https://coffee-review.com/compare/
+- **Head-to-Head Comparisons (227 EN + 208 localized UK/DE/CA/FR/IT/ES/NL/PL/SE/AU/JP/KR matchups):** https://coffee-review.com/compare/
 - **Espresso Accessory Compatibility Finder (650+ models):** https://coffee-review.com/accessories/
 - **Interactive Espresso Brew Ratio & Dial-In Calculator:** https://coffee-review.com/espresso-ratio/
 - **Interactive Water Hardness & Descaling Calculator:** https://coffee-review.com/water-hardness/
 - **Interactive Espresso Grinder Pairing Finder:** https://coffee-review.com/grinder-pairing/
+- **Interactive Espresso & Coffee Caffeine Calculator:** https://coffee-review.com/caffeine-calculator/
 - **Kitchen Cabinet Clearance Calculator:** https://coffee-review.com/clearance/
 - **Interactive Equipment Finder:** https://coffee-review.com/finder/
 - **Spec Score Methodology:** https://coffee-review.com/methodology/spec-score/
