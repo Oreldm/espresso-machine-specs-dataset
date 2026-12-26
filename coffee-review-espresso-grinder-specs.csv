@@ -4,619 +4,622 @@ id,name,brand,kind,spec_score,spec_score_status,spec_score_coverage,heating,temp
 a-series-grind-on-demand,A Series Grind On Demand,A Series,grinder,71,scored,0.85,,,,,,,,https://coffee-review.com/gear/a-series-grind-on-demand/
 a-series-manual,A series Manual,A Series,grinder,65,scored,0.65,,,,,,,,https://coffee-review.com/gear/a-series-manual/
 a-series-mini-ed-cafe-grinder,A Series Mini ED Cafe Grinder,A Series,grinder,71,scored,0.85,,,,,,,,https://coffee-review.com/gear/a-series-mini-ed-cafe-grinder/
-a-series-retail,A series Retail Coffee Grinder,A Series,grinder,,insufficient-data,0.0,,,,,,,,https://coffee-review.com/gear/a-series-retail/
+a-series-retail,A series Retail Coffee Grinder,A Series,grinder,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/a-series-retail/
 anora-model-0-on-demand-64mm-burrs,ANORA Model 0 ” On Demand ” 64mm Burrs,Anora,grinder,75,scored,0.85,,,,,,,,https://coffee-review.com/gear/anora-model-0-on-demand-64mm-burrs/
-anora-one,ANORA one,Anora,machine,,insufficient-data,0.0,,PID,,,,,,https://coffee-review.com/gear/anora-one/
-arkel-coast,Arkel Coast,Arkel,machine,82,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/arkel-coast/
-arkel-tide,Arkel Tide,Arkel,machine,85,scored,0.9,,,,Gear,,,,https://coffee-review.com/gear/arkel-tide/
+anora-one,ANORA one,Anora,machine,55,scored,0.0,,PID,,,,,,https://coffee-review.com/gear/anora-one/
+arkel-coast,Arkel Coast,Arkel,machine,82,scored,0.9,,,,Vibration,,2.5L,110V,https://coffee-review.com/gear/arkel-coast/
+arkel-tide,Arkel Tide,Arkel,machine,85,scored,0.9,,,,Gear,,2L,110V,https://coffee-review.com/gear/arkel-tide/
 ascaso-steel-duo-pid,Ascaso Steel Duo PID,Ascaso,machine,60,scored,1.0,Thermoblock (dual independent stainless-lined PID thermoblocks for brew and steam),PID digital controller with shot timer & programmable pre-infusion,58 mm,Vibration pump with adjustable OPV & front pressure gauge,Separate,67.6 fl oz (2.0 L) side-access reservoir,2000 W (requires 20 A outlet in 120 V US; standard 16 A in 230 V EU),https://coffee-review.com/gear/ascaso-steel-duo-pid/
-ascaso-steel-duo-plus-new-model-2026-inox-230v-uk-wiring,Ascaso Steel Duo Plus “NEW MODEL 2026” Inox 230v UK Wiring,Ascaso,machine,55,scored,0.95,,PID,,Vibration,,,,https://coffee-review.com/gear/ascaso-steel-duo-plus-new-model-2026-inox-230v-uk-wiring/
+ascaso-steel-duo-plus-new-model-2026-inox-230v-uk-wiring,Ascaso Steel Duo Plus “NEW MODEL 2026” Inox 230v UK Wiring,Ascaso,machine,55,scored,0.95,,PID,,Vibration,,2 L,,https://coffee-review.com/gear/ascaso-steel-duo-plus-new-model-2026-inox-230v-uk-wiring/
 astoria-ab200,Astoria AB200,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-ab200/
+astoria-ab200-black-double-group,Astoria AB200 Black Double Group,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/astoria-ab200-black-double-group/
 astoria-ab200-single-group,Astoria AB200 – Single Group,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-ab200-single-group/
-astoria-barista-attitude-sae,Astoria Barista Attitude SAE,Astoria,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/astoria-barista-attitude-sae/
-astoria-barista-attitude-tempesta,Astoria Barista Attitude Tempesta,Astoria,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/astoria-barista-attitude-tempesta/
+astoria-barista-attitude-sae,Astoria Barista Attitude SAE,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/astoria-barista-attitude-sae/
+astoria-barista-attitude-tempesta,Astoria Barista Attitude Tempesta,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/astoria-barista-attitude-tempesta/
 astoria-core-200,Astoria Core 200,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-core-200/
-astoria-core-600-ts-tall-cup,Astoria Core 600 TS 2 Group Tall Cup,Astoria,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/astoria-core-600-ts-tall-cup/
+astoria-core-600-ts-tall-cup,Astoria Core 600 TS 2 Group Tall Cup,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/astoria-core-600-ts-tall-cup/
 astoria-gloria-sae-automatic,Astoria Gloria SAE 1 Group Automatic,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-gloria-sae-automatic/
-astoria-greta,Astoria Greta,Astoria,machine,79,scored,1.0,,,,Vibration,,,2600 W,https://coffee-review.com/gear/astoria-greta/
+astoria-greta,Astoria Greta,Astoria,machine,79,scored,1.0,,,,Vibration,,4.0 L,2600 W,https://coffee-review.com/gear/astoria-greta/
 astoria-hollywood,Astoria Hollywood,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-hollywood/
-astoria-loft,Astoria Loft,Astoria,machine,75,scored,1.0,,,,Vibration,,,1350 W,https://coffee-review.com/gear/astoria-loft/
-astoria-perla-sae-automatic,Astoria Perla SAE 2 Group Automatic,Astoria,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/astoria-perla-sae-automatic/
+astoria-loft,Astoria Loft,Astoria,machine,75,scored,1.0,,,,Vibration,,2.5 L,1350 W,https://coffee-review.com/gear/astoria-loft/
+astoria-perla-sae-automatic,Astoria Perla SAE 2 Group Automatic,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/astoria-perla-sae-automatic/
 astoria-plus-4-you-advantage,Astoria Plus 4 You Advantage,Astoria,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-plus-4-you-advantage/
 astoria-pratic-avant,Astoria Pratic Avant,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-pratic-avant/
 astoria-rapallo-sae-leva,Astoria Rapallo SAE Leva,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-rapallo-sae-leva/
 astoria-sabrina,Astoria Sabrina,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-sabrina/
-astoria-storm,Astoria Storm,Astoria,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/astoria-storm/
+astoria-storm,Astoria Storm,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/astoria-storm/
 astoria-tanya,Astoria Tanya 1 Group,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-tanya/
 baratza-encore,Baratza Encore,Baratza,grinder,45,scored,0.65,,,,,,,,https://coffee-review.com/gear/baratza-encore/
 baratza-encore-esp,Baratza Encore ESP,Baratza,grinder,43,scored,1.0,,,,,,,70 W,https://coffee-review.com/gear/baratza-encore-esp/
 baratza-sette-270wi,Baratza Sette 270Wi,Baratza,grinder,68,scored,1.0,,,,,,,240 W (120 V),https://coffee-review.com/gear/baratza-sette-270wi/
 baratza-vario-plus,Baratza Vario+,Baratza,grinder,53,scored,0.75,,,,,,,"130 W belt-driven DC motor (1,350 RPM no-load)",https://coffee-review.com/gear/baratza-vario-plus/
-barista-attitude-pilot,Barista Attitude Pilot 2 Group Espresso Machine,Barista Attitude,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/barista-attitude-pilot/
+barista-attitude-pilot,Barista Attitude Pilot 2 Group Espresso Machine,Barista Attitude,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/barista-attitude-pilot/
 barista-attitude-storm-frc,Barista Attitude Storm FRC,Barista Attitude,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/barista-attitude-storm-frc/
-bellezza-bellona,Bellezza Bellona,Bellezza,machine,80,scored,0.95,,,,Vibration,,,2000 W,https://coffee-review.com/gear/bellezza-bellona/
-bellezza-francesca,Bellezza Francesca,Bellezza,machine,78,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bellezza-francesca/
-bellezza-gulia-lever,Bellezza Gulia Lever,Bellezza,machine,68,scored,0.875,,,,Vibration,,2 L,2000 W,https://coffee-review.com/gear/bellezza-gulia-lever/
-bellezza-inizio-r,Bellezza Inizio R,Bellezza,machine,76,scored,0.825,,,,Rotary,,2.4 L,2000 W,https://coffee-review.com/gear/bellezza-inizio-r/
+bellezza-bellona,Bellezza Bellona,Bellezza,machine,80,scored,0.95,,,,Vibration,,1.8 L,2000 W,https://coffee-review.com/gear/bellezza-bellona/
+bellezza-francesca,Bellezza Francesca,Bellezza,machine,78,scored,0.9,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/bellezza-francesca/
+bellezza-gulia-lever,Bellezza Gulia Lever,Bellezza,machine,68,scored,0.88,,,,Vibration,,2 L,2000 W,https://coffee-review.com/gear/bellezza-gulia-lever/
+bellezza-inizio-r,Bellezza Inizio R,Bellezza,machine,76,scored,0.82,,,,Rotary,,2.4 L,2000 W,https://coffee-review.com/gear/bellezza-inizio-r/
 bezzera-aria-pid,Bezzera Aria PID,Bezzera,machine,86,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/bezzera-aria-pid/
 bezzera-aria-standard-rotary-pump,Bezzera Aria Standard Rotary Pump,Bezzera,machine,84,scored,1.0,,,,Rotary,,3 L,1500 W,https://coffee-review.com/gear/bezzera-aria-standard-rotary-pump/
-bezzera-aria-v,Bezzera Aria V,Bezzera,machine,77,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-aria-v/
+bezzera-aria-v,Bezzera Aria V,Bezzera,machine,77,scored,0.9,,,,Vibration,,3 L,,https://coffee-review.com/gear/bezzera-aria-v/
 bezzera-bz10,Bezzera BZ10,Bezzera,machine,76,scored,1.0,Heat exchanger (1.5 L copper boiler + electrically heated BZ group),Boiler pressurestat + independent dual thermostats on BZ brew group,58 mm commercial brass portafilter,"Vibration pump (15-bar, dual brew & steam pressure gauge)",Separate,3.0 L removable reservoir,1200 W (110–120 V US; 1100–1300 W 230 V EU),https://coffee-review.com/gear/bezzera-bz10/
-bezzera-bz13-de,Bezzera BZ13 DE,Bezzera,machine,69,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-bz13-de/
-bezzera-bz13-pm,Bezzera BZ13 PM,Bezzera,machine,75,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-bz13-pm/
+bezzera-bz13-de,Bezzera BZ13 DE,Bezzera,machine,69,scored,0.78,,,,Vibration,,101 oz,110 V,https://coffee-review.com/gear/bezzera-bz13-de/
+bezzera-bz13-pm,Bezzera BZ13 PM,Bezzera,machine,75,scored,0.9,,,,Vibration,,101 oz,,https://coffee-review.com/gear/bezzera-bz13-pm/
 bezzera-bz16-r,Bezzera BZ16 R,Bezzera,machine,83,scored,0.95,,,,Rotary,,,1450 W,https://coffee-review.com/gear/bezzera-bz16-r/
-bezzera-duo-de,Bezzera DUO DE,Bezzera,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/bezzera-duo-de/
-bezzera-duo-mn,Bezzera DUO MN,Bezzera,machine,86,scored,0.875,,,,Rotary,,4 L,1200 W,https://coffee-review.com/gear/bezzera-duo-mn/
-bezzera-luce-s-pid,Bezzera LUCE S PID,Bezzera,machine,69,scored,0.65,,,,,,,,https://coffee-review.com/gear/bezzera-luce-s-pid/
-bezzera-magica-pid,Bezzera Magica PID,Bezzera,machine,69,scored,0.65,,,,,,,,https://coffee-review.com/gear/bezzera-magica-pid/
-bezzera-matrix-de,Bezzera Matrix DE,Bezzera,machine,85,scored,0.875,,,,Rotary,,4 L,1300 W,https://coffee-review.com/gear/bezzera-matrix-de/
-bezzera-matrix-mn,Bezzera Matrix MN,Bezzera,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/bezzera-matrix-mn/
+bezzera-duo-de,Bezzera DUO DE,Bezzera,machine,91,scored,0.9,,,,Rotary,,135 fl-oz,,https://coffee-review.com/gear/bezzera-duo-de/
+bezzera-duo-mn,Bezzera DUO MN,Bezzera,machine,86,scored,0.88,,,,Rotary,,4 L,1200 W,https://coffee-review.com/gear/bezzera-duo-mn/
+bezzera-luce-s-pid,Bezzera LUCE S PID,Bezzera,machine,69,scored,0.65,,,,,,4 L,,https://coffee-review.com/gear/bezzera-luce-s-pid/
+bezzera-magica-pid,Bezzera Magica PID,Bezzera,machine,69,scored,0.65,,,,,,4 L,,https://coffee-review.com/gear/bezzera-magica-pid/
+bezzera-matrix-de,Bezzera Matrix DE,Bezzera,machine,85,scored,0.88,,,,Rotary,,4 L,1300 W,https://coffee-review.com/gear/bezzera-matrix-de/
+bezzera-matrix-mn,Bezzera Matrix MN,Bezzera,machine,91,scored,0.9,,,,Rotary,,135 fl-oz,,https://coffee-review.com/gear/bezzera-matrix-mn/
 bezzera-mitica-top-pid,Bezzera Mitica Top PID,Bezzera,machine,82,scored,0.9,,,,Rotary,,4 L,,https://coffee-review.com/gear/bezzera-mitica-top-pid/
-bezzera-new-hobby,Bezzera New Hobby,Bezzera,machine,67,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-new-hobby/
+bezzera-new-hobby,Bezzera New Hobby,Bezzera,machine,67,scored,0.9,,,,Vibration,,101 fl-oz,,https://coffee-review.com/gear/bezzera-new-hobby/
 bezzera-nini-de-pid,Bezzera NINI DE PID,Bezzera,machine,77,scored,0.9,,,,Vibration,,3 L,,https://coffee-review.com/gear/bezzera-nini-de-pid/
-bezzera-nini-pm-pid,Bezzera NINI PM PID,Bezzera,machine,75,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-nini-pm-pid/
-bezzera-sole,Bezzera SOLE,Bezzera,machine,69,scored,0.65,,,,,,,,https://coffee-review.com/gear/bezzera-sole/
-bezzera-sole-pid,Bezzera Sole PID,Bezzera,machine,84,scored,0.95,,,,Rotary,,,1500 W,https://coffee-review.com/gear/bezzera-sole-pid/
-bezzera-sole-pid-fast,Bezzera Sole PID FAST,Bezzera,machine,85,scored,0.95,,,,Rotary,,,1750 W,https://coffee-review.com/gear/bezzera-sole-pid-fast/
-bezzera-strega-lever,Bezzera Strega Lever,Bezzera,machine,75,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-strega-lever/
+bezzera-nini-pm-pid,Bezzera NINI PM PID,Bezzera,machine,75,scored,0.9,,,,Vibration,,101 oz,,https://coffee-review.com/gear/bezzera-nini-pm-pid/
+bezzera-sole,Bezzera SOLE,Bezzera,machine,69,scored,0.65,,,,,,4 L,,https://coffee-review.com/gear/bezzera-sole/
+bezzera-sole-pid,Bezzera Sole PID,Bezzera,machine,84,scored,0.95,,,,Rotary,,4 L,1500 W,https://coffee-review.com/gear/bezzera-sole-pid/
+bezzera-sole-pid-fast,Bezzera Sole PID FAST,Bezzera,machine,85,scored,0.95,,,,Rotary,,4 L,1750 W,https://coffee-review.com/gear/bezzera-sole-pid-fast/
+bezzera-strega-lever,Bezzera Strega Lever,Bezzera,machine,75,scored,0.9,,,,Vibration,,4 L,,https://coffee-review.com/gear/bezzera-strega-lever/
 bezzera-strega-tanked,Bezzera Strega Tanked,Bezzera,machine,76,scored,0.95,,,,Vibration,,4 L,1450 W,https://coffee-review.com/gear/bezzera-strega-tanked/
-bezzera-unica,Bezzera Unica,Bezzera,machine,67,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/bezzera-unica/
-bfc-experta,BFC Experta,BFC,machine,79,scored,1.0,,,,Vibration,,,1700 W,https://coffee-review.com/gear/bfc-experta/
+bezzera-unica,Bezzera Unica,Bezzera,machine,67,scored,0.9,,,,Vibration,,3 L,,https://coffee-review.com/gear/bezzera-unica/
+bfc-experta,BFC Experta,BFC,machine,79,scored,1.0,,,,Vibration,,3.0 L,1700 W,https://coffee-review.com/gear/bfc-experta/
 breville-bambino,Breville Bambino,Breville,machine,51,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,Separate,47 fl oz (1.4 L),1560 W,https://coffee-review.com/gear/breville-bambino/
 breville-bambino-plus,Breville Bambino Plus,Breville,machine,56,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,Separate,64 fl oz (1.9 L),1560 W,https://coffee-review.com/gear/breville-bambino-plus/
-breville-barista-express,Breville Barista Express,Breville,machine,57,scored,1.0,Thermocoil with PID control,PID,54 mm,15 bar Italian vibration pump,,67 fl oz (2 L),1600 W,https://coffee-review.com/gear/breville-barista-express/
-breville-barista-express-impress,Breville Barista Express Impress,Breville,machine,55,scored,1.0,Thermocoil with PID control,PID,54 mm,15 bar Italian vibration pump,,67 fl oz (2.0 L),1750 W,https://coffee-review.com/gear/breville-barista-express-impress/
-breville-barista-pro,Breville Barista Pro,Breville,machine,57,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,,67 fl oz (2 L),1680 W,https://coffee-review.com/gear/breville-barista-pro/
+breville-barista-express,Breville Barista Express,Breville,machine,57,scored,1.0,Thermocoil with PID control,PID,54 mm,15 bar Italian vibration pump,"Conical burr, 16 settings",67 fl oz (2 L),1600 W,https://coffee-review.com/gear/breville-barista-express/
+breville-barista-express-impress,Breville Barista Express Impress,Breville,machine,55,scored,1.0,Thermocoil with PID control,PID,54 mm,15 bar Italian vibration pump,"Conical burr, 25 settings (250 g hopper)",67 fl oz (2.0 L),1750 W,https://coffee-review.com/gear/breville-barista-express-impress/
+breville-barista-pro,Breville Barista Pro,Breville,machine,57,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,"Conical burr (Baratza), 30 settings",67 fl oz (2 L),1680 W,https://coffee-review.com/gear/breville-barista-pro/
 breville-barista-touch,Breville Barista Touch,Breville,machine,58,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,Built-in,67 fl oz (2 L),1680 W (110–120 V),https://coffee-review.com/gear/breville-barista-touch/
-breville-barista-touch-impress,Breville Barista Touch Impress,Breville,machine,59,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,,67.6 fl oz (2.0 L),1750 W,https://coffee-review.com/gear/breville-barista-touch-impress/
-breville-creatista-plus,Breville Creatista Plus,Breville,machine,32,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/breville-creatista-plus/
+breville-barista-touch-impress,Breville Barista Touch Impress,Breville,machine,59,scored,1.0,ThermoJet,PID,54 mm,15 bar Italian vibration pump,"Conical burr, 30 settings (340 g hopper)",67.6 fl oz (2.0 L),1750 W,https://coffee-review.com/gear/breville-barista-touch-impress/
+breville-creatista-plus,Breville Creatista Plus,Breville,machine,32,scored,0.95,,,,Vibration,,1.5 L,,https://coffee-review.com/gear/breville-creatista-plus/
 breville-dual-boiler,Breville Dual Boiler,Breville,machine,89,scored,1.0,Dual boiler (stainless steel) with actively heated group head,"PID (brew, steam and group head)",58 mm,15 bar Italian vibration pump with OPV,Separate,84 fl oz (2.5 L),1700 W,https://coffee-review.com/gear/breville-dual-boiler/
 breville-infuser,Breville Infuser,Breville,machine,54,scored,1.0,Thermocoil with PID control,PID (±2 °C adjustable),54 mm,15 bar vibration pump with front pressure gauge,Separate,61 fl oz (1.8 L),1600 W,https://coffee-review.com/gear/breville-infuser/
-breville-oracle,Breville Oracle,Breville,machine,80,scored,0.625,,,,,,,,https://coffee-review.com/gear/breville-oracle/
-breville-oracle-jet,Breville Oracle Jet,Breville,machine,61,scored,1.0,Dual ThermoJet heating system with ThermoJet-heated 58 mm group head,Digital PID control,58 mm,15 bar Italian vibration pump (9 bar OPV regulated),,77.8 fl oz (2.3 L) top-fill / removable,1800 W (120 V),https://coffee-review.com/gear/breville-oracle-jet/
-breville-oracle-touch,Breville Oracle Touch,Breville,machine,80,scored,0.625,,,,,,,,https://coffee-review.com/gear/breville-oracle-touch/
+breville-oracle,Breville Oracle,Breville,machine,80,scored,0.62,,,,,Yes,,,https://coffee-review.com/gear/breville-oracle/
+breville-oracle-jet,Breville Oracle Jet,Breville,machine,61,scored,1.0,Dual ThermoJet heating system with ThermoJet-heated 58 mm group head,Digital PID control,58 mm,15 bar Italian vibration pump (9 bar OPV regulated),"Baratza European Precision hardened steel conical burrs, 45 settings (auto grind, dose & tamp)",77.8 fl oz (2.3 L) top-fill / removable,1800 W (120 V),https://coffee-review.com/gear/breville-oracle-jet/
+breville-oracle-touch,Breville Oracle Touch,Breville,machine,80,scored,0.62,,,,,Yes,,,https://coffee-review.com/gear/breville-oracle-touch/
 breville-smart-grinder-pro,Breville Smart Grinder Pro,Breville,grinder,49,scored,0.75,,,,,,,165 W,https://coffee-review.com/gear/breville-smart-grinder-pro/
-brugnetti-aurora,Brugnetti Aurora,Brugnetti,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/brugnetti-aurora/
-brugnetti-giulia,Brugnetti Giulia,Brugnetti,machine,,commercial,0.1,,,,,,,6000 W,https://coffee-review.com/gear/brugnetti-giulia/
-brugnetti-giulia-compact-tank,Brugnetti Giulia Compact Tank,Brugnetti,machine,,commercial,0.2,,,,,,2.8 L,2000 W,https://coffee-review.com/gear/brugnetti-giulia-compact-tank/
-brugnetti-giulietta,Brugnetti Giulietta,Brugnetti,machine,75,scored,0.825,,,,Rotary,,2.5 L,2000 W,https://coffee-review.com/gear/brugnetti-giulietta/
-brugnetti-luna,Brugnetti Luna,Brugnetti,machine,,commercial,0.05,,,,,,,,https://coffee-review.com/gear/brugnetti-luna/
-brugnetti-manufactum,Brugnetti Manufactum,Brugnetti,machine,,commercial,0.1,,,,,,,4000 W,https://coffee-review.com/gear/brugnetti-manufactum/
-brugnetti-simona,Brugnetti Simona,Brugnetti,machine,74,scored,0.95,,,,Vibration,,,1500 W,https://coffee-review.com/gear/brugnetti-simona/
-brugnetti-viola-compact-tank,Brugnetti Viola Compact Tank,Brugnetti,machine,,commercial,0.1,,,,,,,2400 W,https://coffee-review.com/gear/brugnetti-viola-compact-tank/
-bugatti-diva,Bugatti Diva,Bugatti,machine,54,scored,0.95,,,,Vibration,,,950 W,https://coffee-review.com/gear/bugatti-diva/
-cafelat-robot,Cafelat Robot,Cafelat,machine,,insufficient-data,0.45,Non-electric (filled directly with hot water from kettle),Manual kettle water temperature,"58 mm (deep stainless steel basket, 145 ml capacity)",Manual dual-arm lever (0–9+ bar with Barista pressure gauge),Separate,145 ml basket chamber (filled from kettle),None (non-electric),https://coffee-review.com/gear/cafelat-robot/
-capresso-cafe-ts,Capresso Cafe TS,Capresso,machine,40,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/capresso-cafe-ts/
-capresso-ec-select-120-05,Capresso EC Select 120.05,Capresso,machine,46,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/capresso-ec-select-120-05/
-capresso-ec100,Capresso EC100,Capresso,machine,39,scored,0.675,,,,Vibration,,,,https://coffee-review.com/gear/capresso-ec100/
-capresso-steam-pro-4-cup-espresso-cappuccino-machine,Capresso Steam Pro 4-Cup Espresso & Cappuccino Machine,Capresso,machine,49,scored,0.65,,,,,,,,https://coffee-review.com/gear/capresso-steam-pro-4-cup-espresso-cappuccino-machine/
-carimali-bubble,Carimali Bubble,Carimali,machine,,commercial,0.1,,,,,,,3850 W,https://coffee-review.com/gear/carimali-bubble/
-carimali-ca1100,Carimali CA1100,Carimali,machine,49,scored,1.0,,,,Vibration,,,3150 W,https://coffee-review.com/gear/carimali-ca1100/
-carimali-ca250,Carimali CA250,Carimali,machine,42,scored,1.0,,,,Vibration,,,1400 W,https://coffee-review.com/gear/carimali-ca250/
-carimali-nimble,Carimali Nimble,Carimali,machine,,commercial,0.05,,,,,,,3000 W,https://coffee-review.com/gear/carimali-nimble/
-casabrews-tornado,CASABREWS Tornado,CASABREWS,grinder,,insufficient-data,0.2,,,,,,,120 V electric motor,https://coffee-review.com/gear/casabrews-tornado/
-casadio-nettuno-a1,Casadio Nettuno A1 (1 Group),Casadio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/casadio-nettuno-a1/
-casadio-undici,Casadio Undici,Casadio,machine,,commercial,0.225,,,,Rotary,,,3300 W,https://coffee-review.com/gear/casadio-undici/
-casadio-undici-compact,Casadio Undici Compact,Casadio,machine,,commercial,0.1,,,,,,,3300 W,https://coffee-review.com/gear/casadio-undici-compact/
+brugnetti-aurora,Brugnetti Aurora,Brugnetti,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/brugnetti-aurora/
+brugnetti-giulia,Brugnetti Giulia,Brugnetti,machine,57,scored,0.1,,,,,,,6000 W,https://coffee-review.com/gear/brugnetti-giulia/
+brugnetti-giulia-compact-tank,Brugnetti Giulia Compact Tank,Brugnetti,machine,59,scored,0.2,,,,,,2.8 L,2000 W,https://coffee-review.com/gear/brugnetti-giulia-compact-tank/
+brugnetti-giulietta,Brugnetti Giulietta,Brugnetti,machine,75,scored,0.82,,,,Rotary,,2.5 L,2000 W,https://coffee-review.com/gear/brugnetti-giulietta/
+brugnetti-luna,Brugnetti Luna,Brugnetti,machine,53,scored,0.05,,,,,,,,https://coffee-review.com/gear/brugnetti-luna/
+brugnetti-manufactum,Brugnetti Manufactum,Brugnetti,machine,57,scored,0.1,,,,,,,4000 W,https://coffee-review.com/gear/brugnetti-manufactum/
+brugnetti-simona,Brugnetti Simona,Brugnetti,machine,74,scored,0.95,,,,Vibration,,2.5 L,1500 W,https://coffee-review.com/gear/brugnetti-simona/
+brugnetti-viola-compact-tank,Brugnetti Viola Compact Tank,Brugnetti,machine,57,scored,0.1,,,,,,,2400 W,https://coffee-review.com/gear/brugnetti-viola-compact-tank/
+bugatti-diva,Bugatti Diva,Bugatti,machine,54,scored,0.95,,,,Vibration,,0.8 L,950 W,https://coffee-review.com/gear/bugatti-diva/
+cafelat-robot,Cafelat Robot,Cafelat,machine,53,scored,0.45,Non-electric (filled directly with hot water from kettle),Manual kettle water temperature,"58 mm (deep stainless steel basket, 145 ml capacity)",Manual dual-arm lever (0–9+ bar with Barista pressure gauge),Separate,145 ml basket chamber (filled from kettle),None (non-electric),https://coffee-review.com/gear/cafelat-robot/
+capresso-cafe-ts,Capresso Cafe TS,Capresso,machine,40,scored,0.95,,,,Vibration,,1.5 L,,https://coffee-review.com/gear/capresso-cafe-ts/
+capresso-ec-select-120-05,Capresso EC Select 120.05,Capresso,machine,46,scored,0.78,,,,Vibration,,40 oz,,https://coffee-review.com/gear/capresso-ec-select-120-05/
+capresso-ec100,Capresso EC100,Capresso,machine,39,scored,0.68,,,,Vibration,,,110V-120V (US),https://coffee-review.com/gear/capresso-ec100/
+capresso-steam-pro-4-cup-espresso-cappuccino-machine,Capresso Steam Pro 4-Cup Espresso & Cappuccino Machine,Capresso,machine,49,scored,0.65,,,,,,0.3 L,,https://coffee-review.com/gear/capresso-steam-pro-4-cup-espresso-cappuccino-machine/
+carimali-bubble,Carimali Bubble,Carimali,machine,55,scored,0.1,,,,,,,3850 W,https://coffee-review.com/gear/carimali-bubble/
+carimali-ca1100,Carimali CA1100,Carimali,machine,49,scored,1.0,,,,Vibration,,6.0 L,3150 W,https://coffee-review.com/gear/carimali-ca1100/
+carimali-ca250,Carimali CA250,Carimali,machine,42,scored,1.0,,,,Vibration,,1.8 L,1400 W,https://coffee-review.com/gear/carimali-ca250/
+carimali-nimble,Carimali Nimble,Carimali,machine,53,scored,0.05,,,,,,,3000 W,https://coffee-review.com/gear/carimali-nimble/
+casabrews-tornado,CASABREWS Tornado,CASABREWS,grinder,56,scored,0.2,,,,,,,120 V electric motor,https://coffee-review.com/gear/casabrews-tornado/
+casadio-nettuno-a1,Casadio Nettuno A1 (1 Group),Casadio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/casadio-nettuno-a1/
+casadio-undici,Casadio Undici,Casadio,machine,61,scored,0.23,,,,Rotary,,,3300 W,https://coffee-review.com/gear/casadio-undici/
+casadio-undici-compact,Casadio Undici Compact,Casadio,machine,55,scored,0.1,,,,,,,3300 W,https://coffee-review.com/gear/casadio-undici-compact/
 cime-eera,CIME Eera,CIME,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/cime-eera/
 cime-saturno-mb-60,CIME Saturno MB-60,CIME,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/cime-saturno-mb-60/
 comandante-c40-mk4,Comandante C40 MK4,Comandante,grinder,50,scored,0.6,,,,,,,Manual hand-crank (stainless arm with solid oak knob),https://coffee-review.com/gear/comandante-c40-mk4/
-crem-one-duo-v,Crem ONE DUO-V,Crem,machine,79,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/crem-one-duo-v/
-crem-one-hx-pid,Crem ONE HX PID,Crem,machine,80,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/crem-one-hx-pid/
-crem-one-infuser,Crem ONE INFUSER,Crem,machine,85,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/crem-one-infuser/
-crem-one-profiler,Crem ONE PROFILER,Crem,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/crem-one-profiler/
-dalla-corte-evo2,Dalla Corte EVO2 2 Group Espresso Machine,Dalla Corte,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/dalla-corte-evo2/
-dalla-corte-icon,Dalla Corte Icon 2 Group Espresso Machine,Dalla Corte,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/dalla-corte-icon/
-dalla-corte-mina,Dalla Corte Mina 1 Group Espresso Machine,Dalla Corte,machine,,commercial,0.9,,,,Rotary Pump,,,,https://coffee-review.com/gear/dalla-corte-mina/
-dalla-corte-studio,Dalla Corte Studio 1 Group Espresso Machine,Dalla Corte,machine,87,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/dalla-corte-studio/
+crem-one-duo-v,Crem ONE DUO-V,Crem,machine,79,scored,0.78,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/crem-one-duo-v/
+crem-one-hx-pid,Crem ONE HX PID,Crem,machine,80,scored,0.9,,,,Vibration,,1.8 L,110V-120V (US),https://coffee-review.com/gear/crem-one-hx-pid/
+crem-one-infuser,Crem ONE INFUSER,Crem,machine,85,scored,0.78,,,,Rotary,,1.8 L,,https://coffee-review.com/gear/crem-one-infuser/
+crem-one-profiler,Crem ONE PROFILER,Crem,machine,91,scored,0.9,,,,Rotary,,1.8 L,,https://coffee-review.com/gear/crem-one-profiler/
+dalla-corte-evo2,Dalla Corte EVO2 2 Group Espresso Machine,Dalla Corte,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/dalla-corte-evo2/
+dalla-corte-icon,Dalla Corte Icon 2 Group Espresso Machine,Dalla Corte,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/dalla-corte-icon/
+dalla-corte-mina,Dalla Corte Mina 1 Group Espresso Machine,Dalla Corte,machine,91,scored,0.9,,,,Rotary Pump,,,110V-120V (US),https://coffee-review.com/gear/dalla-corte-mina/
+dalla-corte-studio,Dalla Corte Studio 1 Group Espresso Machine,Dalla Corte,machine,87,scored,0.9,,,,Rotary,,4.0 L,,https://coffee-review.com/gear/dalla-corte-studio/
 dalla-corte-studio-aqua,Dalla Corte Studio Aqua 1 Group Espresso Machine,Dalla Corte,machine,87,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/dalla-corte-studio-aqua/
-dalla-corte-zero-barista,Dalla Corte Zero Barista 2 Group Espresso Machine,Dalla Corte,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/dalla-corte-zero-barista/
-delonghi-eletta-explore,De'Longhi Eletta Explore,De'Longhi,machine,47,scored,1.0,Thermoblock with electronic temperature control,Electronic thermoblock control (3 temperatures),None (internal removable brew group),19 bar vibration pump,,60.9 fl oz (1.8 L),1450 W (120 V),https://coffee-review.com/gear/delonghi-eletta-explore/
-delonghi-magnifica-start,De'Longhi Magnifica Start,De'Longhi,machine,47,scored,1.0,Thermoblock with electronic temperature control,Electronic thermoblock control,None (internal removable brew group),15 bar vibration pump,,60.9 fl oz (1.8 L),1450 W,https://coffee-review.com/gear/delonghi-magnifica-start/
-delonghi-classic,DeLonghi Classic,DeLonghi,machine,39,scored,0.675,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-classic/
-delonghi-com630bk-all-in-one-combination,DeLonghi COM630BK All-In-One Combination,DeLonghi,machine,44,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-com630bk-all-in-one-combination/
+dalla-corte-zero-barista,Dalla Corte Zero Barista 2 Group Espresso Machine,Dalla Corte,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/dalla-corte-zero-barista/
+delonghi-classic,DeLonghi Classic,DeLonghi,machine,38,scored,0.82,,,,Vibration,,57oz,110V,https://coffee-review.com/gear/delonghi-classic/
+delonghi-com630bk-all-in-one-combination,DeLonghi COM630BK All-In-One Combination,DeLonghi,machine,44,scored,0.9,,,,Vibration,,1.2 L,115V,https://coffee-review.com/gear/delonghi-com630bk-all-in-one-combination/
+delonghi-dedica-duo,DeLonghi Dedica Duo,DeLonghi,machine,37,scored,0.82,,,,,,34.8 oz,120V,https://coffee-review.com/gear/delonghi-dedica-duo/
+delonghi-dedica-maestro,DeLonghi Dedica Maestro,DeLonghi,machine,42,scored,0.82,,,,Vibration,,54 oz,110V,https://coffee-review.com/gear/delonghi-dedica-maestro/
+delonghi-dedica-maestro-plus,DeLonghi Dedica Maestro Plus,DeLonghi,machine,40,scored,0.95,,,,Vibration,,54 oz,,https://coffee-review.com/gear/delonghi-dedica-maestro-plus/
+delonghi-digital-all-in-one-combination,DeLonghi Digital All-in-One Combination,DeLonghi,machine,38,scored,0.82,,,,Vibration,,32 oz,,https://coffee-review.com/gear/delonghi-digital-all-in-one-combination/
+delonghi-dinamica,DeLonghi Dinamica,DeLonghi,machine,43,scored,1.0,Thermoblock,,None (internal removable brew group),15 bar pump,"Conical burr grinder, 13 settings (300 g bean container)",1.8 L (60.9 fl oz),1450 W (220–240 V),https://coffee-review.com/gear/delonghi-dinamica/
+delonghi-dinamica-plus,DeLonghi Dinamica Plus,DeLonghi,machine,47,scored,1.0,Thermoblock,Electronic thermoblock control,None (internal removable brew group),19 bar vibration pump,"Stainless steel conical burr, 13 settings (300 g hopper)",60 fl oz (1.8 L),1250 W (120 V US; 1450 W EU),https://coffee-review.com/gear/delonghi-dinamica-plus/
+delonghi-ec685-dedica-deluxe,DeLonghi EC685 Dedica Deluxe,DeLonghi,machine,39,scored,0.82,,,,Vibration,,37 fl oz,,https://coffee-review.com/gear/delonghi-ec685-dedica-deluxe/
 delonghi-ec885m-dedica-arte,DeLonghi Dedica Arte (EC885M),DeLonghi,machine,39,scored,1.0,Thermoblock,Thermostat (no PID),51 mm,15 bar vibration pump,Separate,35 fl oz (1.1 L) removable,1300 W,https://coffee-review.com/gear/delonghi-ec885m-dedica-arte/
-delonghi-dedica-duo,DeLonghi Dedica Duo,DeLonghi,machine,37,scored,0.825,,,,,,,,https://coffee-review.com/gear/delonghi-dedica-duo/
-delonghi-dedica-maestro,DeLonghi Dedica Maestro,DeLonghi,machine,42,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-dedica-maestro/
-delonghi-dedica-maestro-plus,DeLonghi Dedica Maestro Plus,DeLonghi,machine,40,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-dedica-maestro-plus/
-delonghi-digital-all-in-one-combination,DeLonghi Digital All-in-One Combination,DeLonghi,machine,38,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-digital-all-in-one-combination/
-delonghi-dinamica-plus,DeLonghi Dinamica Plus,DeLonghi,machine,47,scored,1.0,Thermoblock,Electronic thermoblock control,None (internal removable brew group),19 bar vibration pump,,60 fl oz (1.8 L),1250 W (120 V US; 1450 W EU),https://coffee-review.com/gear/delonghi-dinamica-plus/
-delonghi-ec685-dedica-deluxe,DeLonghi EC685 Dedica Deluxe,DeLonghi,machine,39,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-ec685-dedica-deluxe/
-delonghi-ec885m-dedica-arte-59a0a06b57,DeLonghi EC885M Dedica Arte,DeLonghi,machine,37,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-ec885m-dedica-arte-59a0a06b57/
-delonghi-ec9335-r-la-specialista,DeLonghi EC9335.R La Specialista,DeLonghi,machine,46,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-ec9335-r-la-specialista/
-delonghi-ecp-3630,DeLonghi ECP 3630,DeLonghi,machine,48,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-ecp-3630/
-delonghi-ecp3220,DeLonghi ECP3220,DeLonghi,machine,48,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-ecp3220/
-delonghi-la-specialista-arte-ec9155mb,DeLonghi La Specialista Arte EC9155MB,DeLonghi,machine,51,scored,1.0,Thermoblock,Active electronic temperature control (3 profiles),51 mm,15 bar vibration pump,,57.5 fl oz (1.7 L) removable,1400 W (120 V),https://coffee-review.com/gear/delonghi-la-specialista-arte-ec9155mb/
-delonghi-la-specialista-arte-evo,DeLonghi La Specialista Arte Evo,DeLonghi,machine,43,scored,0.825,,,,,,,,https://coffee-review.com/gear/delonghi-la-specialista-arte-evo/
-delonghi-la-specialista-maestro,DeLonghi La Specialista Maestro,DeLonghi,machine,48,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-la-specialista-maestro/
-delonghi-la-specialista-prestigio,DeLonghi La Specialista Prestigio,DeLonghi,machine,44,scored,0.7,,,,,,,,https://coffee-review.com/gear/delonghi-la-specialista-prestigio/
-delonghi-la-specialista-touch,DeLonghi La Specialista Touch,DeLonghi,machine,43,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-la-specialista-touch/
-delonghi-magnifica-evo,DeLonghi Magnifica Evo,DeLonghi,machine,46,scored,1.0,Thermoblock,Electronic thermoblock control,None (internal removable brew group),15 bar vibration pump,,60 fl oz (1.8 L),1250 W,https://coffee-review.com/gear/delonghi-magnifica-evo/
-delonghi-magnifica-evo-ecam29043sb,DeLonghi Magnifica Evo ECAM29043SB,DeLonghi,machine,41,scored,0.95,,,,,,,,https://coffee-review.com/gear/delonghi-magnifica-evo-ecam29043sb/
-delonghi-magnifica-evo-ecam29084sb,DeLonghi Magnifica Evo ECAM29084SB,DeLonghi,machine,41,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-magnifica-evo-ecam29084sb/
-delonghi-magnifica-plus-ecam32070sb,DeLonghi Magnifica Plus ECAM32070SB,DeLonghi,machine,42,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-magnifica-plus-ecam32070sb/
-delonghi-pump-ecp-3420,DeLonghi Pump ECP 3420,DeLonghi,machine,48,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/delonghi-pump-ecp-3420/
-delonghi-rivelia,DeLonghi Rivelia,DeLonghi,machine,39,scored,0.95,,,,,,,,https://coffee-review.com/gear/delonghi-rivelia/
+delonghi-ec885m-dedica-arte-59a0a06b57,DeLonghi EC885M Dedica Arte,DeLonghi,machine,37,scored,0.95,,,,Vibration,,1.1 L,,https://coffee-review.com/gear/delonghi-ec885m-dedica-arte-59a0a06b57/
+delonghi-ec9335-r-la-specialista,DeLonghi EC9335.R La Specialista,DeLonghi,machine,46,scored,0.82,,,,Vibration,Yes,67 oz,,https://coffee-review.com/gear/delonghi-ec9335-r-la-specialista/
+delonghi-ecp-3630,DeLonghi ECP 3630,DeLonghi,machine,48,scored,0.9,,,,Vibration,,1.1 L,,https://coffee-review.com/gear/delonghi-ecp-3630/
+delonghi-ecp3220,DeLonghi ECP3220,DeLonghi,machine,48,scored,0.9,,,,Vibration,,1.1 L,,https://coffee-review.com/gear/delonghi-ecp3220/
+delonghi-eletta-explore,De'Longhi Eletta Explore,De'Longhi,machine,47,scored,1.0,Thermoblock with electronic temperature control,Electronic thermoblock control (3 temperatures),None (internal removable brew group),19 bar vibration pump,"Stainless steel conical burr, 13 settings (300 g hopper)",60.9 fl oz (1.8 L),1450 W (120 V),https://coffee-review.com/gear/delonghi-eletta-explore/
+delonghi-la-specialista-arte-ec9155mb,DeLonghi La Specialista Arte EC9155MB,DeLonghi,machine,51,scored,1.0,Thermoblock,Active electronic temperature control (3 profiles),51 mm,15 bar vibration pump,"Conical burr, 8 grind settings",57.5 fl oz (1.7 L) removable,1400 W (120 V),https://coffee-review.com/gear/delonghi-la-specialista-arte-ec9155mb/
+delonghi-la-specialista-arte-evo,DeLonghi La Specialista Arte Evo,DeLonghi,machine,43,scored,0.82,,,,,Yes,56 oz,,https://coffee-review.com/gear/delonghi-la-specialista-arte-evo/
+delonghi-la-specialista-maestro,DeLonghi La Specialista Maestro,DeLonghi,machine,48,scored,0.95,,,,Vibration,Yes,2.5 L,,https://coffee-review.com/gear/delonghi-la-specialista-maestro/
+delonghi-la-specialista-prestigio,DeLonghi La Specialista Prestigio,DeLonghi,machine,44,scored,0.7,,,,,,67 oz,,https://coffee-review.com/gear/delonghi-la-specialista-prestigio/
+delonghi-la-specialista-touch,DeLonghi La Specialista Touch,DeLonghi,machine,43,scored,0.95,,,,Vibration,Yes,57 oz,,https://coffee-review.com/gear/delonghi-la-specialista-touch/
+delonghi-magnifica-evo,DeLonghi Magnifica Evo,DeLonghi,machine,46,scored,1.0,Thermoblock,Electronic thermoblock control,None (internal removable brew group),15 bar vibration pump,"Stainless steel conical burr, 13 settings (250 g hopper)",60 fl oz (1.8 L),1250 W,https://coffee-review.com/gear/delonghi-magnifica-evo/
+delonghi-magnifica-evo-ecam29043sb,DeLonghi Magnifica Evo ECAM29043SB,DeLonghi,machine,41,scored,0.95,,,,,Yes,60 oz,,https://coffee-review.com/gear/delonghi-magnifica-evo-ecam29043sb/
+delonghi-magnifica-evo-ecam29084sb,DeLonghi Magnifica Evo ECAM29084SB,DeLonghi,machine,41,scored,0.95,,,,Vibration,Yes,1.8 L,,https://coffee-review.com/gear/delonghi-magnifica-evo-ecam29084sb/
+delonghi-magnifica-plus-ecam32070sb,DeLonghi Magnifica Plus ECAM32070SB,DeLonghi,machine,42,scored,0.95,,,,Vibration,Yes,1.9 L,,https://coffee-review.com/gear/delonghi-magnifica-plus-ecam32070sb/
+delonghi-magnifica-start,De'Longhi Magnifica Start,De'Longhi,machine,47,scored,1.0,Thermoblock with electronic temperature control,Electronic thermoblock control,None (internal removable brew group),15 bar vibration pump,"Stainless steel conical burr, 13 settings (250 g hopper)",60.9 fl oz (1.8 L),1450 W,https://coffee-review.com/gear/delonghi-magnifica-start/
+delonghi-pump-ecp-3420,DeLonghi Pump ECP 3420,DeLonghi,machine,48,scored,0.9,,,,Vibration,,1.1 L,,https://coffee-review.com/gear/delonghi-pump-ecp-3420/
+delonghi-rivelia,DeLonghi Rivelia,DeLonghi,machine,39,scored,0.95,,,,,Yes,47 oz,,https://coffee-review.com/gear/delonghi-rivelia/
 delonghi-stilosa,DeLonghi Stilosa,DeLonghi,machine,45,scored,1.0,Single boiler (stainless steel),Thermostat,51 mm,15 bar vibration pump,Separate,33.8 fl oz (1.0 L),1100 W,https://coffee-review.com/gear/delonghi-stilosa/
-doge-fenix,Doge Fenix,Doge,machine,79,scored,1.0,,,,Vibration,,,1800 W,https://coffee-review.com/gear/doge-fenix/
-dr-coffee-break-big,Dr Coffee Break Big,Dr Coffee,machine,48,scored,1.0,,,,Vibration,,,1500 W,https://coffee-review.com/gear/dr-coffee-break-big/
-dr-coffee-coffeezone,Dr Coffee CoffeeZone,Dr Coffee,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/dr-coffee-coffeezone/
-dr-coffee-f11,Dr Coffee F11,Dr Coffee,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/dr-coffee-f11/
-dr-coffee-m10,Dr coffee M10,Dr Coffee,machine,43,scored,0.95,,,,,,,,https://coffee-review.com/gear/dr-coffee-m10/
-dr-coffee-minibar,Dr Coffee Minibar,Dr Coffee,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/dr-coffee-minibar/
-dr-coffee-minibar-s,Dr Coffee Minibar S,Dr Coffee,machine,49,scored,1.0,,,,Vibration,,,3100 W,https://coffee-review.com/gear/dr-coffee-minibar-s/
-dr-coffee-m12-big-automatic,Dr.Coffee – M12 Big – Automatic Coffee Machine,Dr Coffee,machine,,commercial,0.4,,,,,,,,https://coffee-review.com/gear/dr-coffee-m12-big-automatic/
-ecm-casa-v,ECM Casa V,ECM,machine,67,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/ecm-casa-v/
+doge-fenix,Doge Fenix,Doge,machine,79,scored,1.0,,,,Vibration,,3.0 L,1800 W,https://coffee-review.com/gear/doge-fenix/
+dr-coffee-break-big,Dr Coffee Break Big,Dr Coffee,machine,48,scored,1.0,,,,Vibration,,8.0 L,1500 W,https://coffee-review.com/gear/dr-coffee-break-big/
+dr-coffee-coffeezone,Dr Coffee CoffeeZone,Dr Coffee,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/dr-coffee-coffeezone/
+dr-coffee-f11,Dr Coffee F11,Dr Coffee,machine,46,scored,0.95,,,,Vibration,,8.0 L,,https://coffee-review.com/gear/dr-coffee-f11/
+dr-coffee-m10,Dr coffee M10,Dr Coffee,machine,43,scored,0.95,,,,,,2 L,,https://coffee-review.com/gear/dr-coffee-m10/
+dr-coffee-m12-big-automatic,Dr.Coffee – M12 Big – Automatic Coffee Machine,Dr Coffee,machine,54,scored,0.4,,,,,,8 L,,https://coffee-review.com/gear/dr-coffee-m12-big-automatic/
+dr-coffee-minibar,Dr Coffee Minibar,Dr Coffee,machine,46,scored,0.95,,,,Vibration,,4.0 L,,https://coffee-review.com/gear/dr-coffee-minibar/
+dr-coffee-minibar-s,Dr Coffee Minibar S,Dr Coffee,machine,49,scored,1.0,,,,Vibration,,4.0 L,3100 W,https://coffee-review.com/gear/dr-coffee-minibar-s/
+ecm-casa-v,ECM Casa V,ECM,machine,67,scored,0.9,,,,Vibration,,101.4 fl-oz,110V-120V (US),https://coffee-review.com/gear/ecm-casa-v/
 ecm-classika-pid,ECM Classika PID,ECM,machine,72,scored,1.0,"Single boiler (0.75 L stainless steel boiler, insulated)",Digital PID controller with built-in shot timer,58 mm (angled ECM commercial portafilter),"Vibration pump (15-bar, externally adjustable OPV)",Separate,2.8 L removable reservoir,1200 W (115 V US; 1000 W 230 V EU),https://coffee-review.com/gear/ecm-classika-pid/
 ecm-elektronika-ii-profi-rotary,ECM Elektronika II Profi Rotary,ECM,machine,84,scored,0.95,,,,Rotary,,3 L,1500 W,https://coffee-review.com/gear/ecm-elektronika-ii-profi-rotary/
-ecm-elektronika-profi-due,ECM Elektronika Profi Due,ECM,machine,,commercial,0.375,,,,Rotary,,3 L,2500 W,https://coffee-review.com/gear/ecm-elektronika-profi-due/
-ecm-estetika,ECM Estetika,ECM,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/ecm-estetika/
+ecm-elektronika-profi-due,ECM Elektronika Profi Due,ECM,machine,70,scored,0.38,,,,Rotary,,3 L,2500 W,https://coffee-review.com/gear/ecm-elektronika-profi-due/
+ecm-estetika,ECM Estetika,ECM,machine,91,scored,0.9,,,,Rotary,,2.8L,,https://coffee-review.com/gear/ecm-estetika/
 ecm-mechanika-max,ECM Mechanika Max,ECM,machine,89,scored,1.0,Heat exchanger (1.9 L stainless steel boiler with Smart HX PID control),"Smart HX PID controller (Brew-Temp Priority & Steam-Priority modes, shot timer)",58 mm (angled ECM commercial portafilter),"Rotary pump (quiet commercial rotary, switchable tank or direct water line)",Separate,3.0 L removable reservoir (or direct plumb-in),1200 W (115 V US; 1400 W 230 V EU),https://coffee-review.com/gear/ecm-mechanika-max/
-ecm-mechanika-max-ii,ECM Mechanika Max II,ECM,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/ecm-mechanika-max-ii/
-ecm-mechanika-slim-pid,ECM Mechanika Slim PID,ECM,machine,74,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/ecm-mechanika-slim-pid/
-ecm-mechanika-vi-slim,ECM Mechanika VI Slim,ECM,machine,76,scored,0.95,,,,Vibration,,,1400 W,https://coffee-review.com/gear/ecm-mechanika-vi-slim/
-ecm-mechanika-vi-slim-pid,ECM Mechanika VI Slim PID,ECM,machine,77,scored,0.95,,,,Vibration,,,1500 W,https://coffee-review.com/gear/ecm-mechanika-vi-slim-pid/
+ecm-mechanika-max-ii,ECM Mechanika Max II,ECM,machine,82,scored,0.9,,,,Rotary,,3 L,,https://coffee-review.com/gear/ecm-mechanika-max-ii/
+ecm-mechanika-slim-pid,ECM Mechanika Slim PID,ECM,machine,74,scored,0.9,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/ecm-mechanika-slim-pid/
+ecm-mechanika-vi-slim,ECM Mechanika VI Slim,ECM,machine,76,scored,0.95,,,,Vibration,,2.8 L,1400 W,https://coffee-review.com/gear/ecm-mechanika-vi-slim/
+ecm-mechanika-vi-slim-pid,ECM Mechanika VI Slim PID,ECM,machine,77,scored,0.95,,,,Vibration,,2.8 L,1500 W,https://coffee-review.com/gear/ecm-mechanika-vi-slim-pid/
 ecm-puristika,ECM Puristika,ECM,machine,56,scored,1.0,"Single boiler (0.75 L stainless steel boiler, espresso-only)",Digital PID controller with built-in shot timer,58 mm (angled ECM commercial portafilter),Vibration pump with front-panel OPV pressure adjustment dial,Separate,2.0 L external glass water container,1000 W (115 V / 230 V),https://coffee-review.com/gear/ecm-puristika/
 ecm-synchronika,ECM Synchronika,ECM,machine,90,scored,1.0,,,,Rotary,,2.8 L,1600 W,https://coffee-review.com/gear/ecm-synchronika/
 ecm-synchronika-ii,ECM Synchronika II,ECM,machine,98,scored,1.0,"Dual boiler (0.75 L stainless brew, 2.0 L stainless steam, heated E61 group)","Dual PID via OLED display (brew, steam, group)",58 mm (E61 cartridge-heated commercial group),Commercial rotary pump,Separate,95 fl oz (2.8 L) removable,1600 W (115 V US),https://coffee-review.com/gear/ecm-synchronika-ii/
-ecm-technika-v-profi-pid,ECM Technika V Profi PID,ECM,machine,69,scored,0.65,,,,,,,,https://coffee-review.com/gear/ecm-technika-v-profi-pid/
-ecm-technika-v-profi-rotary-pid,ECM Technika V Profi Rotary PID,ECM,machine,84,scored,0.95,,,,Rotary,,,1400 W,https://coffee-review.com/gear/ecm-technika-v-profi-rotary-pid/
-ecm-technika-vi,ECM Technika VI,ECM,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/ecm-technika-vi/
-el-rocio-dignity-dual,El Rocio Dignity Dual,El Rocio,machine,,commercial,0.6,,,,,,,5000 W,https://coffee-review.com/gear/el-rocio-dignity-dual/
-el-rocio-manus-s,El Rocio Manus S,El Rocio,machine,73,scored,0.95,,,,Vibration,,,1500 W,https://coffee-review.com/gear/el-rocio-manus-s/
-elektra-aletta,Elektra Aletta,Elektra,machine,,commercial,0.1,,,,,,,700 W,https://coffee-review.com/gear/elektra-aletta/
-elektra-barlume,Elektra Barlume Espresso Machine,Elektra,machine,,commercial,0.125,,,,Rotary,,,,https://coffee-review.com/gear/elektra-barlume/
-elektra-belle-epoque,Elektra Belle Epoque,Elektra,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/elektra-belle-epoque/
-elektra-eklipto,Elektra Eklipto 2 Group Espresso Machine,Elektra,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/elektra-eklipto/
-elektra-evok,Elektra Evok 2 Group Espresso Machine,Elektra,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/elektra-evok/
-elektra-indie,Elektra Indie 2 Group Espresso Machine,Elektra,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/elektra-indie/
-elektra-kup,Elektra KUP,Elektra,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/elektra-kup/
-elektra-micro-casa-leva,Elektra Micro Casa Leva,Elektra,machine,56,scored,1.0,,,,,,,800 W,https://coffee-review.com/gear/elektra-micro-casa-leva/
-elektra-micro-casa-leva-s1,ELEKTRA Micro Casa Leva S1,Elektra,machine,57,scored,0.9,,,,,,,,https://coffee-review.com/gear/elektra-micro-casa-leva-s1/
-elektra-micro-casa-semi-automatica,Elektra Micro Casa Semi Automatica,Elektra,machine,68,scored,0.95,,,,Vibration,,,900 W,https://coffee-review.com/gear/elektra-micro-casa-semi-automatica/
-elektra-micro-casa-semiautomatica-sx,ELEKTRA Micro Casa Semiautomatica SX,Elektra,machine,69,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/elektra-micro-casa-semiautomatica-sx/
-elektra-mini-vertical,Elektra Mini Vertical,Elektra,machine,71,scored,0.95,,,,Vibration,,,900 W,https://coffee-review.com/gear/elektra-mini-vertical/
+ecm-technika-v-profi-pid,ECM Technika V Profi PID,ECM,machine,69,scored,0.65,,,,,,3 L,,https://coffee-review.com/gear/ecm-technika-v-profi-pid/
+ecm-technika-v-profi-rotary-pid,ECM Technika V Profi Rotary PID,ECM,machine,84,scored,0.95,,,,Rotary,,3 L,1400 W,https://coffee-review.com/gear/ecm-technika-v-profi-rotary-pid/
+ecm-technika-vi,ECM Technika VI,ECM,machine,91,scored,0.9,,,,Rotary,,3 L,,https://coffee-review.com/gear/ecm-technika-vi/
+el-rocio-dignity-dual,El Rocio Dignity Dual,El Rocio,machine,76,scored,0.6,,,,,,,5000 W,https://coffee-review.com/gear/el-rocio-dignity-dual/
+el-rocio-manus-s,El Rocio Manus S,El Rocio,machine,73,scored,0.95,,,,Vibration,,2.4 L,1500 W,https://coffee-review.com/gear/el-rocio-manus-s/
+elektra-aletta,Elektra Aletta,Elektra,machine,51,scored,0.1,,,,,,,700 W,https://coffee-review.com/gear/elektra-aletta/
+elektra-barlume,Elektra Barlume Espresso Machine,Elektra,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/elektra-barlume/
+elektra-belle-epoque,Elektra Belle Epoque,Elektra,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/elektra-belle-epoque/
+elektra-eklipto,Elektra Eklipto 2 Group Espresso Machine,Elektra,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/elektra-eklipto/
+elektra-evok,Elektra Evok 2 Group Espresso Machine,Elektra,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/elektra-evok/
+elektra-indie,Elektra Indie 2 Group Espresso Machine,Elektra,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/elektra-indie/
+elektra-kup,Elektra KUP,Elektra,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/elektra-kup/
+elektra-micro-casa-leva,Elektra Micro Casa Leva,Elektra,machine,56,scored,1.0,,,,,,1.8 L,800 W,https://coffee-review.com/gear/elektra-micro-casa-leva/
+elektra-micro-casa-leva-s1,ELEKTRA Micro Casa Leva S1,Elektra,machine,57,scored,0.9,,,,,,1.8 L,,https://coffee-review.com/gear/elektra-micro-casa-leva-s1/
+elektra-micro-casa-semi-automatica,Elektra Micro Casa Semi Automatica,Elektra,machine,68,scored,0.95,,,,Vibration,,2.0 L,900 W,https://coffee-review.com/gear/elektra-micro-casa-semi-automatica/
+elektra-micro-casa-semiautomatica-sx,ELEKTRA Micro Casa Semiautomatica SX,Elektra,machine,69,scored,0.9,,,,Vibration,,2.0 L,,https://coffee-review.com/gear/elektra-micro-casa-semiautomatica-sx/
+elektra-mini-vertical,Elektra Mini Vertical,Elektra,machine,71,scored,0.95,,,,Vibration,,2.5 L,900 W,https://coffee-review.com/gear/elektra-mini-vertical/
 elektra-mini-verve,Elektra Mini Verve,Elektra,machine,72,scored,0.75,,,,,,2 L,1000 W,https://coffee-review.com/gear/elektra-mini-verve/
-elektra-verve-1gr-mt210-1ph,Elektra Verve 1gr MT210-1PH,Elektra,machine,94,scored,0.9,,PID,,Rotary,,,,https://coffee-review.com/gear/elektra-verve-1gr-mt210-1ph/
-elektra-verve-levetta,Elektra Verve Levetta,Elektra,machine,87,scored,0.875,,,,Rotary,,5 L,1600 W,https://coffee-review.com/gear/elektra-verve-levetta/
+elektra-verve-1gr-mt210-1ph,Elektra Verve 1gr MT210-1PH,Elektra,machine,94,scored,0.9,,PID,,Rotary,,5 L,,https://coffee-review.com/gear/elektra-verve-1gr-mt210-1ph/
+elektra-verve-levetta,Elektra Verve Levetta,Elektra,machine,87,scored,0.88,,,,Rotary,,5 L,1600 W,https://coffee-review.com/gear/elektra-verve-levetta/
 elenza-nina-v2,Elenza NINA V2,Elenza,machine,80,scored,0.75,,PID,,Vibration,,,,https://coffee-review.com/gear/elenza-nina-v2/
-elenza-spectre-on-demand,ELENZA SPECTRE on demand Coffee Grinder,Elenza,grinder,,insufficient-data,0.0,,,,,,,,https://coffee-review.com/gear/elenza-spectre-on-demand/
-elenza-vittoria-multi-boiler-e61m,Elenza Vittoria Multi Boiler E61M,Elenza,machine,81,scored,0.625,,,,Rotary,,,,https://coffee-review.com/gear/elenza-vittoria-multi-boiler-e61m/
-essenza-modena,Essenza Modena,Essenza,machine,73,scored,0.725,,,,Vibration,,,1800 W,https://coffee-review.com/gear/essenza-modena/
-essenza-modena-e61m,Essenza Modena E61M,Essenza,machine,74,scored,0.625,,PID,,Vibration,,,,https://coffee-review.com/gear/essenza-modena-e61m/
-essenza-nina,Essenza Nina,Essenza,machine,72,scored,0.95,,,,Vibration,,,1200 W,https://coffee-review.com/gear/essenza-nina/
+elenza-spectre-on-demand,ELENZA SPECTRE on demand Coffee Grinder,Elenza,grinder,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/elenza-spectre-on-demand/
+elenza-vittoria-multi-boiler-e61m,Elenza Vittoria Multi Boiler E61M,Elenza,machine,81,scored,0.62,,,,Rotary,,,,https://coffee-review.com/gear/elenza-vittoria-multi-boiler-e61m/
+essenza-modena,Essenza Modena,Essenza,machine,73,scored,0.72,,,,Vibration,,,1800 W,https://coffee-review.com/gear/essenza-modena/
+essenza-modena-e61m,Essenza Modena E61M,Essenza,machine,74,scored,0.62,,PID,,Vibration,,,,https://coffee-review.com/gear/essenza-modena-e61m/
+essenza-nina,Essenza Nina,Essenza,machine,72,scored,0.95,,,,Vibration,,2.5 L,1200 W,https://coffee-review.com/gear/essenza-nina/
 eureka-atom-w65,Eureka Atom W65,Eureka,grinder,75,scored,0.85,,,,,,,,https://coffee-review.com/gear/eureka-atom-w65/
-eureka-costanza,Eureka Costanza – Red,Eureka,machine,69,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/eureka-costanza/
+eureka-costanza,Eureka Costanza – Red,Eureka,machine,69,scored,0.9,,,,Vibration,,2 L,,https://coffee-review.com/gear/eureka-costanza/
 eureka-drogheria-mcd4,Eureka Drogheria mcd4,Eureka,grinder,67,scored,0.85,,,,,,,,https://coffee-review.com/gear/eureka-drogheria-mcd4/
 eureka-mignon-libra,Eureka Mignon Libra,Eureka,grinder,72,scored,1.0,,,,,,,"310 W (1,350 RPM)",https://coffee-review.com/gear/eureka-mignon-libra/
 eureka-mignon-silenzio,Eureka Mignon Silenzio,Eureka,grinder,63,scored,1.0,,,,,,,"260 W direct-drive motor (1,350 RPM, Silent Technology)",https://coffee-review.com/gear/eureka-mignon-silenzio/
 eureka-mignon-specialita,Eureka Mignon Specialita,Eureka,grinder,68,scored,1.0,,,,,,,"310 W (1,350 RPM AC motor)",https://coffee-review.com/gear/eureka-mignon-specialita/
 eureka-mignon-zero,Eureka Mignon Zero,Eureka,grinder,69,scored,1.0,,,,,,,"310 W (1,350 RPM, Silent Technology)",https://coffee-review.com/gear/eureka-mignon-zero/
-eureka-pura-r,Eureka Pura R – Red,Eureka,machine,76,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/eureka-pura-r/
-eureka-pura,Eureka Pura – Stainless Steel,Eureka,machine,69,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/eureka-pura/
-eversys-cameo-c2m,Eversys CAMEO C’2m,Eversys,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/eversys-cameo-c2m/
-eversys-enigma-e4s-classic,Eversys Enigma E’4s/Classic,Eversys,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/eversys-enigma-e4s-classic/
-eversys-ev-legacy,Eversys EV Legacy,Eversys,machine,89,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/eversys-ev-legacy/
-eversys-shotmaster,Eversys ShotMaster,Eversys,machine,89,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/eversys-shotmaster/
-expobar-crem-one-dual-boiler,Expobar Crem One Dual Boiler,Expobar,machine,77,scored,0.725,,,,Vibration,,,2000 W,https://coffee-review.com/gear/expobar-crem-one-dual-boiler/
-expobar-crem-one-single-boiler,Expobar Crem One Single Boiler,Expobar,machine,80,scored,1.0,,,,Vibration,,,1800 W,https://coffee-review.com/gear/expobar-crem-one-single-boiler/
-expobar-ex2,Expobar EX2,Expobar,machine,75,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ex2/
-expobar-ex3,Expobar EX3,Expobar,machine,75,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ex3/
-expobar-ex3-compact,Expobar EX3 Compact,Expobar,machine,78,scored,0.825,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ex3-compact/
-expobar-megacrem,Expobar MegaCrem,Expobar,machine,68,scored,0.625,,,,Rotary,,,,https://coffee-review.com/gear/expobar-megacrem/
-expobar-megacrem-compact,Expobar MegaCrem Compact,Expobar,machine,,commercial,0.1,,,,,,,2500 W,https://coffee-review.com/gear/expobar-megacrem-compact/
-expobar-office,Expobar Office,Expobar,machine,72,scored,0.825,,,,Vibration,,2.75 L,2000 W,https://coffee-review.com/gear/expobar-office/
-expobar-office-barista-minore-tank,Expobar Office Barista Minore Tank,Expobar,machine,83,scored,0.875,,,,Vibration,,,2050 W,https://coffee-review.com/gear/expobar-office-barista-minore-tank/
+eureka-pura,Eureka Pura – Stainless Steel,Eureka,machine,69,scored,0.9,,,,Vibration,,2 L,,https://coffee-review.com/gear/eureka-pura/
+eureka-pura-r,Eureka Pura R – Red,Eureka,machine,76,scored,0.9,,,,Rotary,,2 L,,https://coffee-review.com/gear/eureka-pura-r/
+eversys-cameo-c2m,Eversys CAMEO C’2m,Eversys,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/eversys-cameo-c2m/
+eversys-enigma-e4s-classic,Eversys Enigma E’4s/Classic,Eversys,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/eversys-enigma-e4s-classic/
+eversys-ev-legacy,Eversys EV Legacy,Eversys,machine,89,scored,0.78,,,,Rotary,,,,https://coffee-review.com/gear/eversys-ev-legacy/
+eversys-shotmaster,Eversys ShotMaster,Eversys,machine,89,scored,0.78,,,,Rotary,,,,https://coffee-review.com/gear/eversys-shotmaster/
+expobar-crem-one-dual-boiler,Expobar Crem One Dual Boiler,Expobar,machine,77,scored,0.72,,,,Vibration,,,2000 W,https://coffee-review.com/gear/expobar-crem-one-dual-boiler/
+expobar-crem-one-single-boiler,Expobar Crem One Single Boiler,Expobar,machine,80,scored,1.0,,,,Vibration,,1.8 L,1800 W,https://coffee-review.com/gear/expobar-crem-one-single-boiler/
+expobar-ex2,Expobar EX2,Expobar,machine,75,scored,0.78,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ex2/
+expobar-ex3,Expobar EX3,Expobar,machine,75,scored,0.78,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ex3/
+expobar-ex3-compact,Expobar EX3 Compact,Expobar,machine,78,scored,0.82,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ex3-compact/
+expobar-megacrem,Expobar MegaCrem,Expobar,machine,68,scored,0.62,,,,Rotary,,,,https://coffee-review.com/gear/expobar-megacrem/
+expobar-megacrem-compact,Expobar MegaCrem Compact,Expobar,machine,57,scored,0.1,,,,,,,2500 W,https://coffee-review.com/gear/expobar-megacrem-compact/
+expobar-office,Expobar Office,Expobar,machine,72,scored,0.82,,,,Vibration,,2.75 L,2000 W,https://coffee-review.com/gear/expobar-office/
+expobar-office-barista-minore-tank,Expobar Office Barista Minore Tank,Expobar,machine,83,scored,0.88,,,,Vibration,,,2050 W,https://coffee-review.com/gear/expobar-office-barista-minore-tank/
 expobar-office-control-volumetric,Expobar Office Control Volumetric,Expobar,machine,70,scored,0.75,,,,,,2.75 L,2000 W,https://coffee-review.com/gear/expobar-office-control-volumetric/
 expobar-office-leva-tank-version,Expobar Office Leva Tank Version,Expobar,machine,70,scored,0.75,,,,,,2.75 L,2000 W,https://coffee-review.com/gear/expobar-office-leva-tank-version/
-expobar-office-minore,Expobar Office Minore,Expobar,machine,75,scored,0.675,,,,Vibration,,,2050 W,https://coffee-review.com/gear/expobar-office-minore/
-expobar-office-ruggero-classic-leva-tank,Expobar Office Ruggero Classic Leva Tank,Expobar,machine,79,scored,0.825,,,,Rotary,,2.9 L,2000 W,https://coffee-review.com/gear/expobar-office-ruggero-classic-leva-tank/
-expobar-ruggero-classic,Expobar Ruggero Classic,Expobar,machine,,commercial,0.225,,,,Rotary,,,3050 W,https://coffee-review.com/gear/expobar-ruggero-classic/
-expobar-ruggero-classic-v2,Expobar Ruggero Classic V2,Expobar,machine,,commercial,0.125,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ruggero-classic-v2/
-expobar-ruggero-js80,Expobar Ruggero JS80,Expobar,machine,,commercial,0.125,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ruggero-js80/
+expobar-office-minore,Expobar Office Minore,Expobar,machine,75,scored,0.68,,,,Vibration,,,2050 W,https://coffee-review.com/gear/expobar-office-minore/
+expobar-office-ruggero-classic-leva-tank,Expobar Office Ruggero Classic Leva Tank,Expobar,machine,79,scored,0.82,,,,Rotary,,2.9 L,2000 W,https://coffee-review.com/gear/expobar-office-ruggero-classic-leva-tank/
+expobar-ruggero-classic,Expobar Ruggero Classic,Expobar,machine,63,scored,0.23,,,,Rotary,,,3050 W,https://coffee-review.com/gear/expobar-ruggero-classic/
+expobar-ruggero-classic-v2,Expobar Ruggero Classic V2,Expobar,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ruggero-classic-v2/
+expobar-ruggero-js80,Expobar Ruggero JS80,Expobar,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/expobar-ruggero-js80/
 expobar-ruggero-office-minore,Expobar Ruggero Office Minore,Expobar,machine,83,scored,0.7,,,,,,,1800 W,https://coffee-review.com/gear/expobar-ruggero-office-minore/
-expobar-zircon,Expobar Zircon,Expobar,machine,,commercial,0.1,,,,,,,3050 W,https://coffee-review.com/gear/expobar-zircon/
-expobar-zircon-compact,Expobar Zircon Compact,Expobar,machine,,commercial,0.175,,,,Rotary,,,2800 W,https://coffee-review.com/gear/expobar-zircon-compact/
-faema-e61-jubilee,Faema E61 Jubilee,Faema,machine,,commercial,0.05,,,,,,,4800 W,https://coffee-review.com/gear/faema-e61-jubilee/
+expobar-zircon,Expobar Zircon,Expobar,machine,55,scored,0.1,,,,,,,3050 W,https://coffee-review.com/gear/expobar-zircon/
+expobar-zircon-compact,Expobar Zircon Compact,Expobar,machine,59,scored,0.17,,,,Rotary,,,2800 W,https://coffee-review.com/gear/expobar-zircon-compact/
+faema-e61-jubilee,Faema E61 Jubilee,Faema,machine,54,scored,0.05,,,,,,,4800 W,https://coffee-review.com/gear/faema-e61-jubilee/
 faema-e61-legend,Faema E61 Legend,Faema,machine,83,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-e61-legend/
 faema-e71-e,Faema E71 E,Faema,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-e71-e/
 faema-e91-ambassador-se,Faema E91 Ambassador SE,Faema,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-e91-ambassador-se/
 faema-e98-up-a2,Faema E98 UP A2,Faema,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-e98-up-a2/
 faema-emblema,Faema Emblema Espresso Machine,Faema,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-emblema/
-faema-faemina,Faema Faemina,Faema,machine,92,scored,1.0,,,,Rotary,,,2400 W,https://coffee-review.com/gear/faema-faemina/
-faema-faemina-classy,Faema Faemina Classy,Faema,machine,92,scored,1.0,,,,Rotary,,,2400 W,https://coffee-review.com/gear/faema-faemina-classy/
-faema-faemina-urban,Faema Faemina Urban 1 Group,Faema,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-faemina-urban/
+faema-faemina,Faema Faemina,Faema,machine,92,scored,1.0,,,,Rotary,,2.5 L,2400 W,https://coffee-review.com/gear/faema-faemina/
+faema-faemina-classy,Faema Faemina Classy,Faema,machine,92,scored,1.0,,,,Rotary,,2.5 L,2400 W,https://coffee-review.com/gear/faema-faemina-classy/
+faema-faemina-urban,Faema Faemina Urban 1 Group,Faema,machine,91,scored,0.9,,,,Rotary,,2.5 L,,https://coffee-review.com/gear/faema-faemina-urban/
 faema-president,Faema President,Faema,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-president/
 faema-prestige-a2,Faema Prestige A2,Faema,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-prestige-a2/
 faema-s39-autosteam,Faema S39 Autosteam,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-s39-autosteam/
-faema-x-compact-2l,Faema X-Compact 2L,Faema,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/faema-x-compact-2l/
+faema-x-compact-2l,Faema X-Compact 2L,Faema,machine,46,scored,0.95,,,,Vibration,,2.0 L,,https://coffee-review.com/gear/faema-x-compact-2l/
 faema-x1-granditalia,Faema X1 Granditalia,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x1-granditalia/
-faema-x15,Faema X15,Faema,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/faema-x15/
+faema-x15,Faema X15,Faema,machine,46,scored,0.95,,,,Vibration,,2.5 L,,https://coffee-review.com/gear/faema-x15/
 faema-x20,Faema X20,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x20/
 faema-x30-turbosteam-s10,Faema X30 Turbosteam S10,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x30-turbosteam-s10/
 faema-x54-granditalia-milkps,Faema X54 Granditalia MilkPS,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x54-granditalia-milkps/
 faema-x60-cp10,Faema X60 CP10,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x60-cp10/
-fellow-espresso-series-1,Fellow Espresso Series 1,Fellow,machine,77,scored,0.75,,,,Vibration,,,,https://coffee-review.com/gear/fellow-espresso-series-1/
-fellow-espresso-series-1-machine,Fellow Espresso Series 1 Machine,Fellow,machine,79,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/fellow-espresso-series-1-machine/
+fellow-espresso-series-1,Fellow Espresso Series 1,Fellow,machine,77,scored,0.75,,,,Vibration,,,110-120V,https://coffee-review.com/gear/fellow-espresso-series-1/
+fellow-espresso-series-1-machine,Fellow Espresso Series 1 Machine,Fellow,machine,79,scored,0.9,,,,Vibration,,2.0 L,,https://coffee-review.com/gear/fellow-espresso-series-1-machine/
 fellow-opus-2,Fellow Opus 2,Fellow,grinder,69,scored,1.0,,,,,,,140 W (120 V),https://coffee-review.com/gear/fellow-opus-2/
-fiamma-astrolab-multiboiler,Fiamma Astrolab Multiboiler,Fiamma,machine,,commercial,0.125,,,,Rotary,,,,https://coffee-review.com/gear/fiamma-astrolab-multiboiler/
+fiamma-astrolab-multiboiler,Fiamma Astrolab Multiboiler,Fiamma,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/fiamma-astrolab-multiboiler/
 fiamma-caravel,Fiamma Caravel,Fiamma,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/fiamma-caravel/
-fiamma-quadrant,Fiamma Quadrant,Fiamma,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/fiamma-quadrant/
-fiamma-quadrant-2-dsp,Fiamma Quadrant 2 DSP,Fiamma,machine,,commercial,0.175,,,,Rotary,,,3700 W,https://coffee-review.com/gear/fiamma-quadrant-2-dsp/
+fiamma-quadrant,Fiamma Quadrant,Fiamma,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/fiamma-quadrant/
+fiamma-quadrant-2-dsp,Fiamma Quadrant 2 DSP,Fiamma,machine,59,scored,0.17,,,,Rotary,,,3700 W,https://coffee-review.com/gear/fiamma-quadrant-2-dsp/
 fiamma-vela,Fiamma Vela,Fiamma,machine,93,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/fiamma-vela/
-flair-58-plus,Flair 58+,Flair,machine,,insufficient-data,0.45,Electric 3-tier heated brew cylinder (external kettle for brew water),3 preset preheat tiers (low / medium / high),58 mm (commercial bottomless with walnut handle),Manual direct lever (0–10+ bar with live pressure gauge),Separate,90 ml brew cylinder (filled from kettle),110–240 V (preheat controller),https://coffee-review.com/gear/flair-58-plus/
-flair-pro-3,Flair Pro 3,Flair,machine,,insufficient-data,0.25,None (external kettle boiling water + low-thermal-mass stainless cylinder),Kettle water temperature + optional silicone preheat cap,46 mm stainless steel bottomless portafilter (16–24 g capacity),Manual human-powered lever (live 6–9 bar integrated gauge),Separate (espresso-capable burr grinder required),70 ml brew cylinder (up to 56 ml espresso yield),Manual (0 W),https://coffee-review.com/gear/flair-pro-3/
-fracino-bambino,Fracino Bambino,Fracino,machine,,commercial,0.225,,,,Rotary,,,2800 W,https://coffee-review.com/gear/fracino-bambino/
-fracino-bambino-luxury,Fracino Bambino Luxury,Fracino,machine,,commercial,0.225,,,,Rotary,,,2800 W,https://coffee-review.com/gear/fracino-bambino-luxury/
-fracino-contempo-lpg-dual-fuel,Fracino Contempo LPG Dual Fuel,Fracino,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/fracino-contempo-lpg-dual-fuel/
-fracino-cybercino,Fracino Cybercino,Fracino,machine,,commercial,0.3,,,,,,,,https://coffee-review.com/gear/fracino-cybercino/
-fracino-diablo-lpg-dual-fuel,Fracino Diablo LPG Dual Fuel,Fracino,machine,,commercial,0.175,,,,Rotary,,,,https://coffee-review.com/gear/fracino-diablo-lpg-dual-fuel/
-fracino-retro-deluxe-lpg-dual-fuel,Fracino Retro Deluxe LPG Dual Fuel,Fracino,machine,,commercial,0.05,,,,,,,,https://coffee-review.com/gear/fracino-retro-deluxe-lpg-dual-fuel/
-fracino-retro-lpg-dual-fuel,Fracino Retro LPG Dual Fuel,Fracino,machine,,commercial,0.05,,,,,,,,https://coffee-review.com/gear/fracino-retro-lpg-dual-fuel/
-franke-mytico-due-automatic,Franke Mytico Due Automatic,Franke,machine,89,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/franke-mytico-due-automatic/
-franke-mytico-vario-automatic,Franke Mytico Vario Automatic,Franke,machine,89,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/franke-mytico-vario-automatic/
+flair-58-plus,Flair 58+,Flair,machine,53,scored,0.45,Electric 3-tier heated brew cylinder (external kettle for brew water),3 preset preheat tiers (low / medium / high),58 mm (commercial bottomless with walnut handle),Manual direct lever (0–10+ bar with live pressure gauge),Separate,90 ml brew cylinder (filled from kettle),110–240 V (preheat controller),https://coffee-review.com/gear/flair-58-plus/
+flair-pro-3,Flair Pro 3,Flair,machine,53,scored,0.25,None (external kettle boiling water + low-thermal-mass stainless cylinder),Kettle water temperature + optional silicone preheat cap,46 mm stainless steel bottomless portafilter (16–24 g capacity),Manual human-powered lever (live 6–9 bar integrated gauge),Separate (espresso-capable burr grinder required),70 ml brew cylinder (up to 56 ml espresso yield),Manual (0 W),https://coffee-review.com/gear/flair-pro-3/
+fracino-bambino,Fracino Bambino,Fracino,machine,61,scored,0.23,,,,Rotary,,,2800 W,https://coffee-review.com/gear/fracino-bambino/
+fracino-bambino-luxury,Fracino Bambino Luxury,Fracino,machine,61,scored,0.23,,,,Rotary,,,2800 W,https://coffee-review.com/gear/fracino-bambino-luxury/
+fracino-contempo-lpg-dual-fuel,Fracino Contempo LPG Dual Fuel,Fracino,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/fracino-contempo-lpg-dual-fuel/
+fracino-cybercino,Fracino Cybercino,Fracino,machine,51,scored,0.3,,,,,,,,https://coffee-review.com/gear/fracino-cybercino/
+fracino-diablo-lpg-dual-fuel,Fracino Diablo LPG Dual Fuel,Fracino,machine,59,scored,0.17,,,,Rotary,,,,https://coffee-review.com/gear/fracino-diablo-lpg-dual-fuel/
+fracino-retro-deluxe-lpg-dual-fuel,Fracino Retro Deluxe LPG Dual Fuel,Fracino,machine,53,scored,0.05,,,,,,,,https://coffee-review.com/gear/fracino-retro-deluxe-lpg-dual-fuel/
+fracino-retro-lpg-dual-fuel,Fracino Retro LPG Dual Fuel,Fracino,machine,53,scored,0.05,,,,,,,,https://coffee-review.com/gear/fracino-retro-lpg-dual-fuel/
+franke-mytico-due-automatic,Franke Mytico Due Automatic,Franke,machine,89,scored,0.78,,,,Rotary,,,,https://coffee-review.com/gear/franke-mytico-due-automatic/
+franke-mytico-vario-automatic,Franke Mytico Vario Automatic,Franke,machine,89,scored,0.78,,,,Rotary,,,,https://coffee-review.com/gear/franke-mytico-vario-automatic/
 futurete-piccolina,Futurete Piccolina,Futurete,machine,84,scored,0.95,,,,Rotary,,,,https://coffee-review.com/gear/futurete-piccolina/
-futurmat-ottima-2-0,Futurmat Ottima 2.0,Futurmat,machine,,commercial,0.225,,,,Rotary,,,2800 W,https://coffee-review.com/gear/futurmat-ottima-2-0/
-gaggia-accademia,Gaggia Accademia,Gaggia,machine,40,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-accademia/
-gaggia-accademia-pre-2022,Gaggia Accademia (Pre 2022),Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-accademia-pre-2022/
-gaggia-anima,Gaggia Anima,Gaggia,machine,37,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-anima/
-gaggia-anima-barista-plus,Gaggia Anima Barista Plus,Gaggia,machine,41,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-anima-barista-plus/
-gaggia-anima-prestige,Gaggia Anima Prestige,Gaggia,machine,41,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-anima-prestige/
-gaggia-besana,Gaggia Besana,Gaggia,machine,37,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-besana/
+futurmat-ottima-2-0,Futurmat Ottima 2.0,Futurmat,machine,63,scored,0.23,,,,Rotary,,,2800 W,https://coffee-review.com/gear/futurmat-ottima-2-0/
+gaggia-accademia,Gaggia Accademia,Gaggia,machine,40,scored,0.95,,,,Vibration,Yes,54 oz,,https://coffee-review.com/gear/gaggia-accademia/
+gaggia-accademia-pre-2022,Gaggia Accademia (Pre 2022),Gaggia,machine,40,scored,0.95,,,,,,1.6L,110V,https://coffee-review.com/gear/gaggia-accademia-pre-2022/
+gaggia-anima,Gaggia Anima,Gaggia,machine,37,scored,0.95,,,,Vibration,Yes,60 fl-oz,110V-120V (US),https://coffee-review.com/gear/gaggia-anima/
+gaggia-anima-barista-plus,Gaggia Anima Barista Plus,Gaggia,machine,41,scored,0.95,,,,,,60 oz,,https://coffee-review.com/gear/gaggia-anima-barista-plus/
+gaggia-anima-prestige,Gaggia Anima Prestige,Gaggia,machine,41,scored,0.95,,,,,,60 oz,,https://coffee-review.com/gear/gaggia-anima-prestige/
+gaggia-besana,Gaggia Besana,Gaggia,machine,37,scored,0.95,,,,,,1 L,,https://coffee-review.com/gear/gaggia-besana/
 gaggia-brera,Gaggia Brera,Gaggia,machine,49,scored,0.95,Rapid-steam stainless steel boiler (single boiler),Automatic thermostat control,None (removable internal Gaggia brewing group),15-bar vibration pump,Built-in 5-step ceramic flat burr grinder (plus bypass doser),40.6 fl oz (1.2 L) front-sliding reservoir,1250 W,https://coffee-review.com/gear/gaggia-brera/
-gaggia-brera-cappuccino,Gaggia Brera Cappuccino,Gaggia,machine,38,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-brera-cappuccino/
-gaggia-cadorna-barista-plus,Gaggia Cadorna Barista Plus,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-cadorna-barista-plus/
-gaggia-cadorna-milk,Gaggia Cadorna Milk,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-cadorna-milk/
-gaggia-cadorna-prestige,Gaggia Cadorna Prestige,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-cadorna-prestige/
-gaggia-cadorna-style,Gaggia Cadorna Style,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-cadorna-style/
-gaggia-carezza-de-luxe,Gaggia Carezza De LUXE,Gaggia,machine,52,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-carezza-de-luxe/
-gaggia-classic-gt,Gaggia Classic GT,Gaggia,machine,79,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-classic-gt/
+gaggia-brera-cappuccino,Gaggia Brera Cappuccino,Gaggia,machine,38,scored,0.95,,,,,,40 oz,,https://coffee-review.com/gear/gaggia-brera-cappuccino/
+gaggia-cadorna-barista-plus,Gaggia Cadorna Barista Plus,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-cadorna-barista-plus/
+gaggia-cadorna-milk,Gaggia Cadorna Milk,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-cadorna-milk/
+gaggia-cadorna-prestige,Gaggia Cadorna Prestige,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-cadorna-prestige/
+gaggia-cadorna-style,Gaggia Cadorna Style,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-cadorna-style/
+gaggia-carezza-de-luxe,Gaggia Carezza De LUXE,Gaggia,machine,52,scored,0.9,,,,Vibration,,47 oz,,https://coffee-review.com/gear/gaggia-carezza-de-luxe/
+gaggia-classic-gt,Gaggia Classic GT,Gaggia,machine,79,scored,0.9,,,,Vibration,,67.6 oz,,https://coffee-review.com/gear/gaggia-classic-gt/
 gaggia-classic-prestige,Gaggia Classic Prestige,Gaggia,machine,59,scored,0.75,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-classic-prestige/
-gaggia-classic-pro,Gaggia Classic Pro,Gaggia,machine,62,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-classic-pro/
-gaggia-classic-pro-2019,Gaggia Classic Pro 2019,Gaggia,machine,62,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-classic-pro-2019/
+gaggia-classic-pro,Gaggia Classic Pro,Gaggia,machine,62,scored,0.9,,,,Vibration,,72 oz,,https://coffee-review.com/gear/gaggia-classic-pro/
+gaggia-classic-pro-2019,Gaggia Classic Pro 2019,Gaggia,machine,62,scored,0.9,,,,Vibration,,72 oz,,https://coffee-review.com/gear/gaggia-classic-pro-2019/
 gaggia-classic-pro-e24,Gaggia Classic Pro E24,Gaggia,machine,60,scored,1.0,Single boiler (lead-free brass),Thermostat,58 mm,15 bar vibration pump,Separate,71 fl oz (2.1 L),1350 W (120 V),https://coffee-review.com/gear/gaggia-classic-pro-e24/
-gaggia-classic-up,Gaggia Classic Up,Gaggia,machine,61,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-classic-up/
-gaggia-espresso-evolution,Gaggia Espresso Evolution,Gaggia,machine,50,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-espresso-evolution/
-gaggia-magenta-milk,Gaggia Magenta Milk,Gaggia,machine,52,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-magenta-milk/
-gaggia-magenta-plus,Gaggia Magenta Plus,Gaggia,machine,41,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-magenta-plus/
+gaggia-classic-up,Gaggia Classic Up,Gaggia,machine,61,scored,0.9,,,,Vibration,,2.1 L,,https://coffee-review.com/gear/gaggia-classic-up/
+gaggia-espresso-evolution,Gaggia Espresso Evolution,Gaggia,machine,50,scored,0.9,,,,Vibration,,40 oz,,https://coffee-review.com/gear/gaggia-espresso-evolution/
+gaggia-magenta-milk,Gaggia Magenta Milk,Gaggia,machine,52,scored,0.9,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/gaggia-magenta-milk/
+gaggia-magenta-plus,Gaggia Magenta Plus,Gaggia,machine,41,scored,0.95,,,,,,1.8 L,,https://coffee-review.com/gear/gaggia-magenta-plus/
 gaggia-magenta-prestige,Gaggia Magenta Prestige,Gaggia,machine,44,scored,1.0,Quick-Heat stainless steel thermoblock,3-level programmable brew temperature,None (removable internal Gaggia brewing group),15-bar vibration pump,Built-in 5-step 100% ceramic flat burr grinder (plus bypass doser),60.9 fl oz (1.8 L),1400 W (120 V US; up to 1900 W EU),https://coffee-review.com/gear/gaggia-magenta-prestige/
-gaggia-naviglio-milk,Gaggia Naviglio Milk,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-naviglio-milk/
-gaggia-velasca,Gaggia Velasca,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-velasca/
-gaggia-velasca-prestige,Gaggia Velasca Prestige,Gaggia,machine,40,scored,0.95,,,,,,,,https://coffee-review.com/gear/gaggia-velasca-prestige/
-gemilai-crm3145,GEMILAI CRM3145 – Coffee Machine,Gemilai,machine,82,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/gemilai-crm3145/
+gaggia-naviglio-milk,Gaggia Naviglio Milk,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-naviglio-milk/
+gaggia-velasca,Gaggia Velasca,Gaggia,machine,40,scored,0.95,,,,,,54 oz,,https://coffee-review.com/gear/gaggia-velasca/
+gaggia-velasca-prestige,Gaggia Velasca Prestige,Gaggia,machine,40,scored,0.95,,,,,,54 oz,,https://coffee-review.com/gear/gaggia-velasca-prestige/
+gemilai-crm3145,GEMILAI CRM3145 – Coffee Machine,Gemilai,machine,82,scored,0.9,,,,Vibration,,2.5 L,,https://coffee-review.com/gear/gemilai-crm3145/
 grimac-royal-falcon-la-valentina,Grimac Royal Falcon la Valentina,Grimac Royal Falcon,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/grimac-royal-falcon-la-valentina/
-illy-e-s-e-pod-coffee,Illy E.S.E. Pod Coffee,Illy,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/illy-e-s-e-pod-coffee/
-illy-x1-anniversary-1935-espresso,Illy X1 Anniversary 1935 Espresso,Illy,machine,34,scored,0.8,,,,No Pump,,,,https://coffee-review.com/gear/illy-x1-anniversary-1935-espresso/
-illy-x1-anniversary-e-s-e-pod-ground-coffee,Illy X1 Anniversary E.S.E. Pod & Ground Coffee,Illy,machine,34,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/illy-x1-anniversary-e-s-e-pod-ground-coffee/
-illy-x1-iperespresso,Illy X1 iperEspresso,Illy,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/illy-x1-iperespresso/
-illy-x1-iperespresso-anniversary-1935,Illy X1 iperEspresso Anniversary 1935,Illy,machine,29,scored,0.95,,,,,,,,https://coffee-review.com/gear/illy-x1-iperespresso-anniversary-1935/
-illy-x7-1-iperespresso,Illy X7.1 iperEspresso,Illy,machine,29,scored,0.95,,,,,,,,https://coffee-review.com/gear/illy-x7-1-iperespresso/
-illy-y3-2-iperespresso-espresso-coffee,Illy Y3.2 iperEspresso Espresso & Coffee,Illy,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/illy-y3-2-iperespresso-espresso-coffee/
-illy-y5-iperespresso-espresso-coffee,Illy Y5 iperEspresso Espresso & Coffee,Illy,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/illy-y5-iperespresso-espresso-coffee/
-illy-y5-iperespresso-milk-espresso-coffee,"Illy Y5 iperEspresso Milk, Espresso & Coffee",Illy,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/illy-y5-iperespresso-milk-espresso-coffee/
-isomac-pro-6-1,Isomac Pro 6.1,Isomac,machine,86,scored,0.95,,,,Rotary,,,1800 W,https://coffee-review.com/gear/isomac-pro-6-1/
-isomac-pro-dual-boiler,Isomac Pro Dual Boiler,Isomac,machine,95,scored,0.95,,,,Rotary,,,1800 W,https://coffee-review.com/gear/isomac-pro-dual-boiler/
-isomac-tea-due,Isomac Tea Due,Isomac,machine,77,scored,1.0,,,,Vibration,,,1400 W,https://coffee-review.com/gear/isomac-tea-due/
+illy-e-s-e-pod-coffee,Illy E.S.E. Pod Coffee,Illy,machine,29,scored,0.95,,,,Vibration,,1.0 L,,https://coffee-review.com/gear/illy-e-s-e-pod-coffee/
+illy-x1-anniversary-1935-espresso,Illy X1 Anniversary 1935 Espresso,Illy,machine,34,scored,0.8,,,,No Pump,,,110V-120V (US),https://coffee-review.com/gear/illy-x1-anniversary-1935-espresso/
+illy-x1-anniversary-e-s-e-pod-ground-coffee,Illy X1 Anniversary E.S.E. Pod & Ground Coffee,Illy,machine,34,scored,0.82,,,,Vibration,,1.0 L,,https://coffee-review.com/gear/illy-x1-anniversary-e-s-e-pod-ground-coffee/
+illy-x1-iperespresso,Illy X1 iperEspresso,Illy,machine,29,scored,0.95,,,,Vibration,,1.0 L,,https://coffee-review.com/gear/illy-x1-iperespresso/
+illy-x1-iperespresso-anniversary-1935,Illy X1 iperEspresso Anniversary 1935,Illy,machine,29,scored,0.95,,,,,,1.0 L,,https://coffee-review.com/gear/illy-x1-iperespresso-anniversary-1935/
+illy-x7-1-iperespresso,Illy X7.1 iperEspresso,Illy,machine,29,scored,0.95,,,,,,1.0 L,,https://coffee-review.com/gear/illy-x7-1-iperespresso/
+illy-y3-2-iperespresso-espresso-coffee,Illy Y3.2 iperEspresso Espresso & Coffee,Illy,machine,29,scored,0.95,,,,Vibration,,0.75 L,,https://coffee-review.com/gear/illy-y3-2-iperespresso-espresso-coffee/
+illy-y5-iperespresso-espresso-coffee,Illy Y5 iperEspresso Espresso & Coffee,Illy,machine,29,scored,0.95,,,,Vibration,,0.9 L,,https://coffee-review.com/gear/illy-y5-iperespresso-espresso-coffee/
+illy-y5-iperespresso-milk-espresso-coffee,"Illy Y5 iperEspresso Milk, Espresso & Coffee",Illy,machine,29,scored,0.95,,,,Vibration,,0.9 L,,https://coffee-review.com/gear/illy-y5-iperespresso-milk-espresso-coffee/
+isomac-pro-6-1,Isomac Pro 6.1,Isomac,machine,86,scored,0.95,,,,Rotary,,2.9 L,1800 W,https://coffee-review.com/gear/isomac-pro-6-1/
+isomac-pro-dual-boiler,Isomac Pro Dual Boiler,Isomac,machine,95,scored,0.95,,,,Rotary,,2.9 L,1800 W,https://coffee-review.com/gear/isomac-pro-dual-boiler/
+isomac-tea-due,Isomac Tea Due,Isomac,machine,77,scored,1.0,,,,Vibration,,3 L,1400 W,https://coffee-review.com/gear/isomac-tea-due/
 isomac-zaffiro-due,Isomac Zaffiro Due,Isomac,machine,68,scored,1.0,,,,Vibration,,3 L,1400 W,https://coffee-review.com/gear/isomac-zaffiro-due/
-izzo-alex-duetto-iv-plus,Izzo Alex Duetto IV Plus,Izzo,machine,81,scored,0.825,,,,Rotary,,,1200 / 800 W,https://coffee-review.com/gear/izzo-alex-duetto-iv-plus/
+izzo-alex-duetto-iv-plus,Izzo Alex Duetto IV Plus,Izzo,machine,81,scored,0.82,,,,Rotary,,2.3 L,1200 / 800 W,https://coffee-review.com/gear/izzo-alex-duetto-iv-plus/
 izzo-alex-leva,Izzo Alex Leva,Izzo,machine,74,scored,0.75,,,,,,,1750 W,https://coffee-review.com/gear/izzo-alex-leva/
-izzo-alex-pid-plus,Izzo Alex PID Plus,Izzo,machine,78,scored,0.825,,,,Rotary,,3 L,15701 W,https://coffee-review.com/gear/izzo-alex-pid-plus/
-izzo-valchiria-leva-pid,Izzo Valchiria Leva PID,Izzo,machine,,commercial,0.05,,,,,,,3400 W,https://coffee-review.com/gear/izzo-valchiria-leva-pid/
+izzo-alex-pid-plus,Izzo Alex PID Plus,Izzo,machine,78,scored,0.82,,,,Rotary,,3 L,15701 W,https://coffee-review.com/gear/izzo-alex-pid-plus/
+izzo-valchiria-leva-pid,Izzo Valchiria Leva PID,Izzo,machine,53,scored,0.05,,,,,,,3400 W,https://coffee-review.com/gear/izzo-valchiria-leva-pid/
 izzo-valexia-spring-leva,Izzo Valexia Spring Leva,Izzo,machine,74,scored,0.75,,,,,,,1750 W,https://coffee-review.com/gear/izzo-valexia-spring-leva/
-izzo-vivi-duetto-dual-boiler,Izzo Vivi Duetto Dual Boiler,Izzo,machine,74,scored,0.675,,,,Vibration,,,,https://coffee-review.com/gear/izzo-vivi-duetto-dual-boiler/
-izzo-vivi-flat,Izzo Vivi Flat,Izzo,machine,66,scored,0.825,,,,Vibration,,2 L,1570 W,https://coffee-review.com/gear/izzo-vivi-flat/
-izzo-vivi-pid,Izzo Vivi PID,Izzo,machine,71,scored,0.825,,,,Vibration,,,1400 W,https://coffee-review.com/gear/izzo-vivi-pid/
-jettino-jl30b,Jettino JL30B,Jettino,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/jettino-jl30b/
-jura-c3,JURA C3,JURA,machine,40,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/jura-c3/
-jura-c9,JURA C9,JURA,machine,41,scored,0.8,,,,Vibration,,,,https://coffee-review.com/gear/jura-c9/
-jura-e10,JURA E10,JURA,machine,42,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/jura-e10/
-jura-e4,JURA E4,JURA,machine,42,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-e4/
-jura-e6,JURA E6,JURA,machine,41,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-e6/
-jura-e8,Jura E8,Jura,machine,48,scored,1.0,Thermoblock with electronic temperature control,Electronic thermoblock control (3 brew temperatures),None (sealed self-cleaning brew unit),15 bar vibration pump with P.E.P. pulse extraction,,64 fl oz (1.9 L),1450 W (120 V US; 1450 W 230 V EU),https://coffee-review.com/gear/jura-e8/
-jura-e8-gen-4,JURA E8 - Gen 4,JURA,machine,42,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-e8-gen-4/
-jura-ena-4,JURA ENA 4,JURA,machine,37,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-ena-4/
-jura-ena-8,JURA ENA 8,JURA,machine,37,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-ena-8/
+izzo-vivi-duetto-dual-boiler,Izzo Vivi Duetto Dual Boiler,Izzo,machine,74,scored,0.68,,,,Vibration,,,,https://coffee-review.com/gear/izzo-vivi-duetto-dual-boiler/
+izzo-vivi-flat,Izzo Vivi Flat,Izzo,machine,66,scored,0.82,,,,Vibration,,2 L,1570 W,https://coffee-review.com/gear/izzo-vivi-flat/
+izzo-vivi-pid,Izzo Vivi PID,Izzo,machine,71,scored,0.82,,,,Vibration,,3 L,1400 W,https://coffee-review.com/gear/izzo-vivi-pid/
+jura-c3,JURA C3,JURA,machine,40,scored,0.95,,,,Vibration,Yes,54oz,120V,https://coffee-review.com/gear/jura-c3/
+jura-c9,JURA C9,JURA,machine,41,scored,0.8,,,,Vibration,Yes,,120V,https://coffee-review.com/gear/jura-c9/
+jura-e10,JURA E10,JURA,machine,42,scored,0.95,,,,Vibration,,64 oz,120 V,https://coffee-review.com/gear/jura-e10/
+jura-e4,JURA E4,JURA,machine,42,scored,0.95,,,,,,1.9 L,,https://coffee-review.com/gear/jura-e4/
+jura-e6,JURA E6,JURA,machine,41,scored,0.95,,,,,,1.8 L,,https://coffee-review.com/gear/jura-e6/
+jura-e8,Jura E8,Jura,machine,48,scored,1.0,Thermoblock with electronic temperature control,Electronic thermoblock control (3 brew temperatures),None (sealed self-cleaning brew unit),15 bar vibration pump with P.E.P. pulse extraction,P.A.G.2 steel conical burr grinder (280 g aroma-seal hopper),64 fl oz (1.9 L),1450 W (120 V US; 1450 W 230 V EU),https://coffee-review.com/gear/jura-e8/
+jura-e8-gen-4,JURA E8 - Gen 4,JURA,machine,42,scored,0.95,,,,,,64 oz,,https://coffee-review.com/gear/jura-e8-gen-4/
+jura-ena-4,JURA ENA 4,JURA,machine,37,scored,0.95,,,,,,37 oz,,https://coffee-review.com/gear/jura-ena-4/
+jura-ena-8,JURA ENA 8,JURA,machine,37,scored,0.95,,,,,Yes,1.1 L,,https://coffee-review.com/gear/jura-ena-8/
 jura-giga-10,JURA GIGA 10,JURA,machine,41,scored,0.8,,,,,,,,https://coffee-review.com/gear/jura-giga-10/
-jura-giga-w10-diamond,Jura Giga W10 – Diamond Silver,Jura,machine,48,scored,0.7,,,,,,,,https://coffee-review.com/gear/jura-giga-w10-diamond/
-jura-giga-x3-gen-ii-pro-aluminium,Jura Giga X3 Gen II Pro – Aluminium,Jura,machine,50,scored,0.7,,,,,,,,https://coffee-review.com/gear/jura-giga-x3-gen-ii-pro-aluminium/
+jura-giga-w10-diamond,Jura Giga W10 – Diamond Silver,Jura,machine,48,scored,0.7,,,,,,2.6 L,,https://coffee-review.com/gear/jura-giga-w10-diamond/
+jura-giga-x3-gen-ii-pro-aluminium,Jura Giga X3 Gen II Pro – Aluminium,Jura,machine,50,scored,0.7,,,,,,5 L,,https://coffee-review.com/gear/jura-giga-x3-gen-ii-pro-aluminium/
 jura-giga-x8-professional,JURA GIGA X8 Professional,JURA,machine,41,scored,0.8,,,,,,,,https://coffee-review.com/gear/jura-giga-x8-professional/
 jura-giga-x8-speed,Jura GIGA X8 Speed,Jura,machine,41,scored,0.8,,,,,,,,https://coffee-review.com/gear/jura-giga-x8-speed/
-jura-giga-x9-pro,Jura GIGA X9 Pro,Jura,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/jura-giga-x9-pro/
-jura-j10-twin,JURA J10 Twin,JURA,machine,42,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-j10-twin/
-jura-j8-twin,JURA J8 Twin,JURA,machine,42,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-j8-twin/
-jura-jx6-dark-inox,Jura JX6 Dark Inox,Jura,machine,50,scored,0.7,,,,,,,,https://coffee-review.com/gear/jura-jx6-dark-inox/
-jura-s8,JURA S8,JURA,machine,42,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-s8/
-jura-w4-dark-inox,Jura W4 Dark Inox,Jura,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-w4-dark-inox/
-jura-w8-dark-inox,Jura W8 Dark Inox,Jura,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-w8-dark-inox/
-jura-w8-professional,JURA W8 Professional,JURA,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-w8-professional/
-jura-we6,JURA WE6,Jura,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-we6/
-jura-we8,Jura WE8,Jura,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-we8/
-jura-x10,JURA X10,JURA,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-x10/
-jura-x10-dark-inox,Jura X10 Dark Inox,Jura,machine,46,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-x10-dark-inox/
-jura-x4-dark-inox,Jura X4 Dark Inox,Jura,machine,50,scored,0.7,,,,,,,,https://coffee-review.com/gear/jura-x4-dark-inox/
-jura-xj9-executive,Jura XJ9 Executive,Jura,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/jura-xj9-executive/
+jura-giga-x9-pro,Jura GIGA X9 Pro,Jura,machine,46,scored,0.95,,,,Vibration,,5.0 L,,https://coffee-review.com/gear/jura-giga-x9-pro/
+jura-j10-twin,JURA J10 Twin,JURA,machine,42,scored,0.95,,,,,,64 oz,,https://coffee-review.com/gear/jura-j10-twin/
+jura-j8-twin,JURA J8 Twin,JURA,machine,42,scored,0.95,,,,,,64 oz,,https://coffee-review.com/gear/jura-j8-twin/
+jura-jx6-dark-inox,Jura JX6 Dark Inox,Jura,machine,50,scored,0.7,,,,,,5 L,,https://coffee-review.com/gear/jura-jx6-dark-inox/
+jura-s8,JURA S8,JURA,machine,42,scored,0.95,,,,,,63.6 fl oz,,https://coffee-review.com/gear/jura-s8/
+jura-w4-dark-inox,Jura W4 Dark Inox,Jura,machine,46,scored,0.95,,,,,,3 L,,https://coffee-review.com/gear/jura-w4-dark-inox/
+jura-w8-dark-inox,Jura W8 Dark Inox,Jura,machine,46,scored,0.95,,,,,,3 L,,https://coffee-review.com/gear/jura-w8-dark-inox/
+jura-w8-professional,JURA W8 Professional,JURA,machine,46,scored,0.95,,,,,,3 L,,https://coffee-review.com/gear/jura-w8-professional/
+jura-we6,JURA WE6,Jura,machine,46,scored,0.95,,,,,,3 L,,https://coffee-review.com/gear/jura-we6/
+jura-we8,Jura WE8,Jura,machine,46,scored,0.95,,,,,,3 L,,https://coffee-review.com/gear/jura-we8/
+jura-x10,JURA X10,JURA,machine,46,scored,0.95,,,,,,169 oz,,https://coffee-review.com/gear/jura-x10/
+jura-x10-dark-inox,Jura X10 Dark Inox,Jura,machine,46,scored,0.95,,,,,,5 L,,https://coffee-review.com/gear/jura-x10-dark-inox/
+jura-x4-dark-inox,Jura X4 Dark Inox,Jura,machine,50,scored,0.7,,,,,,5 L,,https://coffee-review.com/gear/jura-x4-dark-inox/
+jura-xj9-executive,Jura XJ9 Executive,Jura,machine,46,scored,0.95,,,,Vibration,,4.0 L,,https://coffee-review.com/gear/jura-xj9-executive/
 jura-z10,Jura Z10,Jura,machine,45,scored,1.0,Thermoblock with Cold Extraction Process & P.E.P. pulsing,3-level programmable brew temperature + true cold extraction,None (sealed internal Swiss 5–16 g variable brewing unit),15-bar high-performance pump,Built-in Product Recognising Grinder (electronic automatic grind adjustment),81.2 fl oz (2.4 L) illuminated side reservoir,1450 W,https://coffee-review.com/gear/jura-z10/
-jura-z10-gen-1,JURA Z10 - Gen 1,JURA,machine,45,scored,0.95,,,,,,,,https://coffee-review.com/gear/jura-z10-gen-1/
-jura-z10-gen-2,JURA Z10 Gen 2,JURA,machine,45,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/jura-z10-gen-2/
-kees-van-der-westen-mirage-duette,Kees Van Der Westen Mirage Duette,Kees Van Der Westen,machine,,commercial,0.1,,,,,,,3680 W,https://coffee-review.com/gear/kees-van-der-westen-mirage-duette/
+jura-z10-gen-1,JURA Z10 - Gen 1,JURA,machine,45,scored,0.95,,,,,,2.4 L,,https://coffee-review.com/gear/jura-z10-gen-1/
+jura-z10-gen-2,JURA Z10 Gen 2,JURA,machine,45,scored,0.95,,,,Vibration,,2.4 L,,https://coffee-review.com/gear/jura-z10-gen-2/
+kees-van-der-westen-mirage-duette,Kees Van Der Westen Mirage Duette,Kees Van Der Westen,machine,55,scored,0.1,,,,,,,3680 W,https://coffee-review.com/gear/kees-van-der-westen-mirage-duette/
 kingrinder-k6,KINGrinder K6,KINGrinder,grinder,61,scored,0.85,,,,,,,Manual hand crank (zero electricity),https://coffee-review.com/gear/kingrinder-k6/
-la-marzocco-linea-micra,La Marzocco Linea Micra,La,machine,96,scored,1.0,"Dual boiler (0.25 L stainless brew + integrated group, 1.6 L stainless steam)",Dual PID via La Marzocco Home App and onboard controls,58 mm (convertible spouted / bottomless portafilter),Commercial rotary pump,Separate,67.6 fl oz (2.0 L) removable,1620 W (115 V US),https://coffee-review.com/gear/la-marzocco-linea-micra/
-la-marzocco-linea-mini-r,La Marzocco Linea Mini R,La,machine,98,scored,1.0,Dual boiler (0.17 L integrated brew boiler + 3.0 L insulated steam boiler),App & front-wheel PID controller + integrated front digital shot timer,58 mm La Marzocco commercial stainless (convertible spouted/bottomless),"Rotary pump (quiet commercial rotary, external pressure adjust)",Separate,2.5 L removable reservoir,1620 W (120 V US / 230 V EU),https://coffee-review.com/gear/la-marzocco-linea-mini-r/
 la-cimbali-elective,La Cimbali Elective Espresso Grinder,La Cimbali,grinder,71,scored,0.85,,,,,,,,https://coffee-review.com/gear/la-cimbali-elective/
 la-cimbali-g50-grinder-doser,La Cimbali G50 Grinder Doser,La Cimbali,grinder,71,scored,0.85,,,,,,,,https://coffee-review.com/gear/la-cimbali-g50-grinder-doser/
-la-cimbali-m100-attiva,La Cimbali M100 Attiva,La Cimbali,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m100-attiva/
-la-cimbali-m200,La Cimbali M200 Espresso Machine,La Cimbali,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m200/
-la-cimbali-m200-gti,La Cimbali M200 GTI,La Cimbali,machine,,commercial,0.1,,,,,,,6200 W,https://coffee-review.com/gear/la-cimbali-m200-gti/
-la-cimbali-m26-be,La Cimbali M26 BE,La Cimbali,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m26-be/
-la-cimbali-m40-commercial,La Cimbali M40 Commercial Espresso Machine,La Cimbali,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m40-commercial/
-la-cimbali-s-lite-cp13-super-automatic,La Cimbali S-Lite CP13 Super Automatic Espresso Machine,La Cimbali,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/la-cimbali-s-lite-cp13-super-automatic/
+la-cimbali-m100-attiva,La Cimbali M100 Attiva,La Cimbali,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m100-attiva/
+la-cimbali-m200,La Cimbali M200 Espresso Machine,La Cimbali,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m200/
+la-cimbali-m200-gti,La Cimbali M200 GTI,La Cimbali,machine,51,scored,0.1,,,,,,,6200 W,https://coffee-review.com/gear/la-cimbali-m200-gti/
+la-cimbali-m26-be,La Cimbali M26 BE,La Cimbali,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m26-be/
+la-cimbali-m40-commercial,La Cimbali M40 Commercial Espresso Machine,La Cimbali,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-cimbali-m40-commercial/
+la-cimbali-s-lite-cp13-super-automatic,La Cimbali S-Lite CP13 Super Automatic Espresso Machine,La Cimbali,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/la-cimbali-s-lite-cp13-super-automatic/
 la-cimbali-s15,La Cimbali S15,La Cimbali,machine,46,scored,0.95,,,,Rotary,,,,https://coffee-review.com/gear/la-cimbali-s15/
-la-cimbali-s20,La Cimbali S20,La Cimbali,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/la-cimbali-s20/
+la-cimbali-s20,La Cimbali S20,La Cimbali,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/la-cimbali-s20/
 la-cimbali-s30,La Cimbali S30,La Cimbali,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-cimbali-s30/
 la-cimbali-s60,La Cimbali S60,La Cimbali,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-cimbali-s60/
 la-marzocco-fb70-automatic,La Marzocco FB70 Automatic,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-fb70-automatic/
 la-marzocco-fb80-automatic,La Marzocco FB80 – Automatic,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-fb80-automatic/
-la-marzocco-gb5,La Marzocco GB5,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-gb5/
+la-marzocco-gb5,La Marzocco GB5,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-gb5/
 la-marzocco-gb5-av,La Marzocco GB5 AV,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-gb5-av/
-la-marzocco-gb5-s-abr,La Marzocco GB5 S ABR,La Marzocco,machine,,commercial,0.125,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-gb5-s-abr/
-la-marzocco-gb5-x,La Marzocco GB5 X,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-gb5-x/
-la-marzocco-gb5-x-abr,La Marzocco GB5 X ABR,La Marzocco,machine,,commercial,0.125,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-gb5-x-abr/
-la-marzocco-gs-3-automatic,La Marzocco GS/3 Automatic,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-gs-3-automatic/
-la-marzocco-gs3,La Marzocco GS3,La Marzocco,machine,79,scored,0.65,,,,,,,,https://coffee-review.com/gear/la-marzocco-gs3/
-la-marzocco-gs3-av,La Marzocco GS3 AV,La Marzocco,machine,96,scored,1.0,,,,Rotary,,,2120 W,https://coffee-review.com/gear/la-marzocco-gs3-av/
-la-marzocco-gs3-mp,La Marzocco GS3 MP,La Marzocco,machine,96,scored,1.0,,,,Rotary,,,2120 W,https://coffee-review.com/gear/la-marzocco-gs3-mp/
-la-marzocco-kb90,La Marzocco KB90,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-kb90/
-la-marzocco-kb90-abr,La Marzocco KB90 ABR,La Marzocco,machine,,commercial,0.1,,,,,,,5400 W,https://coffee-review.com/gear/la-marzocco-kb90-abr/
+la-marzocco-gb5-s-abr,La Marzocco GB5 S ABR,La Marzocco,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-gb5-s-abr/
+la-marzocco-gb5-x,La Marzocco GB5 X,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-gb5-x/
+la-marzocco-gb5-x-abr,La Marzocco GB5 X ABR,La Marzocco,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-gb5-x-abr/
+la-marzocco-gs-3-automatic,La Marzocco GS/3 Automatic,La Marzocco,machine,91,scored,0.9,,,,Rotary,,3.5 L,,https://coffee-review.com/gear/la-marzocco-gs-3-automatic/
+la-marzocco-gs3,La Marzocco GS3,La Marzocco,machine,79,scored,0.65,,,,,,118 fl-oz,110V-120V (US),https://coffee-review.com/gear/la-marzocco-gs3/
+la-marzocco-gs3-av,La Marzocco GS3 AV,La Marzocco,machine,96,scored,1.0,,,,Rotary,,3.5 L,2120 W,https://coffee-review.com/gear/la-marzocco-gs3-av/
+la-marzocco-gs3-mp,La Marzocco GS3 MP,La Marzocco,machine,96,scored,1.0,,,,Rotary,,3.5 L,2120 W,https://coffee-review.com/gear/la-marzocco-gs3-mp/
+la-marzocco-kb90,La Marzocco KB90,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-kb90/
+la-marzocco-kb90-abr,La Marzocco KB90 ABR,La Marzocco,machine,55,scored,0.1,,,,,,,5400 W,https://coffee-review.com/gear/la-marzocco-kb90-abr/
 la-marzocco-leva-s2,La Marzocco Leva S2,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-leva-s2/
 la-marzocco-leva-x,La Marzocco Leva X,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-leva-x/
 la-marzocco-leva-x2,La Marzocco Leva X2,La Marzocco,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-leva-x2/
-la-marzocco-linea,La Marzocco Linea,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea/
-la-marzocco-linea-classic-s,La Marzocco Linea Classic S,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-classic-s/
-la-marzocco-linea-pb,La Marzocco Linea PB,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-pb/
-la-marzocco-linea-pb-abr,La Marzocco Linea PB ABR,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-pb-abr/
-la-marzocco-linea-pb-x,La Marzocco Linea PB X,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-pb-x/
-la-marzocco-linea-pb-x-abr,La Marzocco Linea PB X ABR,La Marzocco,machine,,commercial,0.1,,,,,,,5670 W,https://coffee-review.com/gear/la-marzocco-linea-pb-x-abr/
+la-marzocco-linea,La Marzocco Linea,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea/
+la-marzocco-linea-classic-s,La Marzocco Linea Classic S,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-classic-s/
+la-marzocco-linea-micra,La Marzocco Linea Micra,La,machine,96,scored,1.0,"Dual boiler (0.25 L stainless brew + integrated group, 1.6 L stainless steam)",Dual PID via La Marzocco Home App and onboard controls,58 mm (convertible spouted / bottomless portafilter),Commercial rotary pump,Separate,67.6 fl oz (2.0 L) removable,1620 W (115 V US),https://coffee-review.com/gear/la-marzocco-linea-micra/
+la-marzocco-linea-mini-r,La Marzocco Linea Mini R,La,machine,98,scored,1.0,Dual boiler (0.17 L integrated brew boiler + 3.0 L insulated steam boiler),App & front-wheel PID controller + integrated front digital shot timer,58 mm La Marzocco commercial stainless (convertible spouted/bottomless),"Rotary pump (quiet commercial rotary, external pressure adjust)",Separate,2.5 L removable reservoir,1620 W (120 V US / 230 V EU),https://coffee-review.com/gear/la-marzocco-linea-mini-r/
+la-marzocco-linea-pb,La Marzocco Linea PB,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-pb/
+la-marzocco-linea-pb-abr,La Marzocco Linea PB ABR,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-pb-abr/
+la-marzocco-linea-pb-x,La Marzocco Linea PB X,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-linea-pb-x/
+la-marzocco-linea-pb-x-abr,La Marzocco Linea PB X ABR,La Marzocco,machine,55,scored,0.1,,,,,,,5670 W,https://coffee-review.com/gear/la-marzocco-linea-pb-x-abr/
 la-marzocco-strada,La Marzocco Strada,La Marzocco,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-marzocco-strada/
-la-marzocco-strada-s,La Marzocco Strada S,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-strada-s/
-la-marzocco-strada-s-abr,La Marzocco Strada S ABR,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-strada-s-abr/
-la-marzocco-strada-x,La Marzocco Strada X,La Marzocco,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-strada-x/
-la-pavoni-botticelli-specialty-dual-boiler-pid,La Pavoni Botticelli Specialty Dual Boiler PID,La Pavoni,machine,83,scored,0.725,,,,Rotary,,,2400 W,https://coffee-review.com/gear/la-pavoni-botticelli-specialty-dual-boiler-pid/
-la-pavoni-cellini-classic,La Pavoni Cellini Classic,La Pavoni,machine,70,scored,0.875,,,,Vibration,,,1400 W,https://coffee-review.com/gear/la-pavoni-cellini-classic/
+la-marzocco-strada-s,La Marzocco Strada S,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-strada-s/
+la-marzocco-strada-s-abr,La Marzocco Strada S ABR,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-strada-s-abr/
+la-marzocco-strada-x,La Marzocco Strada X,La Marzocco,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-marzocco-strada-x/
+la-pavoni-botticelli-specialty-dual-boiler-pid,La Pavoni Botticelli Specialty Dual Boiler PID,La Pavoni,machine,83,scored,0.72,,,,Rotary,,,2400 W,https://coffee-review.com/gear/la-pavoni-botticelli-specialty-dual-boiler-pid/
+la-pavoni-cellini-classic,La Pavoni Cellini Classic,La Pavoni,machine,70,scored,0.88,,,,Vibration,,2.9 L,1400 W,https://coffee-review.com/gear/la-pavoni-cellini-classic/
 la-pavoni-cellini-evo,La Pavoni Cellini EVO,La Pavoni,machine,76,scored,1.0,,,,Rotary,,1.7 L,1520 W,https://coffee-review.com/gear/la-pavoni-cellini-evo/
-la-pavoni-cellini-evo-pid,La Pavoni Cellini EVO PID,La Pavoni,machine,83,scored,0.95,,,,Rotary,,,1520 W,https://coffee-review.com/gear/la-pavoni-cellini-evo-pid/
-la-pavoni-cellini-evo-v2,La Pavoni Cellini EVO V2,La Pavoni,machine,77,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/la-pavoni-cellini-evo-v2/
-la-pavoni-cellini-mini,La Pavoni Cellini Mini,La Pavoni,machine,61,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/la-pavoni-cellini-mini/
-la-pavoni-cellini-mini-x,La Pavoni Cellini Mini X,La Pavoni,machine,68,scored,0.95,,,,Vibration,,,1350 W,https://coffee-review.com/gear/la-pavoni-cellini-mini-x/
-la-pavoni-diamante-lever,La Pavoni Diamante Lever,La Pavoni,machine,,commercial,0.175,,,,Rotary,,,4000 W,https://coffee-review.com/gear/la-pavoni-diamante-lever/
-la-pavoni-diamantina,La Pavoni Diamantina,La Pavoni,machine,83,scored,0.725,,,,Rotary,,,2380 W,https://coffee-review.com/gear/la-pavoni-diamantina/
-la-pavoni-europiccola-epc-8,La Pavoni Europiccola EPC-8,La Pavoni,machine,54,scored,0.9,,,,,,,,https://coffee-review.com/gear/la-pavoni-europiccola-epc-8/
-la-pavoni-europiccola-lusso,La Pavoni Europiccola Lusso,La Pavoni,machine,46,scored,0.825,,,,,,,950 W,https://coffee-review.com/gear/la-pavoni-europiccola-lusso/
-la-pavoni-expo-2015,La Pavoni Expo 2015,La Pavoni,machine,50,scored,0.875,,,,,,,950 W,https://coffee-review.com/gear/la-pavoni-expo-2015/
-la-pavoni-professional-esperto-abile,La Pavoni Professional Esperto Abile,La Pavoni,machine,50,scored,0.875,,,,,,,950 W,https://coffee-review.com/gear/la-pavoni-professional-esperto-abile/
-la-pavoni-professional-lusso,La Pavoni Professional Lusso,La Pavoni,machine,50,scored,0.875,,,,,,,950 W,https://coffee-review.com/gear/la-pavoni-professional-lusso/
-la-pavoni-stradivari-profi-lusso-lever,La Pavoni Stradivari Profi Lusso Lever,La Pavoni,machine,50,scored,0.725,,,,,,,1000 W,https://coffee-review.com/gear/la-pavoni-stradivari-profi-lusso-lever/
-la-spaziale-dream-direct-plumb,La Spaziale Dream Direct-Plumb,La Spaziale,machine,77,scored,0.625,,,,,,,,https://coffee-review.com/gear/la-spaziale-dream-direct-plumb/
+la-pavoni-cellini-evo-pid,La Pavoni Cellini EVO PID,La Pavoni,machine,83,scored,0.95,,,,Rotary,,1.7 L,1520 W,https://coffee-review.com/gear/la-pavoni-cellini-evo-pid/
+la-pavoni-cellini-evo-v2,La Pavoni Cellini EVO V2,La Pavoni,machine,77,scored,0.78,,,,Rotary,,2.9 L,,https://coffee-review.com/gear/la-pavoni-cellini-evo-v2/
+la-pavoni-cellini-mini,La Pavoni Cellini Mini,La Pavoni,machine,61,scored,0.78,,,,Vibration,,2.9 L,,https://coffee-review.com/gear/la-pavoni-cellini-mini/
+la-pavoni-cellini-mini-x,La Pavoni Cellini Mini X,La Pavoni,machine,68,scored,0.95,,,,Vibration,,1.7 L,1350 W,https://coffee-review.com/gear/la-pavoni-cellini-mini-x/
+la-pavoni-diamante-lever,La Pavoni Diamante Lever,La Pavoni,machine,59,scored,0.17,,,,Rotary,,,4000 W,https://coffee-review.com/gear/la-pavoni-diamante-lever/
+la-pavoni-diamantina,La Pavoni Diamantina,La Pavoni,machine,83,scored,0.72,,,,Rotary,,,2380 W,https://coffee-review.com/gear/la-pavoni-diamantina/
+la-pavoni-europiccola-epc-8,La Pavoni Europiccola EPC-8,La Pavoni,machine,54,scored,0.9,,,,,,0.8 L,,https://coffee-review.com/gear/la-pavoni-europiccola-epc-8/
+la-pavoni-europiccola-lusso,La Pavoni Europiccola Lusso,La Pavoni,machine,46,scored,0.82,,,,,,0.8 L,950 W,https://coffee-review.com/gear/la-pavoni-europiccola-lusso/
+la-pavoni-expo-2015,La Pavoni Expo 2015,La Pavoni,machine,50,scored,0.88,,,,,,1.6 L,950 W,https://coffee-review.com/gear/la-pavoni-expo-2015/
+la-pavoni-professional-esperto-abile,La Pavoni Professional Esperto Abile,La Pavoni,machine,50,scored,0.88,,,,,,1.6 L,950 W,https://coffee-review.com/gear/la-pavoni-professional-esperto-abile/
+la-pavoni-professional-lusso,La Pavoni Professional Lusso,La Pavoni,machine,50,scored,0.88,,,,,,1.6 L,950 W,https://coffee-review.com/gear/la-pavoni-professional-lusso/
+la-pavoni-stradivari-profi-lusso-lever,La Pavoni Stradivari Profi Lusso Lever,La Pavoni,machine,50,scored,0.72,,,,,,,1000 W,https://coffee-review.com/gear/la-pavoni-stradivari-profi-lusso-lever/
+la-spaziale-dream-direct-plumb,La Spaziale Dream Direct-Plumb,La Spaziale,machine,77,scored,0.62,,,,,,,,https://coffee-review.com/gear/la-spaziale-dream-direct-plumb/
 la-spaziale-dream-t-reservoir,La Spaziale Dream T Reservoir,La Spaziale,machine,72,scored,0.75,,,,Vibration,,,,https://coffee-review.com/gear/la-spaziale-dream-t-reservoir/
-la-spaziale-s1-mini-vivaldi-mk-ii,La Spaziale S1 Mini Vivaldi MK II,La Spaziale,machine,79,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/la-spaziale-s1-mini-vivaldi-mk-ii/
-la-spaziale-s10,La Spaziale S10 2 Group Coffee Machine,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s10/
-la-spaziale-s11-brio,La Spaziale S11 Brio Espresso Machine,La Spaziale,machine,,commercial,0.5,,,,,,,,https://coffee-review.com/gear/la-spaziale-s11-brio/
-la-spaziale-s15,La Spaziale S15,La Spaziale,machine,41,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/la-spaziale-s15/
-la-spaziale-s2-ek,La Spaziale S2 EK,La Spaziale,machine,,commercial,0.5,,,,,,,,https://coffee-review.com/gear/la-spaziale-s2-ek/
-la-spaziale-s2-spazio,La Spaziale S2 Spazio 2 Group,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s2-spazio/
-la-spaziale-s2-spazio-compact,La Spaziale S2 Spazio Compact,La Spaziale,machine,,commercial,0.625,,,,,,,,https://coffee-review.com/gear/la-spaziale-s2-spazio-compact/
-la-spaziale-s2-spazio-tall-cup,La Spaziale S2 Spazio Tall Cup,La Spaziale,machine,,commercial,0.675,,,,,,,"Approximately 2,300W to 3,800W depending configuration",https://coffee-review.com/gear/la-spaziale-s2-spazio-tall-cup/
-la-spaziale-s21,La Spaziale S21 2 Group Espresso Machine,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s21/
-la-spaziale-s25-2group,La Spaziale S25 2Group,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s25-2group/
-la-spaziale-s40-suprema,La Spaziale S40 Suprema 2 Group,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s40-suprema/
+la-spaziale-s1-mini-vivaldi-mk-ii,La Spaziale S1 Mini Vivaldi MK II,La Spaziale,machine,79,scored,0.9,,,,Vibration,,3 L,,https://coffee-review.com/gear/la-spaziale-s1-mini-vivaldi-mk-ii/
+la-spaziale-s10,La Spaziale S10 2 Group Coffee Machine,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s10/
+la-spaziale-s11-brio,La Spaziale S11 Brio Espresso Machine,La Spaziale,machine,71,scored,0.5,,,,,,,,https://coffee-review.com/gear/la-spaziale-s11-brio/
+la-spaziale-s15,La Spaziale S15,La Spaziale,machine,41,scored,0.95,,,,Vibration,,5.5 L,,https://coffee-review.com/gear/la-spaziale-s15/
+la-spaziale-s2-ek,La Spaziale S2 EK,La Spaziale,machine,62,scored,0.5,,,,,,,,https://coffee-review.com/gear/la-spaziale-s2-ek/
+la-spaziale-s2-spazio,La Spaziale S2 Spazio 2 Group,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s2-spazio/
+la-spaziale-s2-spazio-compact,La Spaziale S2 Spazio Compact,La Spaziale,machine,62,scored,0.62,,,,,,,,https://coffee-review.com/gear/la-spaziale-s2-spazio-compact/
+la-spaziale-s2-spazio-tall-cup,La Spaziale S2 Spazio Tall Cup,La Spaziale,machine,65,scored,0.68,,,,,,,"Approximately 2,300W to 3,800W depending configuration",https://coffee-review.com/gear/la-spaziale-s2-spazio-tall-cup/
+la-spaziale-s21,La Spaziale S21 2 Group Espresso Machine,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s21/
+la-spaziale-s25-2group,La Spaziale S25 2Group,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s25-2group/
+la-spaziale-s40-suprema,La Spaziale S40 Suprema 2 Group,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s40-suprema/
 la-spaziale-s5-ek-automatic,La Spaziale S5 EK 1 Group Automatic,La Spaziale,machine,76,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-spaziale-s5-ek-automatic/
-la-spaziale-s50-3-0,La Spaziale S50 3.0 2 Group,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s50-3-0/
-la-spaziale-s8-ek-compact,La Spaziale S8 EK 2 Group Compact,La Spaziale,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s8-ek-compact/
-la-spaziale-s9-dsp,La Spaziale S9 DSP,La Spaziale,machine,,commercial,0.625,,,,,,,,https://coffee-review.com/gear/la-spaziale-s9-dsp/
-la-spaziale-s9-ek-compact,La Spaziale S9 EK 2 Group Compact,La Spaziale,machine,,commercial,0.675,,,,,,,"Approximately 2,300W to 3,800W depending configuration",https://coffee-review.com/gear/la-spaziale-s9-ek-compact/
+la-spaziale-s50-3-0,La Spaziale S50 3.0 2 Group,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s50-3-0/
+la-spaziale-s8-ek-compact,La Spaziale S8 EK 2 Group Compact,La Spaziale,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/la-spaziale-s8-ek-compact/
+la-spaziale-s9-dsp,La Spaziale S9 DSP,La Spaziale,machine,68,scored,0.62,,,,,,,,https://coffee-review.com/gear/la-spaziale-s9-dsp/
+la-spaziale-s9-ek-compact,La Spaziale S9 EK 2 Group Compact,La Spaziale,machine,65,scored,0.68,,,,,,,"Approximately 2,300W to 3,800W depending configuration",https://coffee-review.com/gear/la-spaziale-s9-ek-compact/
 la-spaziale-vivaldi-ii,La Spaziale Vivaldi II,La Spaziale,machine,86,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/la-spaziale-vivaldi-ii/
-lavazza-classy-mini,Lavazza Classy Mini,Lavazza,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/lavazza-classy-mini/
-lelit-anita,Lelit Anita,Lelit,machine,70,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/lelit-anita/
+lavazza-classy-mini,Lavazza Classy Mini,Lavazza,machine,29,scored,0.95,,,,Vibration,,0.7 L,120V,https://coffee-review.com/gear/lavazza-classy-mini/
+lelit-anita,Lelit Anita,Lelit,machine,70,scored,0.9,,,,Vibration,Yes,2.7L,,https://coffee-review.com/gear/lelit-anita/
 lelit-anna,Lelit Anna,Lelit,machine,65,scored,1.0,Single boiler (0.25 L brass boiler),PID digital controller,57 mm (Lelit 57 mm group),15 bar vibration pump with front pressure gauge,Separate,91.3 fl oz (2.7 L),1050 W,https://coffee-review.com/gear/lelit-anna/
 lelit-bianca-v3,Lelit Bianca V3,Lelit,machine,96,scored,1.0,"Dual boiler (0.8 L coffee, 1.5 L steam, AISI 316L stainless steel)",Dual PID via LCC OLED display,58 mm (L58E group),Rotary pump,Separate,"84.5 fl oz (2.5 L, movable to 3 sides)",1400 W steam / 1000 W coffee (120 V),https://coffee-review.com/gear/lelit-bianca-v3/
 lelit-elizabeth,Lelit Elizabeth,Lelit,machine,87,scored,1.0,"Dual boiler (0.3 L brass coffee, 0.6 L AISI 316L stainless steel steam)",Dual PID via LCC OLED graphic display,58 mm (LELIT58 commercial group),Vibration pump,Separate,84.5 fl oz (2.5 L) with Reserve mode,1200 W (120 V),https://coffee-review.com/gear/lelit-elizabeth/
 lelit-elizabeth-v3,Lelit Elizabeth V3,Lelit,machine,83,scored,1.0,,,58 mm,Vibration,,2.5 L,2200 W,https://coffee-review.com/gear/lelit-elizabeth-v3/
 lelit-grace,Lelit Grace,Lelit,machine,66,scored,1.0,Single boiler (0.25 L brass boiler),LCC graphic OLED PID controller with shot timer & standby mode,57 mm (Lelit 57 mm ergonomic Coffee Slide portafilter),"Vibration pump (15-bar, front brew pressure gauge)",Separate,91.3 fl oz (2.7 L),1000 W (120 V / 230 V),https://coffee-review.com/gear/lelit-grace/
 lelit-mara-x,Lelit Mara X,Lelit,machine,79,scored,1.0,Heat exchanger (1.8 L AISI 316L stainless steel boiler),Dual-probe PID with 3 temp settings and Xmode Coffee / Steam,58 mm (L58E group),Silent vibration pump,Separate,84.5 fl oz (2.5 L),1400 W (120 V),https://coffee-review.com/gear/lelit-mara-x/
-lelit-mara-x3,Lelit Mara X3,Lelit,machine,72,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/lelit-mara-x3/
+lelit-mara-x3,Lelit Mara X3,Lelit,machine,72,scored,0.9,,,,Vibration,,2.5 L,,https://coffee-review.com/gear/lelit-mara-x3/
 lelit-victoria,Lelit Victoria,Lelit,machine,68,scored,1.0,Single boiler (0.3 L brass),PID via LCC OLED graphic display,58 mm (LELIT58 commercial group),15 bar vibration pump,Separate,84.5 fl oz (2.5 L) removable,1200 W (120 V),https://coffee-review.com/gear/lelit-victoria/
 lucca-m58,LUCCA M58,LUCCA,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/lucca-m58/
-lucca-solo,LUCCA Solo,LUCCA,machine,67,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/lucca-solo/
-macap-m2e-silent-programmable-on-demand-grinder-chrome-c83,MACAP M2E Silent Programmable On Demand Grinder Chrome C83,Macap,grinder,55,scored,0.65,,,,,,,,https://coffee-review.com/gear/macap-m2e-silent-programmable-on-demand-grinder-chrome-c83/
+lucca-solo,LUCCA Solo,LUCCA,machine,67,scored,0.9,,,,Vibration,,3 L,,https://coffee-review.com/gear/lucca-solo/
 macap-m2m-silent-manual-on-demand-grinder-ivory-co6,MACAP M2M Silent Manual On Demand Grinder Ivory CO6,Macap,grinder,55,scored,0.65,,,,,,,,https://coffee-review.com/gear/macap-m2m-silent-manual-on-demand-grinder-ivory-co6/
-macap-mi40,Macap Mi40,Macap,grinder,71,scored,0.85,,,,,,,,https://coffee-review.com/gear/macap-mi40/
+macap-mi40-touch,Macap MI40 Touch,Macap,grinder,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/macap-mi40-touch/
 macap-mxd-xtreme,Macap MXD Xtreme,Macap,grinder,72,scored,0.65,,,,,,,,https://coffee-review.com/gear/macap-mxd-xtreme/
 macwild-pro,MacWild Pro,MacWild,machine,76,scored,0.6,,,,,,,2750 W,https://coffee-review.com/gear/macwild-pro/
 mahlkonig-x54,Mahlkönig X54,Mahlkönig,grinder,65,scored,1.0,,,,,,,"120 W motor (1,050 RPM idle, <70 dB(A))",https://coffee-review.com/gear/mahlkonig-x54/
-mazzer-kong-sg,Mazzer Kong Sg,Mazzer,grinder,76,scored,0.65,,,,,,,,https://coffee-review.com/gear/mazzer-kong-sg/
+mazzer-kony-sg,Mazzer Kony Sg,Mazzer,grinder,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/mazzer-kony-sg/
 mazzer-philos,Mazzer Philos,Mazzer,grinder,79,scored,1.0,,,,,,,"400 W (1,600 RPM at 60 Hz / 1,400 RPM at 50 Hz)",https://coffee-review.com/gear/mazzer-philos/
-mazzer-super-jolly-v-up,Mazzer Super Jolly V Up,Mazzer,grinder,65,scored,0.65,,,,,,,,https://coffee-review.com/gear/mazzer-super-jolly-v-up/
+mazzer-super-jolly-v-up-manual,Mazzer Super Jolly V Up Manual,Mazzer,grinder,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/mazzer-super-jolly-v-up-manual/
 mazzer-zm,Mazzer ZM,Mazzer,grinder,80,scored,0.85,,,,,,,,https://coffee-review.com/gear/mazzer-zm/
-melitta-cafina-ct8,Melitta Cafina CT8,Melitta,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-ct8/
-melitta-cafina-xt4,Melitta Cafina XT4,Melitta,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt4/
-melitta-cafina-xt5,Melitta Cafina XT5,Melitta,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt5/
-melitta-cafina-xt6,Melitta Cafina XT6,Melitta,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt6/
+melitta-cafina-ct8,Melitta Cafina CT8,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-ct8/
+melitta-cafina-xt4,Melitta Cafina XT4,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt4/
+melitta-cafina-xt5,Melitta Cafina XT5,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt5/
+melitta-cafina-xt6,Melitta Cafina XT6,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt6/
 meraki-gen-2,Meraki Gen 2,Meraki,machine,87,scored,0.95,,,58 mm,Rotary,,2 L,1600 W,https://coffee-review.com/gear/meraki-gen-2/
 modbar-espresso-system-av,Modbar Espresso System AV Chrome,Modbar,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/modbar-espresso-system-av/
-my-espressino-jl36a,My Espressino JL36A,My Espressino,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/my-espressino-jl36a/
+my-espressino-jetinno-jl36a,My Espressino Jetinno JL36A,My Espressino,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/my-espressino-jetinno-jl36a/
+my-espressino-jl30,My Espressino JL30,My Espressino,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/my-espressino-jl30/
 my-espressino-professional-piccolo-double-group,My Espressino Professional Piccolo Double Group,My Espressino,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/my-espressino-professional-piccolo-double-group/
-necta-kalea,Necta Kalea,Necta,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/necta-kalea/
-nespresso-citiz,Nespresso CitiZ,Nespresso,machine,29,scored,0.95,,,,,,,,https://coffee-review.com/gear/nespresso-citiz/
-nespresso-citiz-milk,Nespresso CitiZ & Milk,Nespresso,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-citiz-milk/
-nespresso-essenza-mini,Nespresso Essenza Mini,Nespresso,machine,34,scored,0.8,,,,Vibration Pump,,,,https://coffee-review.com/gear/nespresso-essenza-mini/
-nespresso-essenza-plus,Nespresso Essenza Plus,Nespresso,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-essenza-plus/
-nespresso-gran-lattissima,Nespresso Gran Lattissima,Nespresso,machine,31,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-gran-lattissima/
-nespresso-inissia,Nespresso Inissia,Nespresso,machine,29,scored,0.95,,,,,,,,https://coffee-review.com/gear/nespresso-inissia/
-nespresso-lattissima-one,Nespresso Lattissima One,Nespresso,machine,29,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-lattissima-one/
-nespresso-lattissima-pro-en750mb,Nespresso Lattissima Pro EN750MB,Nespresso,machine,31,scored,0.95,,,,,,,,https://coffee-review.com/gear/nespresso-lattissima-pro-en750mb/
+necta-kalea,Necta Kalea,Necta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/necta-kalea/
+nespresso-citiz,Nespresso CitiZ,Nespresso,machine,29,scored,0.95,,,,,,34 oz,,https://coffee-review.com/gear/nespresso-citiz/
+nespresso-citiz-milk,Nespresso CitiZ & Milk,Nespresso,machine,29,scored,0.95,,,,Vibration,,1.0 L,,https://coffee-review.com/gear/nespresso-citiz-milk/
+nespresso-essenza-mini,Nespresso Essenza Mini,Nespresso,machine,34,scored,0.8,,,,Vibration Pump,,,110V-120V (US),https://coffee-review.com/gear/nespresso-essenza-mini/
+nespresso-essenza-plus,Nespresso Essenza Plus,Nespresso,machine,29,scored,0.95,,,,Vibration,,1.0 L,,https://coffee-review.com/gear/nespresso-essenza-plus/
+nespresso-gran-lattissima,Nespresso Gran Lattissima,Nespresso,machine,31,scored,0.95,,,,Vibration,,1.3 L,,https://coffee-review.com/gear/nespresso-gran-lattissima/
+nespresso-inissia,Nespresso Inissia,Nespresso,machine,29,scored,0.95,,,,,,24 oz,,https://coffee-review.com/gear/nespresso-inissia/
+nespresso-lattissima-one,Nespresso Lattissima One,Nespresso,machine,29,scored,0.95,,,,Vibration,,1.0 L,,https://coffee-review.com/gear/nespresso-lattissima-one/
+nespresso-lattissima-pro-en750mb,Nespresso Lattissima Pro EN750MB,Nespresso,machine,31,scored,0.95,,,,,,43 oz,,https://coffee-review.com/gear/nespresso-lattissima-pro-en750mb/
 nespresso-lattissima-touch,Nespresso Lattissima Touch,Nespresso,machine,34,scored,0.8,,,,,,,,https://coffee-review.com/gear/nespresso-lattissima-touch/
-nespresso-pixie,Nespresso Pixie,Nespresso,machine,29,scored,0.95,,,,,,,,https://coffee-review.com/gear/nespresso-pixie/
-nespresso-vertuo,Nespresso Vertuo,Nespresso,machine,30,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-vertuo/
-nespresso-vertuo-next,Nespresso Vertuo Next,Nespresso,machine,30,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-vertuo-next/
-nespresso-vertuoplus,Nespresso VertuoPlus,Nespresso,machine,30,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-vertuoplus/
-nespresso-vertuoplus-deluxe,Nespresso VertuoPlus Deluxe,Nespresso,machine,33,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/nespresso-vertuoplus-deluxe/
+nespresso-pixie,Nespresso Pixie,Nespresso,machine,29,scored,0.95,,,,,,24 oz,,https://coffee-review.com/gear/nespresso-pixie/
+nespresso-vertuo,Nespresso Vertuo,Nespresso,machine,30,scored,0.95,,,,Vibration,,1.2 L,,https://coffee-review.com/gear/nespresso-vertuo/
+nespresso-vertuo-next,Nespresso Vertuo Next,Nespresso,machine,30,scored,0.95,,,,Vibration,,1.1 L,,https://coffee-review.com/gear/nespresso-vertuo-next/
+nespresso-vertuoplus,Nespresso VertuoPlus,Nespresso,machine,30,scored,0.95,,,,Vibration,,1.2 L,,https://coffee-review.com/gear/nespresso-vertuoplus/
+nespresso-vertuoplus-deluxe,Nespresso VertuoPlus Deluxe,Nespresso,machine,33,scored,0.95,,,,Vibration,,1.7 L,,https://coffee-review.com/gear/nespresso-vertuoplus-deluxe/
 niche-duo,Niche Duo,Niche,grinder,83,scored,1.0,,,,,,,130 W (~530 RPM low-speed geared motor),https://coffee-review.com/gear/niche-duo/
 niche-zero,Niche Zero,Niche,grinder,89,scored,1.0,,,,,,,180 W (350 W peak DC motor),https://coffee-review.com/gear/niche-zero/
-ninja-luxe-cafe-premier,Ninja Luxe Café Premier,Ninja,machine,54,scored,1.0,Thermoblock with PID control,PID (3 temperature levels),53 mm,15 bar vibration pump,,67.6 fl oz (2.0 L),1650 W,https://coffee-review.com/gear/ninja-luxe-cafe-premier/
-ninja-luxe-cafe-pro,Ninja Luxe Café Pro,Ninja,machine,54,scored,1.0,Thermoblock with PID control,PID (3 temperature levels),53 mm,15 bar vibration pump,,67.6 fl oz (2.0 L),1650 W (120 V),https://coffee-review.com/gear/ninja-luxe-cafe-pro/
+ninja-autobarista,Ninja AutoBarista,Ninja,machine,53,scored,0.45,,,None (internal removable brew unit with non-pressurized basket),"15 bar pump, extraction tuned to 9 bar","Stainless steel burr, Grind iQ automatic adjustment across 50 settings (250 g hopper)",70 fl oz (2.1 L),1650 W (120 V),https://coffee-review.com/gear/ninja-autobarista/
+ninja-autobarista-pro,Ninja AutoBarista Pro,Ninja,machine,54,scored,0.45,,,None (internal removable brew unit with non-pressurized basket),"15 bar pump, extraction tuned to 9 bar","Stainless steel burr, Grind iQ automatic adjustment across 50 settings (2 swappable hoppers, 340 g capacity)",80 fl oz (2.4 L),1650 W (120 V),https://coffee-review.com/gear/ninja-autobarista-pro/
+ninja-luxe-cafe-premier,Ninja Luxe Café Premier,Ninja,machine,54,scored,1.0,Thermoblock with PID control,PID (3 temperature levels),53 mm,15 bar vibration pump,"Stainless steel conical burr, 25 settings with built-in scale",67.6 fl oz (2.0 L),1650 W,https://coffee-review.com/gear/ninja-luxe-cafe-premier/
+ninja-luxe-cafe-pro,Ninja Luxe Café Pro,Ninja,machine,54,scored,1.0,Thermoblock with PID control,PID (3 temperature levels),53 mm,15 bar vibration pump,"Stainless steel conical burr, 25 settings with built-in weight scale",67.6 fl oz (2.0 L),1650 W (120 V),https://coffee-review.com/gear/ninja-luxe-cafe-pro/
 nuova-simonelli-appia-ii,Nuova Simonelli Appia II,Nuova Simonelli,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/nuova-simonelli-appia-ii/
 nuova-simonelli-appia-life,Nuova Simonelli Appia Life,Nuova Simonelli,machine,84,scored,0.95,,,,Rotary,,,,https://coffee-review.com/gear/nuova-simonelli-appia-life/
-nuova-simonelli-appia-life-compact,Nuova Simonelli Appia Life Compact,Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-appia-life-compact/
-nuova-simonelli-appia-life-semiautomatic,Nuova Simonelli Appia Life SemiAutomatic,Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-appia-life-semiautomatic/
+nuova-simonelli-appia-life-compact,Nuova Simonelli Appia Life Compact,Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-appia-life-compact/
+nuova-simonelli-appia-life-semiautomatic,Nuova Simonelli Appia Life SemiAutomatic,Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-appia-life-semiautomatic/
 nuova-simonelli-appia-viva-compact,Nuova Simonelli Appia Viva Compact 1 Group,Nuova Simonelli,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/nuova-simonelli-appia-viva-compact/
-nuova-simonelli-aurelia-wave,Nuova Simonelli Aurelia Wave 2 Group,Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-aurelia-wave/
-nuova-simonelli-aurelia-wave-digit,Nuova Simonelli Aurelia Wave Digit,Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-aurelia-wave-digit/
-nuova-simonelli-aurelia-xt,Nuova Simonelli Aurelia XT 2 Group,Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-aurelia-xt/
-nuova-simonelli-musica,Nuova Simonelli Musica,Nuova Simonelli,machine,75,scored,0.95,,,,Vibration,,,1200 W,https://coffee-review.com/gear/nuova-simonelli-musica/
-nuova-simonelli-musica-direct-connect,Nuova Simonelli Musica Direct-Connect,Nuova Simonelli,machine,,commercial,0.325,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-musica-direct-connect/
-nuova-simonelli-musica-reservoir,Nuova Simonelli Musica Reservoir,Nuova Simonelli,machine,,commercial,0.675,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-musica-reservoir/
-nuova-simonelli-nuova-aurelia-xt,Nuova Simonelli Nuova Aurelia XT,Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-nuova-aurelia-xt/
-nuova-simonelli-oscar-ii,Nuova Simonelli Oscar II,Nuova Simonelli,machine,75,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/nuova-simonelli-oscar-ii/
+nuova-simonelli-aurelia-wave,Nuova Simonelli Aurelia Wave 2 Group,Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-aurelia-wave/
+nuova-simonelli-aurelia-wave-digit,Nuova Simonelli Aurelia Wave Digit,Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-aurelia-wave-digit/
+nuova-simonelli-aurelia-xt,Nuova Simonelli Aurelia XT 2 Group,Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-aurelia-xt/
+nuova-simonelli-musica,Nuova Simonelli Musica,Nuova Simonelli,machine,75,scored,0.95,,,,Vibration,,3 L,1200 W,https://coffee-review.com/gear/nuova-simonelli-musica/
+nuova-simonelli-musica-direct-connect,Nuova Simonelli Musica Direct-Connect,Nuova Simonelli,machine,65,scored,0.33,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-musica-direct-connect/
+nuova-simonelli-musica-reservoir,Nuova Simonelli Musica Reservoir,Nuova Simonelli,machine,69,scored,0.68,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-musica-reservoir/
+nuova-simonelli-nuova-aurelia-xt,Nuova Simonelli Nuova Aurelia XT,Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-nuova-aurelia-xt/
+nuova-simonelli-oscar-ii,Nuova Simonelli Oscar II,Nuova Simonelli,machine,75,scored,0.9,,,,Vibration,,3 L,,https://coffee-review.com/gear/nuova-simonelli-oscar-ii/
 nuova-simonelli-oscar-mood,Nuova Simonelli Oscar Mood,Nuova Simonelli,machine,69,scored,0.95,,,,Vibration,,2 L,1200 W,https://coffee-review.com/gear/nuova-simonelli-oscar-mood/
-nuova-simonelli-prontobar-touch,Nuova Simonelli Prontobar Touch,Nuova Simonelli,machine,,commercial,0.3,,,,,,,"2,800 watts",https://coffee-review.com/gear/nuova-simonelli-prontobar-touch/
-nuova-simonelli-prontobar-touch-2-step,Nuova Simonelli Prontobar Touch (2 Step),Nuova Simonelli,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-prontobar-touch-2-step/
-nurri-l-type-leva,Nurri L Type Leva,Nurri,machine,82,scored,0.725,,,,Rotary,,,2200 W,https://coffee-review.com/gear/nurri-l-type-leva/
+nuova-simonelli-prontobar-touch,Nuova Simonelli Prontobar Touch,Nuova Simonelli,machine,51,scored,0.3,,,,,,,"2,800 watts",https://coffee-review.com/gear/nuova-simonelli-prontobar-touch/
+nuova-simonelli-prontobar-touch-2-step,Nuova Simonelli Prontobar Touch (2 Step),Nuova Simonelli,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/nuova-simonelli-prontobar-touch-2-step/
+nurri-l-type-leva,Nurri L Type Leva,Nurri,machine,82,scored,0.72,,,,Rotary,,,2200 W,https://coffee-review.com/gear/nurri-l-type-leva/
 option-o-lagom-casa,Option-O Lagom Casa,Option-O,grinder,84,scored,0.85,,,,,,,Direct-drive low-RPM DC motor (universal 100–240 V),https://coffee-review.com/gear/option-o-lagom-casa/
-orchestrale-nota,Orchestrale Nota,Orchestrale,machine,83,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/orchestrale-nota/
-orchestrale-nota-evo,Orchestrale Nota EVO,Orchestrale,machine,88,scored,1.0,,,,Rotary,,,1800 W,https://coffee-review.com/gear/orchestrale-nota-evo/
-outin-fino,OutIn Fino,OutIn,grinder,,insufficient-data,0.2,,,,,,,USB-C fast-charge rechargeable battery (cordless electric),https://coffee-review.com/gear/outin-fino/
-outin-nano,OutIn Nano,OutIn,machine,,insufficient-data,0.2,Self-heating battery chamber (heats 50 ml room-temp water to ~92 °C in ~200 s),Automatic ~92 °C brew cutoff,Ground coffee basket (6–8 g) & Nespresso Original capsule adapter,20 bar electric micro-pump,Separate,80 ml stainless water chamber,"7,500 mAh USB-C rechargeable battery (up to 5 cold-water / 200+ hot-water shots)",https://coffee-review.com/gear/outin-nano/
-outin-nano-2,OutIn Nano 2,OutIn,machine,,insufficient-data,0.2,Upgraded self-heating battery chamber (cold-water & hot-water modes),Automatic electronic brew temperature regulation,Ground coffee basket & Nespresso Original capsule adapter,21 bar electric micro-pump,Separate,80 ml stainless water chamber,5000 mAh 3S battery with 45 W USB-C fast charging (up to 9 cups per charge),https://coffee-review.com/gear/outin-nano-2/
-philips-3200-lattego,Philips 3200 Series LatteGo,Philips,machine,47,scored,1.0,Thermoblock,Electronic thermoblock control,None (internal removable brew group),15 bar vibration pump,,60.9 fl oz (1.8 L) with AquaClean filter support,1500 W (120 V US; 1500 W EU),https://coffee-review.com/gear/philips-3200-lattego/
+orchestrale-nota,Orchestrale Nota,Orchestrale,machine,83,scored,0.9,,,,Rotary,,2.8 L,,https://coffee-review.com/gear/orchestrale-nota/
+orchestrale-nota-evo,Orchestrale Nota EVO,Orchestrale,machine,88,scored,1.0,,,,Rotary,,2.8 L,1800 W,https://coffee-review.com/gear/orchestrale-nota-evo/
+outin-fino,OutIn Fino,OutIn,grinder,57,scored,0.2,,,,,,,USB-C fast-charge rechargeable battery (cordless electric),https://coffee-review.com/gear/outin-fino/
+outin-nano,OutIn Nano,OutIn,machine,40,scored,0.2,Self-heating battery chamber (heats 50 ml room-temp water to ~92 °C in ~200 s),Automatic ~92 °C brew cutoff,Ground coffee basket (6–8 g) & Nespresso Original capsule adapter,20 bar electric micro-pump,Separate,80 ml stainless water chamber,"7,500 mAh USB-C rechargeable battery (up to 5 cold-water / 200+ hot-water shots)",https://coffee-review.com/gear/outin-nano/
+outin-nano-2,OutIn Nano 2,OutIn,machine,45,scored,0.2,Upgraded self-heating battery chamber (cold-water & hot-water modes),Automatic electronic brew temperature regulation,Ground coffee basket & Nespresso Original capsule adapter,21 bar electric micro-pump,Separate,80 ml stainless water chamber,5000 mAh 3S battery with 45 W USB-C fast charging (up to 9 cups per charge),https://coffee-review.com/gear/outin-nano-2/
+philips-3200-lattego,Philips 3200 Series LatteGo,Philips,machine,47,scored,1.0,Thermoblock,Electronic thermoblock control,None (internal removable brew group),15 bar vibration pump,"100% ceramic flat burr, 12 settings (275 g hopper)",60.9 fl oz (1.8 L) with AquaClean filter support,1500 W (120 V US; 1500 W EU),https://coffee-review.com/gear/philips-3200-lattego/
 philips-4300-lattego,Philips 4300 Series LatteGo,Philips,machine,43,scored,1.0,Thermoblock with Aroma Extract temperature control,3-level programmable temperature + Aroma Extract control,None (removable tap-rinse brew group),15-bar vibration pump,Built-in 12-step 100% ceramic flat burr grinder (275 g hopper),60.9 fl oz (1.8 L) with AquaClean filter support,1500 W,https://coffee-review.com/gear/philips-4300-lattego/
-philips-5400-lattego,Philips 5400 Series LatteGo,Philips,machine,47,scored,1.0,Thermoblock,Electronic thermoblock control (3 temperatures),None (internal removable brew group),15 bar vibration pump,,60.9 fl oz (1.8 L) with AquaClean filter support,1500 W,https://coffee-review.com/gear/philips-5400-lattego/
-philips-5500-lattego,Philips 5500 Series LatteGo,Philips,machine,47,scored,1.0,Thermoblock with QuickStart electronic control,Electronic thermoblock control (3 temperatures),None (internal removable brew group),15 bar vibration pump,,60.9 fl oz (1.8 L) with AquaClean filter support,1500 W,https://coffee-review.com/gear/philips-5500-lattego/
-pontevecchio-export-black-230v-uk-wiring,Pontevecchio Export Black 230v UK Wiring,Pontevecchio,machine,52,scored,0.9,,,,,,,,https://coffee-review.com/gear/pontevecchio-export-black-230v-uk-wiring/
-pontevecchio-lusso-i-red-230v-uk-wiring,Pontevecchio Lusso I RED 230v UK Wiring,Pontevecchio,machine,64,scored,0.9,,,,,,,,https://coffee-review.com/gear/pontevecchio-lusso-i-red-230v-uk-wiring/
+philips-5400-lattego,Philips 5400 Series LatteGo,Philips,machine,47,scored,1.0,Thermoblock,Electronic thermoblock control (3 temperatures),None (internal removable brew group),15 bar vibration pump,"100% ceramic flat burr, 12 settings (275 g hopper)",60.9 fl oz (1.8 L) with AquaClean filter support,1500 W,https://coffee-review.com/gear/philips-5400-lattego/
+philips-5500-lattego,Philips 5500 Series LatteGo,Philips,machine,47,scored,1.0,Thermoblock with QuickStart electronic control,Electronic thermoblock control (3 temperatures),None (internal removable brew group),15 bar vibration pump,"100% ceramic conical burr, 12 settings (275 g hopper, SilentBrew)",60.9 fl oz (1.8 L) with AquaClean filter support,1500 W,https://coffee-review.com/gear/philips-5500-lattego/
+pontevecchio-export-black-230v-uk-wiring,Pontevecchio Export Black 230v UK Wiring,Pontevecchio,machine,52,scored,0.9,,,,,,0.9 L,,https://coffee-review.com/gear/pontevecchio-export-black-230v-uk-wiring/
+pontevecchio-lusso-i-red-230v-uk-wiring,Pontevecchio Lusso I RED 230v UK Wiring,Pontevecchio,machine,64,scored,0.9,,,,,,3.0 L,,https://coffee-review.com/gear/pontevecchio-lusso-i-red-230v-uk-wiring/
 profitec-drive,Profitec Drive,Profitec,machine,98,scored,1.0,"Dual boiler (0.75 L brew, 2.0 L steam, insulated stainless steel)","Dual PID with OLED display, shot timer and fast heat-up",58 mm (E61 group with stainless steel mushroom),Rotary pump,Separate,94.6 fl oz (2.8 L),1600 W (115 V),https://coffee-review.com/gear/profitec-drive/
 profitec-go,Profitec GO,Profitec,machine,68,scored,1.0,Single boiler (insulated brass) with ring brew group,PID with OLED display,58 mm,Vibration pump with pressure gauge,Separate,94.6 fl oz (2.8 L),900 W (115 V),https://coffee-review.com/gear/profitec-go/
-profitec-go-2-0,Profitec GO 2.0,Profitec,machine,66,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/profitec-go-2-0/
-profitec-go-pid,Profitec Go PID,Profitec,machine,66,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/profitec-go-pid/
+profitec-go-2-0,Profitec GO 2.0,Profitec,machine,66,scored,0.9,,,,Vibration,,2.8L,110/120V,https://coffee-review.com/gear/profitec-go-2-0/
+profitec-go-pid,Profitec Go PID,Profitec,machine,66,scored,0.9,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/profitec-go-pid/
 profitec-jump,Profitec JUMP,Profitec,machine,76,scored,0.95,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/profitec-jump/
 profitec-move,Profitec Move,Profitec,machine,91,scored,1.0,Dual boiler (0.4 L brass brew boiler + 0.75 L stainless steel steam boiler),Dual PID OLED controller with programmable shot timer & wake timer,58 mm (modular bottomless with clip-on silicone spouts),Vibration pump (quiet-mounted),Separate,2.8 L removable reservoir,1600 W (115 V US; 2200 W 230 V EU),https://coffee-review.com/gear/profitec-move/
-profitec-move-dual-boiler,Profitec Move Dual Boiler,Profitec,machine,86,scored,0.95,,,,Vibration,,,2200 W,https://coffee-review.com/gear/profitec-move-dual-boiler/
+profitec-move-dual-boiler,Profitec Move Dual Boiler,Profitec,machine,86,scored,0.95,,,,Vibration,,2.8 L,2200 W,https://coffee-review.com/gear/profitec-move-dual-boiler/
 profitec-pro-300,Profitec Pro 300,Profitec,machine,84,scored,0.9,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/profitec-pro-300/
 profitec-pro-400,Profitec Pro 400,Profitec,machine,82,scored,1.0,Heat exchanger (1.6 L insulated stainless steel boiler),3-mode PID temperature switch underneath chassis + ECO mode,58 mm commercial stainless portafilter,"Vibration pump (15-bar, dual-scale brew & boiler gauge)",Separate,2.8 L removable reservoir,1400 W (115 V / 230 V),https://coffee-review.com/gear/profitec-pro-400/
-profitec-pro-500-pid,Profitec Pro 500 PID,Profitec,machine,75,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/profitec-pro-500-pid/
+profitec-pro-500-pid,Profitec Pro 500 PID,Profitec,machine,75,scored,0.9,,,,Vibration,,101 fl oz,,https://coffee-review.com/gear/profitec-pro-500-pid/
 profitec-pro-600,Profitec Pro 600,Profitec,machine,91,scored,1.0,"Dual boiler (0.75 L brew, 1.0 L steam, insulated stainless steel)",Digital PID controller with built-in shot timer & ECO mode,58 mm (E61 commercial brass portafilter),Vibration pump (dual boiler/brew pressure gauges),Separate,2.8 L (101.4 fl oz),1600 W – 2000 W (115 V / 230 V),https://coffee-review.com/gear/profitec-pro-600/
 profitec-pro-600-qs,Profitec Pro 600 QS,Profitec,machine,85,scored,0.9,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/profitec-pro-600-qs/
 profitec-pro-800-leva-pid-v2,Profitec Pro 800 Leva PID V2,Profitec,machine,70,scored,1.0,,,,Vibration,,2.8 L,1600 W,https://coffee-review.com/gear/profitec-pro-800-leva-pid-v2/
-profitec-pro-800-lever,Profitec Pro 800 Lever,Profitec,machine,67,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/profitec-pro-800-lever/
+profitec-pro-800-lever,Profitec Pro 800 Lever,Profitec,machine,67,scored,0.9,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/profitec-pro-800-lever/
 profitec-ride,Profitec RIDE,Profitec,machine,85,scored,0.9,,,,Vibration,,2.8 L,,https://coffee-review.com/gear/profitec-ride/
-quick-mill-cassiopea-03004-twin-boiler-thermoblock-by-quick-mill,Cassiopea 03004 Twin Boiler Thermoblock by Quick Mill,Quick Mill,machine,43,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-cassiopea-03004-twin-boiler-thermoblock-by-quick-mill/
-quick-mill-0820-stretta-arancia-cool-touch,Quick Mill 0820 Stretta ARANCIA COOL TOUCH,Quick Mill,machine,43,scored,0.825,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-0820-stretta-arancia-cool-touch/
-quick-mill-2046-sunny-inox-2-boiler-hybrid-pid,Quick Mill 2046 SUNNY Inox 2 BOILER HYBRID PID,Quick Mill,machine,81,scored,0.9,,PID,,Vibration,,,,https://coffee-review.com/gear/quick-mill-2046-sunny-inox-2-boiler-hybrid-pid/
-quick-mill-andreja-premium,Quick Mill Andreja Premium,Quick Mill,machine,53,scored,0.625,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-andreja-premium/
-quick-mill-anita,Quick Mill Anita,Quick Mill,machine,62,scored,0.625,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-anita/
-quick-mill-aquila-plus-rotary,Quick Mill Aquila PLUS Rotary,Quick Mill,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/quick-mill-aquila-plus-rotary/
-quick-mill-arnos,Quick Mill Arnos,Quick Mill,machine,70,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-arnos/
-quick-mill-elevate-r-rotary-pump,Quick Mill Elevate R ( ROTARY PUMP ),Quick Mill,machine,88,scored,0.775,,PID,,Rotary,,,,https://coffee-review.com/gear/quick-mill-elevate-r-rotary-pump/
+quick-mill-0820-stretta-arancia-cool-touch,Quick Mill 0820 Stretta ARANCIA COOL TOUCH,Quick Mill,machine,43,scored,0.82,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-0820-stretta-arancia-cool-touch/
+quick-mill-2046-sunny-inox-2-boiler-hybrid-pid,Quick Mill 2046 SUNNY Inox 2 BOILER HYBRID PID,Quick Mill,machine,81,scored,0.9,,PID,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-2046-sunny-inox-2-boiler-hybrid-pid/
+quick-mill-andreja-premium,Quick Mill Andreja Premium,Quick Mill,machine,53,scored,0.62,,,,Vibration,,,110V-120V (US),https://coffee-review.com/gear/quick-mill-andreja-premium/
+quick-mill-anita,Quick Mill Anita,Quick Mill,machine,62,scored,0.62,,,,Vibration,,,110V-120V (US),https://coffee-review.com/gear/quick-mill-anita/
+quick-mill-aquila-plus-rotary,Quick Mill Aquila PLUS Rotary,Quick Mill,machine,82,scored,0.9,,,,Rotary,,3 L,,https://coffee-review.com/gear/quick-mill-aquila-plus-rotary/
+quick-mill-arnos,Quick Mill Arnos,Quick Mill,machine,70,scored,0.78,,,,Vibration,,84 oz,,https://coffee-review.com/gear/quick-mill-arnos/
+quick-mill-cassiopea-03004-twin-boiler-thermoblock-by-quick-mill,Cassiopea 03004 Twin Boiler Thermoblock by Quick Mill,Quick Mill,machine,43,scored,0.82,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-cassiopea-03004-twin-boiler-thermoblock-by-quick-mill/
+quick-mill-elevate-r-rotary-pump,Quick Mill Elevate R ( ROTARY PUMP ),Quick Mill,machine,88,scored,0.78,,PID,,Rotary,,3 L,,https://coffee-review.com/gear/quick-mill-elevate-r-rotary-pump/
 quick-mill-luna,Quick Mill Luna,Quick Mill,machine,49,scored,0.95,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-luna/
-quick-mill-luna-black-edition,QUICK MILL LUNA Black Edition,Quick Mill,machine,54,scored,0.95,,PID,,Vibration,,,,https://coffee-review.com/gear/quick-mill-luna-black-edition/
-quick-mill-pathfinder,Quick Mill Pathfinder,Quick Mill,machine,68,scored,0.625,,,,,,,,https://coffee-review.com/gear/quick-mill-pathfinder/
-quick-mill-pippa,Quick Mill Pippa,Quick Mill,machine,60,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-pippa/
-quick-mill-pippa-white-450cc-saturated-boiler-with-canaletto-wood-trim,Quick Mill PIPPA White 450cc Saturated boiler Espresso Machine with Canaletto Wood Trim,Quick Mill,machine,58,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-pippa-white-450cc-saturated-boiler-with-canaletto-wood-trim/
-quick-mill-pop-up,Quick Mill Pop Up,Quick Mill,machine,60,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-pop-up/
-quick-mill-pop-up-450cc-sat-boiler-black-edition,QUICK MILL Pop up 450CC sat Boiler Black Edition,Quick Mill,machine,62,scored,0.95,,PID,,Vibration,,,,https://coffee-review.com/gear/quick-mill-pop-up-450cc-sat-boiler-black-edition/
+quick-mill-luna-black-edition,QUICK MILL LUNA Black Edition,Quick Mill,machine,54,scored,0.95,,PID,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-luna-black-edition/
+quick-mill-pathfinder,Quick Mill Pathfinder,Quick Mill,machine,68,scored,0.62,,,,,,,,https://coffee-review.com/gear/quick-mill-pathfinder/
+quick-mill-pippa,Quick Mill Pippa,Quick Mill,machine,60,scored,0.9,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-pippa/
+quick-mill-pippa-white-450cc-saturated-boiler-with-canaletto-wood-trim,Quick Mill PIPPA White 450cc Saturated boiler Espresso Machine with Canaletto Wood Trim,Quick Mill,machine,58,scored,0.95,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-pippa-white-450cc-saturated-boiler-with-canaletto-wood-trim/
+quick-mill-pop-up,Quick Mill Pop Up,Quick Mill,machine,60,scored,0.9,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-pop-up/
+quick-mill-pop-up-450cc-sat-boiler-black-edition,QUICK MILL Pop up 450CC sat Boiler Black Edition,Quick Mill,machine,62,scored,0.95,,PID,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-pop-up-450cc-sat-boiler-black-edition/
 quick-mill-qm67,Quick Mill QM67,Quick Mill,machine,83,scored,0.7,,,,,,3 L,2350 W,https://coffee-review.com/gear/quick-mill-qm67/
-quick-mill-rapida-lever,Quick Mill Rapida Lever,Quick Mill,machine,76,scored,0.95,,,,Vibration,,,1400 W,https://coffee-review.com/gear/quick-mill-rapida-lever/
-quick-mill-rubino,Quick Mill Rubino,Quick Mill,machine,78,scored,0.95,,,,Vibration,,,1500 W,https://coffee-review.com/gear/quick-mill-rubino/
-quick-mill-rubino-luxe,Quick Mill Rubino Luxe,Quick Mill,machine,77,scored,0.95,,,,Vibration,,,1500 W,https://coffee-review.com/gear/quick-mill-rubino-luxe/
-quick-mill-vetrano-2b-evo,Quick Mill Vetrano 2B Evo,Quick Mill,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/quick-mill-vetrano-2b-evo/
-quick-mill-vetrano-design,Quick Mill Vetrano Design,Quick Mill,machine,85,scored,0.775,,,,,,,,https://coffee-review.com/gear/quick-mill-vetrano-design/
-quick-mill-quickmill-orione-model-03000,Quickmill ORIONE MODEL 03000,Quick Mill,machine,49,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/quick-mill-quickmill-orione-model-03000/
-rancilio-classe-5-st,Rancilio Classe 5 ST,Rancilio,machine,69,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rancilio-classe-5-st/
+quick-mill-quickmill-orione-model-03000,Quickmill ORIONE MODEL 03000,Quick Mill,machine,49,scored,0.95,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/quick-mill-quickmill-orione-model-03000/
+quick-mill-rapida-lever,Quick Mill Rapida Lever,Quick Mill,machine,76,scored,0.95,,,,Vibration,,3 L,1400 W,https://coffee-review.com/gear/quick-mill-rapida-lever/
+quick-mill-rubino,Quick Mill Rubino,Quick Mill,machine,78,scored,0.95,,,,Vibration,,3 L,1500 W,https://coffee-review.com/gear/quick-mill-rubino/
+quick-mill-rubino-luxe,Quick Mill Rubino Luxe,Quick Mill,machine,77,scored,0.95,,,,Vibration,,3 L,1500 W,https://coffee-review.com/gear/quick-mill-rubino-luxe/
+quick-mill-vetrano-2b-evo,Quick Mill Vetrano 2B Evo,Quick Mill,machine,91,scored,0.9,,,,Rotary,,3 L,,https://coffee-review.com/gear/quick-mill-vetrano-2b-evo/
+quick-mill-vetrano-design,Quick Mill Vetrano Design,Quick Mill,machine,85,scored,0.78,,,,,,3 L,,https://coffee-review.com/gear/quick-mill-vetrano-design/
+rancilio-classe-5-st,Rancilio Classe 5 ST,Rancilio,machine,69,scored,0.9,,,,Vibration,,2L,110V-120V (US),https://coffee-review.com/gear/rancilio-classe-5-st/
 rancilio-classe-5-usb,Rancilio Classe 5 USB,Rancilio,machine,84,scored,0.95,,,,Rotary,,,2050 W,https://coffee-review.com/gear/rancilio-classe-5-usb/
-rancilio-classe-5-usb-crono,Rancilio Classe 5 USB Crono,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-5-usb-crono/
-rancilio-classe-5-usb-tall,Rancilio Classe 5 USB Tall,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-5-usb-tall/
-rancilio-classe-7-isteam,Rancilio Classe 7 iSteam,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-7-isteam/
-rancilio-classe-7-usb,Rancilio Classe 7 USB,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-7-usb/
-rancilio-classe-7s,Rancilio Classe 7S (3 Group),Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-7s/
+rancilio-classe-5-usb-crono,Rancilio Classe 5 USB Crono,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-5-usb-crono/
+rancilio-classe-5-usb-tall,Rancilio Classe 5 USB Tall,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-5-usb-tall/
+rancilio-classe-7-isteam,Rancilio Classe 7 iSteam,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-7-isteam/
+rancilio-classe-7-usb,Rancilio Classe 7 USB,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-7-usb/
+rancilio-classe-7s,Rancilio Classe 7S (3 Group),Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-7s/
 rancilio-classe-8,Rancilio Classe 8,Rancilio,machine,84,scored,0.95,,,,Rotary,,,2500 W,https://coffee-review.com/gear/rancilio-classe-8/
-rancilio-classe-9s,Rancilio CLASSE 9s,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-9s/
-rancilio-egro-mode-pro-milk,Rancilio Egro Mode Pro Milk,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-mode-pro-milk/
-rancilio-egro-next-top-milk,Rancilio Egro Next Top Milk,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-next-top-milk/
-rancilio-egro-one-top-milk,Rancilio Egro One Top Milk,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-top-milk/
-rancilio-egro-one-top-milk-xp,Rancilio Egro One Top Milk XP,Rancilio,machine,,commercial,0.5,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-top-milk-xp/
-rancilio-egro-one-touch-pure,Rancilio Egro One Touch Pure,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-touch-pure/
-rancilio-egro-one-touch-quick-milk,Rancilio Egro One Touch Quick Milk,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-touch-quick-milk/
-rancilio-invicta,Rancilio Invicta,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-invicta/
+rancilio-classe-9s,Rancilio CLASSE 9s,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-classe-9s/
+rancilio-egro-mode-pro-milk,Rancilio Egro Mode Pro Milk,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-mode-pro-milk/
+rancilio-egro-next-top-milk,Rancilio Egro Next Top Milk,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-next-top-milk/
+rancilio-egro-one-top-milk,Rancilio Egro One Top Milk,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-top-milk/
+rancilio-egro-one-top-milk-xp,Rancilio Egro One Top Milk XP,Rancilio,machine,71,scored,0.5,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-top-milk-xp/
+rancilio-egro-one-touch-pure,Rancilio Egro One Touch Pure,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-touch-pure/
+rancilio-egro-one-touch-quick-milk,Rancilio Egro One Touch Quick Milk,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-egro-one-touch-quick-milk/
+rancilio-invicta,Rancilio Invicta,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-invicta/
 rancilio-kryo-65-at-commercial,Rancilio KRYO 65 AT Commercial Espresso Grinder,Rancilio,grinder,65,scored,0.65,,,,,,,,https://coffee-review.com/gear/rancilio-kryo-65-at-commercial/
-rancilio-rs1,Rancilio RS1,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-rs1/
+rancilio-rs1,Rancilio RS1,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-rs1/
 rancilio-silvia,Rancilio Silvia,Rancilio,machine,58,scored,1.0,Single boiler (insulated brass),Thermostat,58 mm,Vibration pump,Separate,67.6 fl oz (2 L),1000 W (120 V),https://coffee-review.com/gear/rancilio-silvia/
 rancilio-silvia-pro-x,Rancilio Silvia Pro X,Rancilio,machine,82,scored,1.0,"Dual boiler (0.3 L insulated brass brew, 1.0 L insulated stainless steel steam)",Dual PID with digital display,58 mm,Dual vibration pumps,Separate,67.6 fl oz (2 L),950–1000 W (120 V),https://coffee-review.com/gear/rancilio-silvia-pro-x/
-rancilio-specialty-invicta-commercial,Rancilio Specialty Invicta Commercial Espresso Machine,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-specialty-invicta-commercial/
-rancilio-specialty-rs1,Rancilio Specialty RS1,Rancilio,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-specialty-rs1/
-rancilio-type-l6,Rancilio Type L6,Rancilio,machine,70,scored,0.675,,,,Rotary,,,1900 W,https://coffee-review.com/gear/rancilio-type-l6/
-rocket-appartamento-serie-nera,Rocket Appartamento Serie Nera,Rocket,machine,72,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rocket-appartamento-serie-nera/
-rocket-appartamento-tca,Rocket Appartamento TCA,Rocket,machine,76,scored,1.0,Heat exchanger (1.8 L insulated copper & brass boiler),4-level Temperature Control Adjustment (0.9–1.2 bar) + LED status & 30-min standby,58 mm Rocket commercial portafilter,Vibration pump,Separate,2.5 L removable reservoir,1200 W – 1350 W (115 V / 230 V),https://coffee-review.com/gear/rocket-appartamento-tca/
-rocket-bicocca,Rocket Bicocca,Rocket,machine,93,scored,0.95,,,,Rotary,,,1550 W,https://coffee-review.com/gear/rocket-bicocca/
-rocket-boxer-machine,Rocket BOXER 1 Group Machine,Rocket,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-boxer-machine/
-rocket-cinquantotto-r58,Rocket Cinquantotto R58,Rocket,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-cinquantotto-r58/
+rancilio-specialty-invicta-commercial,Rancilio Specialty Invicta Commercial Espresso Machine,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-specialty-invicta-commercial/
+rancilio-specialty-rs1,Rancilio Specialty RS1,Rancilio,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rancilio-specialty-rs1/
+rancilio-type-l6,Rancilio Type L6,Rancilio,machine,70,scored,0.68,,,,Rotary,,,1900 W,https://coffee-review.com/gear/rancilio-type-l6/
 rocket-appartamento,Rocket Espresso Appartamento,Rocket,machine,74,scored,1.0,Heat exchanger (1.8 L copper boiler),Pressurestat,58 mm (E61 group),Vibration pump,Separate,84.5 fl oz (2.5 L),1200 W (110–120 V),https://coffee-review.com/gear/rocket-appartamento/
-rocket-appartamento-6fa311ccba,Rocket Espresso Appartamento,Rocket,machine,72,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rocket-appartamento-6fa311ccba/
-rocket-appartamento-2-0,Rocket Espresso Appartamento 2.0,Rocket,machine,72,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rocket-appartamento-2-0/
+rocket-appartamento-2-0,Rocket Espresso Appartamento 2.0,Rocket,machine,72,scored,0.9,,,,Vibration,,84.53 fl-oz,110V-120V (US),https://coffee-review.com/gear/rocket-appartamento-2-0/
+rocket-appartamento-6fa311ccba,Rocket Espresso Appartamento,Rocket,machine,72,scored,0.9,,,,Vibration,,84.53 fl-oz,110V-120V (US),https://coffee-review.com/gear/rocket-appartamento-6fa311ccba/
+rocket-appartamento-serie-nera,Rocket Appartamento Serie Nera,Rocket,machine,72,scored,0.9,,,,Vibration,,2.5 L,,https://coffee-review.com/gear/rocket-appartamento-serie-nera/
+rocket-appartamento-tca,Rocket Appartamento TCA,Rocket,machine,76,scored,1.0,Heat exchanger (1.8 L insulated copper & brass boiler),4-level Temperature Control Adjustment (0.9–1.2 bar) + LED status & 30-min standby,58 mm Rocket commercial portafilter,Vibration pump,Separate,2.5 L removable reservoir,1200 W – 1350 W (115 V / 230 V),https://coffee-review.com/gear/rocket-appartamento-tca/
+rocket-bicocca,Rocket Bicocca,Rocket,machine,93,scored,0.95,,,,Rotary,,1.8 L,1550 W,https://coffee-review.com/gear/rocket-bicocca/
+rocket-boxer-machine,Rocket BOXER 1 Group Machine,Rocket,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-boxer-machine/
+rocket-cinquantotto-r58,Rocket Cinquantotto R58,Rocket,machine,91,scored,0.9,,,,Rotary,,2.5 L,,https://coffee-review.com/gear/rocket-cinquantotto-r58/
 rocket-espresso-doppia,Rocket Espresso Doppia,Rocket,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-espresso-doppia/
 rocket-espresso-giotto-evoluzione-type-r,Rocket Espresso Giotto Evoluzione Type R,Rocket,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-espresso-giotto-evoluzione-type-r/
-rocket-giotto-fast-r,Rocket Espresso Giotto FAST R,Rocket,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-giotto-fast-r/
-rocket-giotto-fast-v,Rocket Espresso Giotto FAST V,Rocket,machine,68,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rocket-giotto-fast-v/
 rocket-espresso-mozzafiato,Rocket Espresso Mozzafiato,Rocket,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-espresso-mozzafiato/
-rocket-mozzafiato-fast-r,Rocket Espresso Mozzafiato FAST R,Rocket,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-mozzafiato-fast-r/
-rocket-mozzafiato-fast-v,Rocket Espresso Mozzafiato FAST V,Rocket,machine,68,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rocket-mozzafiato-fast-v/
-rocket-porta-via-portable,Rocket Espresso Porta Via Portable,Rocket,machine,77,scored,0.75,,,,Vibration,,,,https://coffee-review.com/gear/rocket-porta-via-portable/
-rocket-r58-tune,Rocket Espresso R58 TUNE,Rocket,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-r58-tune/
-rocket-espresso-re-a,Rocket Espresso RE A 2 Group,Rocket,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rocket-espresso-re-a/
+rocket-espresso-re-a,Rocket Espresso RE A 2 Group,Rocket,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rocket-espresso-re-a/
+rocket-giotto-fast-r,Rocket Espresso Giotto FAST R,Rocket,machine,82,scored,0.9,,,,Rotary,,1.8 L,,https://coffee-review.com/gear/rocket-giotto-fast-r/
+rocket-giotto-fast-v,Rocket Espresso Giotto FAST V,Rocket,machine,68,scored,0.9,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/rocket-giotto-fast-v/
 rocket-mozzafiato-cronometro-r,Rocket Mozzafiato Cronometro R,Rocket,machine,89,scored,1.0,Heat exchanger (1.8 L insulated copper boiler with 9 mm brass end plates),Hidden digital PID controller (behind drip tray) + flush front digital shot timer,58 mm Rocket commercial brass portafilter,"Rotary pump (quiet commercial rotary, switchable tank or direct water line)",Separate,2.5 L removable reservoir (or direct plumb-in),1350 W (220–240 V EU; 1200–1350 W US),https://coffee-review.com/gear/rocket-mozzafiato-cronometro-r/
-rocket-mozzafiato-cronometro-v,Rocket Mozzafiato Cronometro V,Rocket,machine,72,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/rocket-mozzafiato-cronometro-v/
-rocket-r-60v-pressure-profiling,Rocket R 60V (Pressure Profiling),Rocket,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-r-60v-pressure-profiling/
+rocket-mozzafiato-cronometro-v,Rocket Mozzafiato Cronometro V,Rocket,machine,72,scored,0.9,,,,Vibration,,2.5 L,,https://coffee-review.com/gear/rocket-mozzafiato-cronometro-v/
+rocket-mozzafiato-fast-r,Rocket Espresso Mozzafiato FAST R,Rocket,machine,82,scored,0.9,,,,Rotary,,1.8 L,,https://coffee-review.com/gear/rocket-mozzafiato-fast-r/
+rocket-mozzafiato-fast-v,Rocket Espresso Mozzafiato FAST V,Rocket,machine,68,scored,0.9,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/rocket-mozzafiato-fast-v/
+rocket-porta-via-portable,Rocket Espresso Porta Via Portable,Rocket,machine,77,scored,0.75,,,,Vibration,,,,https://coffee-review.com/gear/rocket-porta-via-portable/
+rocket-r-60v-pressure-profiling,Rocket R 60V (Pressure Profiling),Rocket,machine,91,scored,0.9,,,,Rotary,,2.5 L,,https://coffee-review.com/gear/rocket-r-60v-pressure-profiling/
 rocket-r-9v,Rocket R 9V Espresso Machine,Rocket,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-r-9v/
-rocket-r-cinquantotto,Rocket R Cinquantotto,Rocket,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/rocket-r-cinquantotto/
-rocket-r-nine-one,Rocket R Nine One,Rocket,machine,93,scored,0.95,,,,Rotary,,,1600 W,https://coffee-review.com/gear/rocket-r-nine-one/
-rocket-r9-machine,Rocket R9 2 Group Machine,Rocket,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/rocket-r9-machine/
-saeco-spidem-cappuccino-instantly,Saeco Spidem Cappuccino Instantly,Saeco,machine,51,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/saeco-spidem-cappuccino-instantly/
-sanremo-cafe-racer,Sanremo Cafe Racer,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-cafe-racer/
+rocket-r-cinquantotto,Rocket R Cinquantotto,Rocket,machine,91,scored,0.9,,,,Rotary,,2.5 L,,https://coffee-review.com/gear/rocket-r-cinquantotto/
+rocket-r-nine-one,Rocket R Nine One,Rocket,machine,93,scored,0.95,,,,Rotary,,2.5 L,1600 W,https://coffee-review.com/gear/rocket-r-nine-one/
+rocket-r58-tune,Rocket Espresso R58 TUNE,Rocket,machine,91,scored,0.9,,,,Rotary,,1.9 L,,https://coffee-review.com/gear/rocket-r58-tune/
+rocket-r9-machine,Rocket R9 2 Group Machine,Rocket,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/rocket-r9-machine/
+saeco-spidem-cappuccino-instantly,Saeco Spidem Cappuccino Instantly,Saeco,machine,51,scored,0.9,,,,Vibration,,1.7 L,,https://coffee-review.com/gear/saeco-spidem-cappuccino-instantly/
+sanremo-cafe-racer,Sanremo Cafe Racer,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-cafe-racer/
 sanremo-capri,Sanremo Capri,Sanremo,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/sanremo-capri/
-sanremo-cube,Sanremo Cube,Sanremo,machine,86,scored,0.95,,,,Rotary,,,2500 W,https://coffee-review.com/gear/sanremo-cube/
+sanremo-cube,Sanremo Cube,Sanremo,machine,86,scored,0.95,,,,Rotary,,1.8 L,2500 W,https://coffee-review.com/gear/sanremo-cube/
 sanremo-d8-one,Sanremo D8 One,Sanremo,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/sanremo-d8-one/
-sanremo-f18,Sanremo F18,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-f18/
-sanremo-f18-sb,Sanremo F18 SB,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-f18-sb/
-sanremo-napoli-lever,Sanremo Napoli Lever 2 Group,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-napoli-lever/
-sanremo-opera,Sanremo Opera,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-opera/
+sanremo-f18,Sanremo F18,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-f18/
+sanremo-f18-sb,Sanremo F18 SB,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-f18-sb/
+sanremo-napoli-lever,Sanremo Napoli Lever 2 Group,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-napoli-lever/
+sanremo-opera,Sanremo Opera,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-opera/
 sanremo-opera-2-0,Sanremo Opera 2.0,Sanremo,machine,95,scored,0.9,,,,Gear,,,,https://coffee-review.com/gear/sanremo-opera-2-0/
 sanremo-torino,Sanremo Torino,Sanremo,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/sanremo-torino/
 sanremo-verde-tcs,Sanremo Verde TCS,Sanremo,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/sanremo-verde-tcs/
 sanremo-verona-rs,Sanremo Verona RS,Sanremo,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/sanremo-verona-rs/
-sanremo-you,Sanremo YOU,Sanremo,machine,95,scored,0.95,,,,Rotary,,,5400 W,https://coffee-review.com/gear/sanremo-you/
-sanremo-zoe,Sanremo Zoe,Sanremo,machine,,commercial,0.1,,,,,,,2500 W,https://coffee-review.com/gear/sanremo-zoe/
-sanremo-zoe-competition,Sanremo Zoe Competition,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-zoe-competition/
-sanremo-zoe-new,Sanremo Zoe New 2 Group,Sanremo,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-zoe-new/
-schaerer-coffee-art-plus,Schaerer Coffee Art Plus,Schaerer,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/schaerer-coffee-art-plus/
-slayer-espresso,Slayer Espresso 1 Group,Slayer,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/slayer-espresso/
+sanremo-you,Sanremo YOU,Sanremo,machine,95,scored,0.95,,,,Rotary,,2.0 L,5400 W,https://coffee-review.com/gear/sanremo-you/
+sanremo-zoe,Sanremo Zoe,Sanremo,machine,55,scored,0.1,,,,,,,2500 W,https://coffee-review.com/gear/sanremo-zoe/
+sanremo-zoe-competition,Sanremo Zoe Competition,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-zoe-competition/
+sanremo-zoe-new,Sanremo Zoe New 2 Group,Sanremo,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/sanremo-zoe-new/
+schaerer-coffee-art-plus,Schaerer Coffee Art Plus,Schaerer,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/schaerer-coffee-art-plus/
+slayer-espresso,Slayer Espresso 1 Group,Slayer,machine,91,scored,0.9,,,,Rotary,,2.5 L,,https://coffee-review.com/gear/slayer-espresso/
 slayer-espresso-v3,Slayer Espresso V3,Slayer,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/slayer-espresso-v3/
-slayer-steam-ep,Slayer Steam EP,Slayer,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/slayer-steam-ep/
-slayer-steam-lp,Slayer Steam LP,Slayer,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/slayer-steam-lp/
-slayer-steam-single,Slayer Steam Single,Slayer,machine,94,scored,0.95,,,,Rotary,,,6000 W,https://coffee-review.com/gear/slayer-steam-single/
-smeg-ecf02,SMEG ECF02,SMEG,machine,37,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/smeg-ecf02/
-smeg-ecf03,SMEG ECF03,SMEG,machine,47,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/smeg-ecf03/
-smeg-egf03,SMEG EGF03,SMEG,machine,55,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/smeg-egf03/
-solis-barista-perfetta-plus,Solis Barista Perfetta Plus,Solis,machine,55,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/solis-barista-perfetta-plus/
-solis-grind-infuse-perfetta,Solis Grind & Infuse Perfetta Espresso Machine (Silver),Solis,machine,50,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/solis-grind-infuse-perfetta/
-solis-grind-and-infuse-perfetta,Solis Grind and Infuse Perfetta,Solis,machine,62,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/solis-grind-and-infuse-perfetta/
-stone-lite,Stone Lite,Stone,machine,64,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/stone-lite/
-synesso-es1,Synesso ES1,Synesso,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/synesso-es1/
-synesso-mvp,Synesso MVP,Synesso,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/synesso-mvp/
+slayer-steam-ep,Slayer Steam EP,Slayer,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/slayer-steam-ep/
+slayer-steam-lp,Slayer Steam LP,Slayer,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/slayer-steam-lp/
+slayer-steam-single,Slayer Steam Single,Slayer,machine,94,scored,0.95,,,,Rotary,,2.5 L,6000 W,https://coffee-review.com/gear/slayer-steam-single/
+smeg-ecf02,SMEG ECF02,SMEG,machine,37,scored,0.95,,,,Vibration,,1.1 L,120V,https://coffee-review.com/gear/smeg-ecf02/
+smeg-ecf03,SMEG ECF03,SMEG,machine,47,scored,0.95,,,,Vibration,,1.4 L,120V,https://coffee-review.com/gear/smeg-ecf03/
+smeg-egf03,SMEG EGF03,SMEG,machine,55,scored,0.95,,,,Vibration,Yes,2.4 L,,https://coffee-review.com/gear/smeg-egf03/
+solis-barista-perfetta-plus,Solis Barista Perfetta Plus,Solis,machine,55,scored,0.9,,,,Vibration,,1.7L,120V,https://coffee-review.com/gear/solis-barista-perfetta-plus/
+solis-grind-and-infuse-perfetta,Solis Grind and Infuse Perfetta,Solis,machine,62,scored,0.9,,,,Vibration,Yes,2.6L,120V,https://coffee-review.com/gear/solis-grind-and-infuse-perfetta/
+solis-grind-infuse-perfetta,Solis Grind & Infuse Perfetta Espresso Machine (Silver),Solis,machine,50,scored,0.95,,,,Vibration,,2.6 L,,https://coffee-review.com/gear/solis-grind-infuse-perfetta/
+stone-lite,Stone Lite,Stone,machine,64,scored,0.9,,,,Vibration,,40.6 oz,,https://coffee-review.com/gear/stone-lite/
+synesso-es1,Synesso ES1,Synesso,machine,91,scored,0.9,,,,Rotary,,2.4 L,,https://coffee-review.com/gear/synesso-es1/
+synesso-mvp,Synesso MVP,Synesso,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/synesso-mvp/
 synesso-mvp-hydra,Synesso MVP Hydra,Synesso,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/synesso-mvp-hydra/
 synesso-mvp1-hydra,Synesso MVP1 Hydra,Synesso,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/synesso-mvp1-hydra/
-synesso-s200,Synesso S200 2 Group,Synesso,machine,,commercial,0.175,,,,Rotary,,,5400 W,https://coffee-review.com/gear/synesso-s200/
-synesso-s300,Synesso S300,Synesso,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/synesso-s300/
+synesso-s200,Synesso S200 2 Group,Synesso,machine,59,scored,0.17,,,,Rotary,,,5400 W,https://coffee-review.com/gear/synesso-s200/
+synesso-s300,Synesso S300,Synesso,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/synesso-s300/
 timemore-electric-sculptor-78s,TIMEMORE Electric Coffee Grinder Sculptor 78s,Timemore,grinder,74,scored,0.65,,,,,,,,https://coffee-review.com/gear/timemore-electric-sculptor-78s/
 timemore-sculptor-064s,Timemore Sculptor 064S,Timemore,grinder,70,scored,1.0,,,,,,,150 W brushless motor (variable 800–1200 RPM),https://coffee-review.com/gear/timemore-sculptor-064s/
 timemore-sculptor-078s,Timemore Sculptor 078S,Timemore,grinder,89,scored,1.0,,,,,,,"400 W brushless motor (variable 800–1,400 RPM PID)",https://coffee-review.com/gear/timemore-sculptor-078s/
-torre-pierino-e61-pid-profiling-750cc-saturated-boiler,Torre Pierino e61 PID Profiling 750cc Saturated Boiler,Torre,machine,58,scored,0.675,,PID,,Vibration,,,,https://coffee-review.com/gear/torre-pierino-e61-pid-profiling-750cc-saturated-boiler/
+torre-pierino-e61-pid-profiling-750cc-saturated-boiler,Torre Pierino e61 PID Profiling 750cc Saturated Boiler,Torre,machine,58,scored,0.68,,PID,,Vibration,,,,https://coffee-review.com/gear/torre-pierino-e61-pid-profiling-750cc-saturated-boiler/
 tuni-g3,Tuni G3,Tuni,grinder,61,scored,0.75,,,,,,,250 W (120 V),https://coffee-review.com/gear/tuni-g3/
 turin-axis-lever,Turin Axis Lever,Turin,machine,64,scored,0.8,,,,,,,"120V, 180W",https://coffee-review.com/gear/turin-axis-lever/
 turin-df54,Turin DF54,Turin,grinder,63,scored,1.0,,,,,,,150 W AC motor,https://coffee-review.com/gear/turin-df54/
@@ -624,53 +627,53 @@ turin-df64-gen-2,Turin DF64 Gen 2,Turin,grinder,74,scored,1.0,,,,,,,"250 W (1,40
 turin-df64v,Turin DF64V,Turin,grinder,76,scored,1.0,,,,,,,"300 W DC brushless motor (variable 600–1,800 RPM)",https://coffee-review.com/gear/turin-df64v/
 turin-df83v,Turin DF83V,Turin,grinder,92,scored,1.0,,,,,,,"680 W DC brushless motor (variable 300–1,600 RPM)",https://coffee-review.com/gear/turin-df83v/
 turin-legato-v2,Turin Legato V2,Turin,machine,69,scored,0.95,Single boiler (0.55 L stainless steel brew boiler) + independent steam element,PID digital controller with built-in shot timer,58 mm,15 bar vibration pump with front pressure gauge,,57.5 fl oz (1.7 L) removable,1500 W (120 V),https://coffee-review.com/gear/turin-legato-v2/
-unic-aura,UNIC Aura Espresso Machine,UNIC,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/unic-aura/
-unic-classic-volumetric,UNIC Classic 1 Group Volumetric Espresso Machine,UNIC,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/unic-classic-volumetric/
-unic-stella-epic-dosamat,Unic Stella Epic Dosamat 2 Group,UNIC,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/unic-stella-epic-dosamat/
-unic-tango-ace-superautomatic,UNIC Tango Ace Superautomatic Espresso Machine,UNIC,machine,,commercial,0.25,,,,,,,,https://coffee-review.com/gear/unic-tango-ace-superautomatic/
-unic-tango-duo-st,UNIC Tango Duo ST,UNIC,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/unic-tango-duo-st/
-unic-tango-solo-st,UNIC Tango Solo ST,UNIC,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/unic-tango-solo-st/
+unic-aura,UNIC Aura Espresso Machine,UNIC,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/unic-aura/
+unic-classic-volumetric,UNIC Classic 1 Group Volumetric Espresso Machine,UNIC,machine,52,scored,0.0,,,,,,,,https://coffee-review.com/gear/unic-classic-volumetric/
+unic-stella-epic-dosamat,Unic Stella Epic Dosamat 2 Group,UNIC,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/unic-stella-epic-dosamat/
+unic-tango-ace-superautomatic,UNIC Tango Ace Superautomatic Espresso Machine,UNIC,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/unic-tango-ace-superautomatic/
+unic-tango-duo-st,UNIC Tango Duo ST,UNIC,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/unic-tango-duo-st/
+unic-tango-solo-st,UNIC Tango Solo ST,UNIC,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/unic-tango-solo-st/
 varia-vs3-gen-2,Varia VS3 Gen 2,Varia,grinder,59,scored,1.0,,,,,,,100 W DC motor with stainless steel gearbox (190 RPM no-load / 170 RPM load),https://coffee-review.com/gear/varia-vs3-gen-2/
 vibiemme-black-moon,Vibiemme Black Moon 1 Group,Vibiemme,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/vibiemme-black-moon/
-vibiemme-domobar,Vibiemme Domobar,Vibiemme,machine,59,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/vibiemme-domobar/
-vibiemme-domobar-junior-2b,Vibiemme Domobar Junior 2B,Vibiemme,machine,76,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/vibiemme-domobar-junior-2b/
-vibiemme-domobar-super-2b,Vibiemme Domobar Super 2B,Vibiemme,machine,85,scored,0.775,,,,Rotary,,,,https://coffee-review.com/gear/vibiemme-domobar-super-2b/
+vibiemme-domobar,Vibiemme Domobar,Vibiemme,machine,59,scored,0.9,,,,Vibration,,1.7 L,,https://coffee-review.com/gear/vibiemme-domobar/
+vibiemme-domobar-junior-2b,Vibiemme Domobar Junior 2B,Vibiemme,machine,76,scored,0.78,,,,Vibration,,2.5 L,,https://coffee-review.com/gear/vibiemme-domobar-junior-2b/
+vibiemme-domobar-super-2b,Vibiemme Domobar Super 2B,Vibiemme,machine,85,scored,0.78,,,,Rotary,,4 L,,https://coffee-review.com/gear/vibiemme-domobar-super-2b/
 vibiemme-lollo-automatic,Vibiemme Lollo 1 Group Automatic,Vibiemme,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/vibiemme-lollo-automatic/
-vibiemme-replica-2b,Vibiemme Replica 2B 2 group,Vibiemme,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/vibiemme-replica-2b/
-vibiemme-tecnique,Vibiemme TECNIQUE 2 Group,Vibiemme,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/vibiemme-tecnique/
+vibiemme-replica-2b,Vibiemme Replica 2B 2 group,Vibiemme,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/vibiemme-replica-2b/
+vibiemme-tecnique,Vibiemme TECNIQUE 2 Group,Vibiemme,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/vibiemme-tecnique/
 victoria-arduino-adonis,Victoria Arduino Adonis,Victoria Arduino,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/victoria-arduino-adonis/
 victoria-arduino-athena-leva,Victoria Arduino Athena Leva,Victoria Arduino,machine,73,scored,0.9,,,,,,,,https://coffee-review.com/gear/victoria-arduino-athena-leva/
-victoria-arduino-athena-leva-commercial-lever,Victoria Arduino Athena Leva Commercial Lever,Victoria Arduino,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/victoria-arduino-athena-leva-commercial-lever/
-victoria-arduino-black-eagle-maverick,Victoria Arduino Black Eagle Maverick,Victoria Arduino,machine,,commercial,0.225,,,,Rotary,,,6500 W,https://coffee-review.com/gear/victoria-arduino-black-eagle-maverick/
-victoria-arduino-black-eagle-maverick-gravi-hg,Victoria Arduino Black Eagle Maverick Gravi HG,Victoria Arduino,machine,,commercial,0.225,,,,Rotary,,,6500 W,https://coffee-review.com/gear/victoria-arduino-black-eagle-maverick-gravi-hg/
-victoria-arduino-e1-prima,Victoria Arduino E1 Prima,Victoria Arduino,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/victoria-arduino-e1-prima/
-victoria-arduino-eagle-one,Victoria Arduino Eagle One,Victoria Arduino,machine,,commercial,0.05,,,,,,,,https://coffee-review.com/gear/victoria-arduino-eagle-one/
+victoria-arduino-athena-leva-commercial-lever,Victoria Arduino Athena Leva Commercial Lever,Victoria Arduino,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/victoria-arduino-athena-leva-commercial-lever/
+victoria-arduino-black-eagle-maverick,Victoria Arduino Black Eagle Maverick,Victoria Arduino,machine,61,scored,0.23,,,,Rotary,,,6500 W,https://coffee-review.com/gear/victoria-arduino-black-eagle-maverick/
+victoria-arduino-black-eagle-maverick-gravi-hg,Victoria Arduino Black Eagle Maverick Gravi HG,Victoria Arduino,machine,61,scored,0.23,,,,Rotary,,,6500 W,https://coffee-review.com/gear/victoria-arduino-black-eagle-maverick-gravi-hg/
+victoria-arduino-e1-prima,Victoria Arduino E1 Prima,Victoria Arduino,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/victoria-arduino-e1-prima/
+victoria-arduino-eagle-one,Victoria Arduino Eagle One,Victoria Arduino,machine,53,scored,0.05,,,,,,,,https://coffee-review.com/gear/victoria-arduino-eagle-one/
 victoria-arduino-eagle-one-prima,Victoria Arduino Eagle One Prima,Victoria Arduino,machine,73,scored,0.6,,,,,,,1600 W,https://coffee-review.com/gear/victoria-arduino-eagle-one-prima/
 victoria-arduino-eagle-tempo,Victoria Arduino Eagle Tempo,Victoria Arduino,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/victoria-arduino-eagle-tempo/
-victoria-arduino-eagle-tempo-digit,Victoria Arduino Eagle Tempo Digit,Victoria Arduino,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/victoria-arduino-eagle-tempo-digit/
+victoria-arduino-eagle-tempo-digit,Victoria Arduino Eagle Tempo Digit,Victoria Arduino,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/victoria-arduino-eagle-tempo-digit/
 victoria-arduino-theresia,Victoria Arduino Theresia,Victoria Arduino,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/victoria-arduino-theresia/
 victoria-arduino-va358-white-eagle-t3,Victoria Arduino VA358 White Eagle T3,Victoria Arduino,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/victoria-arduino-va358-white-eagle-t3/
 victoria-arduino-va388-black-eagle-gravimetric,Victoria Arduino VA388 Black Eagle Gravimetric,Victoria Arduino,machine,95,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/victoria-arduino-va388-black-eagle-gravimetric/
 victoria-arduino-venus-bar,Victoria Arduino Venus Bar,Victoria Arduino,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/victoria-arduino-venus-bar/
-victoria-arduino-venus-family,Victoria Arduino Venus Family,Victoria Arduino,machine,63,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/victoria-arduino-venus-family/
-wacaco-picopresso,Wacaco Picopresso,Wacaco,machine,,insufficient-data,0.45,Non-electric (filled directly with boiling water from kettle),Manual kettle water temperature & preheating,52 mm naked stainless steel portafilter (18 g unpressurized basket),Manual fold-out hand piston (up to 18 bar max),Separate (requires fine espresso hand grinder),80 ml insulated water chamber,"None (non-electric, zero batteries)",https://coffee-review.com/gear/wacaco-picopresso/
-wega-atlas-evd-compact,Wega Atlas EVD Compact,Wega,machine,,commercial,0.05,,,,,,,3000 W,https://coffee-review.com/gear/wega-atlas-evd-compact/
-wega-mini-nova-classic,Wega Mini Nova Classic,Wega,machine,71,scored,0.775,,,,Vibration,,,,https://coffee-review.com/gear/wega-mini-nova-classic/
-wega-novecento,Wega Novecento,Wega,machine,75,scored,1.0,,,,Vibration,,,1500 W,https://coffee-review.com/gear/wega-novecento/
+victoria-arduino-venus-family,Victoria Arduino Venus Family,Victoria Arduino,machine,63,scored,0.9,,,,Vibration,,2.3 L,,https://coffee-review.com/gear/victoria-arduino-venus-family/
+wacaco-picopresso,Wacaco Picopresso,Wacaco,machine,46,scored,0.45,Non-electric (filled directly with boiling water from kettle),Manual kettle water temperature & preheating,52 mm naked stainless steel portafilter (18 g unpressurized basket),Manual fold-out hand piston (up to 18 bar max),Separate (requires fine espresso hand grinder),80 ml insulated water chamber,"None (non-electric, zero batteries)",https://coffee-review.com/gear/wacaco-picopresso/
+wega-atlas-evd-compact,Wega Atlas EVD Compact,Wega,machine,53,scored,0.05,,,,,,,3000 W,https://coffee-review.com/gear/wega-atlas-evd-compact/
+wega-mini-nova-classic,Wega Mini Nova Classic,Wega,machine,71,scored,0.78,,,,Vibration,,1.7 L,,https://coffee-review.com/gear/wega-mini-nova-classic/
+wega-novecento,Wega Novecento,Wega,machine,75,scored,1.0,,,,Vibration,,2.5 L,1500 W,https://coffee-review.com/gear/wega-novecento/
 wega-pegaso,Wega Pegaso,Wega,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/wega-pegaso/
-wega-polaris-tron,Wega Polaris Tron,Wega,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/wega-polaris-tron/
-wega-rover-evd,Wega Rover EVD,Wega,machine,,commercial,0.175,,,,Rotary,,,3400 W,https://coffee-review.com/gear/wega-rover-evd/
-wega-urban,Wega Urban,Wega,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/wega-urban/
-wega-w-bar-pro,Wega W Bar Pro,Wega,machine,,commercial,0.0,,,,,,,,https://coffee-review.com/gear/wega-w-bar-pro/
-wega-w-mini,Wega W Mini,Wega,machine,68,scored,0.825,,,,Vibration,,2.5 L,1350 W,https://coffee-review.com/gear/wega-w-mini/
-wmf-1200s,WMF 1200S Coffee Machine,WMF,machine,57,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/wmf-1200s/
-wmf-1300-s,WMF 1300 S Coffee Machine,WMF,machine,57,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/wmf-1300-s/
-wmf-1500-s-plus,WMF 1500 S+ Coffee Machine,WMF,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/wmf-1500-s-plus/
+wega-polaris-tron,Wega Polaris Tron,Wega,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/wega-polaris-tron/
+wega-rover-evd,Wega Rover EVD,Wega,machine,59,scored,0.17,,,,Rotary,,,3400 W,https://coffee-review.com/gear/wega-rover-evd/
+wega-urban,Wega Urban,Wega,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/wega-urban/
+wega-w-bar-pro,Wega W Bar Pro,Wega,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/wega-w-bar-pro/
+wega-w-mini,Wega W Mini,Wega,machine,68,scored,0.82,,,,Vibration,,2.5 L,1350 W,https://coffee-review.com/gear/wega-w-mini/
+wmf-1200s,WMF 1200S Coffee Machine,WMF,machine,57,scored,0.9,,,,Vibration,,4.5 L,,https://coffee-review.com/gear/wmf-1200s/
+wmf-1300-s,WMF 1300 S Coffee Machine,WMF,machine,57,scored,0.9,,,,Vibration,,4.0 L,,https://coffee-review.com/gear/wmf-1300-s/
+wmf-1500-s-plus,WMF 1500 S+ Coffee Machine,WMF,machine,57,scored,0.9,,,,Rotary,,4.5 L,,https://coffee-review.com/gear/wmf-1500-s-plus/
 wmf-5000-s-plus,WMF 5000 S+ Coffee Machine,WMF,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/wmf-5000-s-plus/
 wmf-8000s,WMF 8000S Coffee Machine,WMF,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/wmf-8000s/
 wmf-9000-s-plus,WMF 9000 S+,WMF,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/wmf-9000-s-plus/
-wmf-950-s-bean-to-cup,WMF 950 S Bean to Cup,WMF,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/wmf-950-s-bean-to-cup/
-wmf-elevation-10-bean-to-cup,WMF Elevation 10 Bean to Cup,WMF,machine,46,scored,0.95,,,,Vibration,,,,https://coffee-review.com/gear/wmf-elevation-10-bean-to-cup/
-wmf-peak-50-bean-to-cup,WMF Peak 50 Bean to Cup,WMF,machine,57,scored,0.9,,,,Vibration,,,,https://coffee-review.com/gear/wmf-peak-50-bean-to-cup/
+wmf-950-s-bean-to-cup,WMF 950 S Bean to Cup,WMF,machine,46,scored,0.95,,,,Vibration,,1.8 L,,https://coffee-review.com/gear/wmf-950-s-bean-to-cup/
+wmf-elevation-10-bean-to-cup,WMF Elevation 10 Bean to Cup,WMF,machine,46,scored,0.95,,,,Vibration,,2.0 L,,https://coffee-review.com/gear/wmf-elevation-10-bean-to-cup/
+wmf-peak-50-bean-to-cup,WMF Peak 50 Bean to Cup,WMF,machine,57,scored,0.9,,,,Vibration,,4.0 L,,https://coffee-review.com/gear/wmf-peak-50-bean-to-cup/
 xlvi-steamhammer-electronica,XLVI Steamhammer Electronica,XLVI,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/xlvi-steamhammer-electronica/
-xlvi-steamhammer-x,XLVI Steamhammer X,XLVI,machine,,commercial,0.225,,,,Rotary,,,5000 W,https://coffee-review.com/gear/xlvi-steamhammer-x/
+xlvi-steamhammer-x,XLVI Steamhammer X,XLVI,machine,61,scored,0.23,,,,Rotary,,,5000 W,https://coffee-review.com/gear/xlvi-steamhammer-x/
