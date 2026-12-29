@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-29",
+  "version": "2.7",
   "source": "https://coffee-review.com/",
   "license": "CC-BY-4.0",
-  "total_models": 678,
-  "espresso_machines": 631,
+  "total_models": 680,
+  "espresso_machines": 633,
   "coffee_grinders": 47,
-  "spec_scored_models": 678,
+  "spec_scored_models": 680,
   "brands": 104,
   "models": [
     {
@@ -8881,6 +8882,40 @@
       "water_tank": "",
       "power": "",
       "profile_url": "https://coffee-review.com/gear/quick-mill-pathfinder/"
+    },
+    {
+      "id": "quick-mill-pegaso-03035-inox",
+      "name": "Quick Mill Pegaso 03035 Inox",
+      "brand": "Quick Mill",
+      "kind": "machine",
+      "spec_score": 43,
+      "spec_score_status": "scored",
+      "spec_score_coverage": 0.55,
+      "heating": "",
+      "temperature_control": "",
+      "portafilter": "",
+      "pump": "",
+      "grinder": "",
+      "water_tank": "",
+      "power": "",
+      "profile_url": "https://coffee-review.com/gear/quick-mill-pegaso-03035-inox/"
+    },
+    {
+      "id": "quick-mill-pegaso-flow-control-pid-03035-inox",
+      "name": "Quick Mill Pegaso Flow Control PID 03035 Inox",
+      "brand": "Quick Mill",
+      "kind": "machine",
+      "spec_score": 47,
+      "spec_score_status": "scored",
+      "spec_score_coverage": 0.55,
+      "heating": "",
+      "temperature_control": "PID",
+      "portafilter": "",
+      "pump": "",
+      "grinder": "",
+      "water_tank": "",
+      "power": "",
+      "profile_url": "https://coffee-review.com/gear/quick-mill-pegaso-flow-control-pid-03035-inox/"
     },
     {
       "id": "quick-mill-pippa",
