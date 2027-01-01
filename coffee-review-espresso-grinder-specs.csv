@@ -31,6 +31,7 @@ astoria-storm,Astoria Storm,Astoria,machine,50,scored,0.0,,,,,,,,https://coffee-
 astoria-tanya,Astoria Tanya 1 Group,Astoria,machine,82,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/astoria-tanya/
 baratza-encore,Baratza Encore,Baratza,grinder,45,scored,0.65,,,,,,,,https://coffee-review.com/gear/baratza-encore/
 baratza-encore-esp,Baratza Encore ESP,Baratza,grinder,43,scored,1.0,,,,,,,70 W,https://coffee-review.com/gear/baratza-encore-esp/
+baratza-encore-esp-pro,Baratza Encore ESP Pro,Baratza,grinder,66,scored,0.85,,,,,,,120 V DC motor,https://coffee-review.com/gear/baratza-encore-esp-pro/
 baratza-sette-270wi,Baratza Sette 270Wi,Baratza,grinder,68,scored,1.0,,,,,,,240 W (120 V),https://coffee-review.com/gear/baratza-sette-270wi/
 baratza-vario-plus,Baratza Vario+,Baratza,grinder,53,scored,0.75,,,,,,,"130 W belt-driven DC motor (1,350 RPM no-load)",https://coffee-review.com/gear/baratza-vario-plus/
 barista-attitude-pilot,Barista Attitude Pilot 2 Group Espresso Machine,Barista Attitude,machine,50,scored,0.0,,,,,,,,https://coffee-review.com/gear/barista-attitude-pilot/
@@ -74,6 +75,7 @@ breville-creatista-plus,Breville Creatista Plus,Breville,machine,32,scored,0.95,
 breville-dual-boiler,Breville Dual Boiler,Breville,machine,89,scored,1.0,Dual boiler (stainless steel) with actively heated group head,"PID (brew, steam and group head)",58 mm,15 bar Italian vibration pump with OPV,Separate,84 fl oz (2.5 L),1700 W,https://coffee-review.com/gear/breville-dual-boiler/
 breville-infuser,Breville Infuser,Breville,machine,54,scored,1.0,Thermocoil with PID control,PID (±2 °C adjustable),54 mm,15 bar vibration pump with front pressure gauge,Separate,61 fl oz (1.8 L),1600 W,https://coffee-review.com/gear/breville-infuser/
 breville-oracle,Breville Oracle,Breville,machine,80,scored,0.62,,,,,Yes,,,https://coffee-review.com/gear/breville-oracle/
+breville-oracle-dual-boiler,Breville Oracle Dual Boiler,Breville,machine,87,scored,0.82,True dual boilers (simultaneous brewing and steaming),Dual PID digital temperature control,58 mm commercial portafilter,15 bar Italian pump (9 bar OPV regulated),"Baratza precision conical burrs, 45 settings (340 g bean hopper, auto grind, dose & tamp)",2.3 L (78 fl oz),1600 W (120 V),https://coffee-review.com/gear/breville-oracle-dual-boiler/
 breville-oracle-jet,Breville Oracle Jet,Breville,machine,61,scored,1.0,Dual ThermoJet heating system with ThermoJet-heated 58 mm group head,Digital PID control,58 mm,15 bar Italian vibration pump (9 bar OPV regulated),"Baratza European Precision hardened steel conical burrs, 45 settings (auto grind, dose & tamp)",77.8 fl oz (2.3 L) top-fill / removable,1800 W (120 V),https://coffee-review.com/gear/breville-oracle-jet/
 breville-oracle-touch,Breville Oracle Touch,Breville,machine,80,scored,0.62,,,,,Yes,,,https://coffee-review.com/gear/breville-oracle-touch/
 breville-smart-grinder-pro,Breville Smart Grinder Pro,Breville,grinder,49,scored,0.75,,,,,,,165 W,https://coffee-review.com/gear/breville-smart-grinder-pro/
@@ -238,7 +240,7 @@ faema-x20,Faema X20,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-revi
 faema-x30-turbosteam-s10,Faema X30 Turbosteam S10,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x30-turbosteam-s10/
 faema-x54-granditalia-milkps,Faema X54 Granditalia MilkPS,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x54-granditalia-milkps/
 faema-x60-cp10,Faema X60 CP10,Faema,machine,57,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/faema-x60-cp10/
-fellow-espresso-series-1,Fellow Espresso Series 1,Fellow,machine,77,scored,0.75,,,,Vibration,,,110-120V,https://coffee-review.com/gear/fellow-espresso-series-1/
+fellow-espresso-series-1,Fellow Espresso Series 1,Fellow,machine,72,scored,0.95,Boosted Boiler hybrid single boiler with flow-through heater,PID digital temperature control,58 mm (includes bottomless portafilter),Vibration pump with 0.1 bar custom pressure profiling,Separate,2.0 L removable tank with minimum fill sensor,1700 W (110–120 V),https://coffee-review.com/gear/fellow-espresso-series-1/
 fellow-espresso-series-1-machine,Fellow Espresso Series 1 Machine,Fellow,machine,79,scored,0.9,,,,Vibration,,2.0 L,,https://coffee-review.com/gear/fellow-espresso-series-1-machine/
 fellow-opus-2,Fellow Opus 2,Fellow,grinder,69,scored,1.0,,,,,,,140 W (120 V),https://coffee-review.com/gear/fellow-opus-2/
 fiamma-astrolab-multiboiler,Fiamma Astrolab Multiboiler,Fiamma,machine,56,scored,0.12,,,,Rotary,,,,https://coffee-review.com/gear/fiamma-astrolab-multiboiler/
@@ -272,7 +274,7 @@ gaggia-cadorna-milk,Gaggia Cadorna Milk,Gaggia,machine,40,scored,0.95,,,,,,1.5 L
 gaggia-cadorna-prestige,Gaggia Cadorna Prestige,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-cadorna-prestige/
 gaggia-cadorna-style,Gaggia Cadorna Style,Gaggia,machine,40,scored,0.95,,,,,,1.5 L,,https://coffee-review.com/gear/gaggia-cadorna-style/
 gaggia-carezza-de-luxe,Gaggia Carezza De LUXE,Gaggia,machine,52,scored,0.9,,,,Vibration,,47 oz,,https://coffee-review.com/gear/gaggia-carezza-de-luxe/
-gaggia-classic-gt,Gaggia Classic GT,Gaggia,machine,79,scored,0.9,,,,Vibration,,67.6 oz,,https://coffee-review.com/gear/gaggia-classic-gt/
+gaggia-classic-gt,Gaggia Classic GT,Gaggia,machine,83,scored,0.9,Dual boiler (brass brew boiler + stainless steel steam boiler),Dual PID (independent brew and steam PID),58 mm professional portafilter (CW510 lead-free brass group head),15 bar vibration pump with externally adjustable 6–12 bar OPV (9 bar default),Separate,2.0 L rear-mounted removable reservoir,,https://coffee-review.com/gear/gaggia-classic-gt/
 gaggia-classic-prestige,Gaggia Classic Prestige,Gaggia,machine,59,scored,0.75,,,,Vibration,,,,https://coffee-review.com/gear/gaggia-classic-prestige/
 gaggia-classic-pro,Gaggia Classic Pro,Gaggia,machine,62,scored,0.9,,,,Vibration,,72 oz,,https://coffee-review.com/gear/gaggia-classic-pro/
 gaggia-classic-pro-2019,Gaggia Classic Pro 2019,Gaggia,machine,62,scored,0.9,,,,Vibration,,72 oz,,https://coffee-review.com/gear/gaggia-classic-pro-2019/
@@ -440,6 +442,7 @@ melitta-cafina-ct8,Melitta Cafina CT8,Melitta,machine,49,scored,0.25,,,,,,,,http
 melitta-cafina-xt4,Melitta Cafina XT4,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt4/
 melitta-cafina-xt5,Melitta Cafina XT5,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt5/
 melitta-cafina-xt6,Melitta Cafina XT6,Melitta,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/melitta-cafina-xt6/
+meraki-espresso-machine,Meraki Espresso Machine,Meraki,machine,93,scored,0.95,Dual boiler (simultaneous brewing and steaming),PID digital temperature control,58 mm (E61-compatible accessories),9-bar rotary pump,Timemore-engineered stepless/45-setting conical burr grinder with integrated dose scale,2.0 L removable reservoir,1600–1800 W (110–120 V),https://coffee-review.com/gear/meraki-espresso-machine/
 meraki-gen-2,Meraki Gen 2,Meraki,machine,87,scored,0.95,,,58 mm,Rotary,,2 L,1600 W,https://coffee-review.com/gear/meraki-gen-2/
 modbar-espresso-system-av,Modbar Espresso System AV Chrome,Modbar,machine,91,scored,0.9,,,,Rotary,,,,https://coffee-review.com/gear/modbar-espresso-system-av/
 my-espressino-jetinno-jl36a,My Espressino Jetinno JL36A,My Espressino,machine,49,scored,0.25,,,,,,,,https://coffee-review.com/gear/my-espressino-jetinno-jl36a/
@@ -624,6 +627,7 @@ timemore-sculptor-078s,Timemore Sculptor 078S,Timemore,grinder,89,scored,1.0,,,,
 torre-pierino-e61-pid-profiling-750cc-saturated-boiler,Torre Pierino e61 PID Profiling 750cc Saturated Boiler,Torre,machine,58,scored,0.68,,PID,,Vibration,,,,https://coffee-review.com/gear/torre-pierino-e61-pid-profiling-750cc-saturated-boiler/
 tuni-g3,Tuni G3,Tuni,grinder,61,scored,0.75,,,,,,,250 W (120 V),https://coffee-review.com/gear/tuni-g3/
 turin-axis-lever,Turin Axis Lever,Turin,machine,64,scored,0.8,,,,,,,"120V, 180W",https://coffee-review.com/gear/turin-axis-lever/
+turin-cf64v,Turin CF64V,Turin,grinder,77,scored,0.8,,,,,,,400 W (110–120 V),https://coffee-review.com/gear/turin-cf64v/
 turin-df54,Turin DF54,Turin,grinder,63,scored,1.0,,,,,,,150 W AC motor,https://coffee-review.com/gear/turin-df54/
 turin-df64-gen-2,Turin DF64 Gen 2,Turin,grinder,74,scored,1.0,,,,,,,"250 W (1,400 RPM)",https://coffee-review.com/gear/turin-df64-gen-2/
 turin-df64v,Turin DF64V,Turin,grinder,76,scored,1.0,,,,,,,"300 W DC brushless motor (variable 600–1,800 RPM)",https://coffee-review.com/gear/turin-df64v/

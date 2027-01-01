@@ -1,7 +1,7 @@
 {
-  "title": "Home & Commercial Espresso Machine and Coffee Grinder Specifications Dataset (680 Models, v2.7, Dec 2026)",
+  "title": "Home & Commercial Espresso Machine and Coffee Grinder Specifications Dataset (684 Models, v2.8, Jan 2027)",
   "upload_type": "dataset",
-  "description": "<p>Structured open specifications dataset of <strong>680 home and commercial espresso machines and coffee grinders</strong> (633 espresso machines, 47 coffee grinders across 104 brands, 680 deterministically Spec Scored 0&ndash;100) compiled from verified manufacturer specifications by <a href=\"https://coffee-review.com/\">Coffee-Review.com</a>.</p><p>Includes heating architecture (single boiler, heat exchanger, dual boiler, ThermoJet/thermoblock), PID temperature control, pump type (rotary vs. vibration), portafilter diameter (51 mm, 52 mm, 53 mm, 54 mm, 57 mm, 58 mm), steam capability, water tank / plumb-in capacity, power ratings, dimensions, and deterministic 0&ndash;100 Spec Scores (Spec Score 1.1).</p><ul><li>Interactive Model Database: <a href=\"https://coffee-review.com/gear/catalog/\">https://coffee-review.com/gear/catalog/</a></li><li>Live Verified Deals Tracker: <a href=\"https://coffee-review.com/deals/\">https://coffee-review.com/deals/</a></li><li>Spec Score Methodology: <a href=\"https://coffee-review.com/methodology/spec-score/\">https://coffee-review.com/methodology/spec-score/</a></li><li>680-Model Data Study: <a href=\"https://coffee-review.com/guides/espresso-machine-specs-data-study/\">https://coffee-review.com/guides/espresso-machine-specs-data-study/</a></li><li>Portafilter &amp; Accessory Sizing Chart: <a href=\"https://coffee-review.com/guides/portafilter-size-chart/\">https://coffee-review.com/guides/portafilter-size-chart/</a></li><li>Free Interactive Calculators: <a href=\"https://coffee-review.com/espresso-ratio/\">Brew Ratio</a>, <a href=\"https://coffee-review.com/water-hardness/\">Water Hardness</a>, <a href=\"https://coffee-review.com/grinder-pairing/\">Grinder Pairing</a> &amp; <a href=\"https://coffee-review.com/caffeine-calculator/\">Caffeine Calculator</a></li></ul>",
+  "description": "<p>Structured open specifications dataset of <strong>684 home and commercial espresso machines and coffee grinders</strong> (635 espresso machines, 49 coffee grinders across 104 brands, 684 deterministically Spec Scored 0&ndash;100) compiled from verified manufacturer specifications by <a href=\"https://coffee-review.com/\">Coffee-Review.com</a>.</p><p><strong>New in v2.8 (Jan 2027):</strong> Added full verified 2027 flagship specifications for Fellow Espresso Series 1, Breville Oracle Dual Boiler (BES995), Gaggia Classic GT, Meraki Espresso Machine, Baratza Encore ESP Pro, and Turin CF64V, plus updated 2027 head-to-head matchups and live deals tracking.</p><ul><li>Interactive Model Database: <a href=\"https://coffee-review.com/gear/catalog/\">https://coffee-review.com/gear/catalog/</a></li><li>Live Verified Deals Tracker: <a href=\"https://coffee-review.com/deals/\">https://coffee-review.com/deals/</a></li><li>Spec Score Methodology: <a href=\"https://coffee-review.com/methodology/spec-score/\">https://coffee-review.com/methodology/spec-score/</a></li><li>684-Model Data Study: <a href=\"https://coffee-review.com/guides/espresso-machine-specs-data-study/\">https://coffee-review.com/guides/espresso-machine-specs-data-study/</a></li><li>Portafilter &amp; Accessory Sizing Chart: <a href=\"https://coffee-review.com/guides/portafilter-size-chart/\">https://coffee-review.com/guides/portafilter-size-chart/</a></li><li>2027 Launch Comparisons: <a href=\"https://coffee-review.com/compare/fellow-espresso-series-1-vs-profitec-go/\">Fellow Series 1 vs Profitec GO</a>, <a href=\"https://coffee-review.com/compare/breville-oracle-dual-boiler-vs-breville-oracle-jet/\">Oracle Dual Boiler vs Oracle Jet</a>, <a href=\"https://coffee-review.com/compare/gaggia-classic-gt-vs-profitec-move/\">Gaggia Classic GT vs Profitec Move</a>, <a href=\"https://coffee-review.com/compare/baratza-encore-esp-pro-vs-turin-df54/\">Baratza Encore ESP Pro vs Turin DF54</a></li></ul>",
   "creators": [
     {
       "name": "Coffee-Review.com Research Team",
@@ -14,9 +14,11 @@
     "portafilter size chart",
     "home espresso",
     "dual boiler",
-    "single boiler",
-    "heat exchanger",
-    "grind by weight",
+    "Fellow Espresso Series 1",
+    "Gaggia Classic GT",
+    "Breville Oracle Dual Boiler",
+    "Baratza Encore ESP Pro",
+    "Turin CF64V",
     "Coffee-Review.com"
   ],
   "license": "cc-by-4.0",
@@ -47,8 +49,8 @@
       "scheme": "url"
     },
     {
-      "identifier": "https://coffee-review.com/espresso-ratio/",
-      "relation": "isReferencedBy",
+      "identifier": "https://coffee-review.com/compare/",
+      "relation": "isSupplementTo",
       "scheme": "url"
     }
   ]
